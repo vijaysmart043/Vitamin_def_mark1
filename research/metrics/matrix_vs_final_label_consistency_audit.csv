@@ -1,0 +1,51 @@
+﻿record_id,matrix_target,final_clinical_target,final_adjudication_target,clinical_decision,image_verified,status
+1701,Vitamin A deficiency,Vitamin A deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+6189,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,HOLD,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21264,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,HOLD,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+18894,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,HOLD,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+3996,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,HOLD,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+16212,Vitamin B12 deficiency,Vitamin B12 deficiency,,Review required,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+16213,Vitamin B12 deficiency,Vitamin B12 deficiency,,Review required,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+19455,Vitamin B12 deficiency,Vitamin B12 deficiency,,Modality-specific candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+19458,Vitamin B12 deficiency,Vitamin B12 deficiency,,Modality-specific candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+3990,Vitamin B2 deficiency,Vitamin B2 deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+5788,Vitamin B2 deficiency,Vitamin B2 deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21280,Vitamin B2 deficiency,Vitamin B2 deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21282,Vitamin B2 deficiency,Vitamin B2 deficiency,,Review required,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21284,Vitamin B2 deficiency,Vitamin B2 deficiency,,Review required,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+3750,Vitamin B3 deficiency,Vitamin B3 deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+3751,Vitamin B3 deficiency,Vitamin B3 deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+3757,Vitamin B3 deficiency,Vitamin B3 deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21252,Vitamin B3 deficiency,Vitamin B3 deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21255,Vitamin B3 deficiency,,Vitamin B3 deficiency,,No,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+28700,Vitamin B3 deficiency,,Vitamin B3 deficiency,,No,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+1699,Vitamin C deficiency,Vitamin C deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+19448,Vitamin C deficiency,Vitamin C deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+19452,Vitamin C deficiency,,Vitamin C deficiency,,No,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+2435,Vitamin D deficiency,Vitamin D deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+2436,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,HOLD,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21272,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,HOLD,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21273,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,HOLD,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21274,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,HOLD,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21275,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,HOLD,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21276,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,HOLD,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21271,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,HOLD,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21277,Vitamin E deficiency,Vitamin E deficiency,,Modality-specific candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+28716,Vitamin K deficiency,Vitamin K deficiency,,Single-label candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+PMC7260157_FIG1,Zinc deficiency,,,,Yes,NO_FINAL_CLINICAL_TARGET
+PMC3519260_FIG1,Zinc deficiency,,,,Yes,NO_FINAL_CLINICAL_TARGET
+PMC3519260_FIG2,Zinc deficiency,,,,Yes,NO_FINAL_CLINICAL_TARGET
+PMC11979562_FIG1,Zinc deficiency,,,,Yes,NO_FINAL_CLINICAL_TARGET
+PMC11979562_FIG2,Zinc deficiency,,,,Yes,NO_FINAL_CLINICAL_TARGET
+2656,Iron deficiency,Iron deficiency,,Modality-specific candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21239,Iron deficiency,Iron deficiency,,Modality-specific candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+6902,Protein deficiency,Protein deficiency,,Patient-linked candidate,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21259,Protein deficiency,Protein deficiency,,Multi-label/review,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+21260,Protein deficiency,Protein deficiency,,Multi-label/review,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+20259,Protein deficiency,Protein deficiency,,Review required,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+23680,Protein deficiency,Protein deficiency,,Review required,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+23681,Protein deficiency,Protein deficiency,,Review required,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+23682,Protein deficiency,Protein deficiency,,Review required,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+23683,Protein deficiency,Protein deficiency,,Review required,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+6898,Protein deficiency,Protein deficiency,,Exclude,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED
+6904,Protein deficiency,Protein deficiency,,Exclude,Yes,TARGET_PRESENT_REVIEW_STILL_REQUIRED

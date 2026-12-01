@@ -1,0 +1,9 @@
+﻿source_record_id,source_family,citation_present,proposed_attribution_present,source_url_present,reuse_conditions_present,source_review_recorded,figure_credit_review_recorded,licence_evidence_recorded,rights_source_url_present,licence_consistent,attribution_status,figure_credit_status,rights_decision,rights_training_approval,visual_decision,audit_flags
+1701,CDC PHIL,True,True,True,True,True,True,True,True,True,PENDING,PENDING,HOLD,NO,HOLD,ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+2435,CDC PHIL,True,True,True,True,True,True,True,True,True,PENDING,PENDING,HOLD,NO,HOLD,ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+20259,CDC PHIL,True,True,True,True,True,True,True,True,True,PENDING,PENDING,HOLD,NO,HOLD,ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+PMC7260157_FIG1,Europe PMC,True,True,True,True,True,True,True,True,True,PENDING,PENDING,HOLD,NO,HOLD,ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+PMC3519260_FIG1,Europe PMC,True,True,True,True,True,True,True,True,True,PENDING,PENDING,HOLD,NO,HOLD,ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+PMC3519260_FIG2,Europe PMC,True,True,True,True,True,True,True,True,True,PENDING,PENDING,HOLD,NO,HOLD,ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+PMC11979562_FIG1,Europe PMC,True,True,True,True,True,True,True,True,True,PENDING,PENDING,HOLD,NO,HOLD,ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+PMC11979562_FIG2,Europe PMC,True,True,True,True,True,True,True,True,True,PENDING,PENDING,HOLD,NO,HOLD,ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING

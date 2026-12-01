@@ -1,0 +1,192 @@
+CONSOLIDATED SOURCE-FEASIBILITY REPORT
+========================================================================
+Generated: 2026-11-28T14:28:25
+This report does not modify the source registers.
+
+OVERALL COUNTS
+------------------------------------------------------------------------
+Target classes expected: 14
+Target classes in matrix: 14
+Evidence review records: 59
+Matrix class-record entries: 52
+Unique IDs in matrix: 51
+Unassigned / unestablished evidence records: 7
+Evidence approvals: 0
+Matrix approved records: 0
+
+CLASS-BY-CLASS STATUS
+------------------------------------------------------------------------
+CLASS: Vitamin A deficiency
+Records: 5
+Training approved: 0
+Modality: Clinical photograph
+Assessment: LIMITED; FIVE SOURCE RECORDS. Patient independence and reuse signoff remain unresolved.
+Patient status: One existing recorded case; four additional candidates. Independent patient identities have not been established.
+Next action: Verify patient independence, clinical suitability, individual PHIL attribution and reuse conditions.
+
+CLASS: Vitamin B complex deficiency
+Records: 1
+Training approved: 0
+Modality: Clinical photograph
+Assessment: NOT VALIDATED AS SINGLE CLASS
+Patient status: Same infant as PHIL 6188
+Next action: Find independently labelled B-complex-only cases.
+
+CLASS: Vitamin B12 deficiency
+Records: 4
+Training approved: 0
+Modality: Microscopy / histopathology
+Assessment: WEAK / MODALITY-SPECIFIC
+Patient status: Patient identities unknown
+Next action: Find confirmed B12 cases with clinically specific labels.
+
+CLASS: Vitamin B2 deficiency
+Records: 5
+Training approved: 0
+Modality: Clinical photographs
+Assessment: PROMISING BUT LIMITED
+Patient status: Patient identities unknown
+Next action: Verify captions, patients and independent cases.
+
+CLASS: Vitamin B3 deficiency
+Records: 6
+Training approved: 0
+Modality: Clinical and pathology images
+Assessment: PROMISING BUT MODALITY-SPLIT REQUIRED
+Patient status: Patient identities unknown
+Next action: Review expansion images and verify patient identity.
+
+CLASS: Vitamin B9 deficiency
+Records: 0
+Training approved: 0
+Modality: None established
+Assessment: NO VERIFIED SOURCE
+Patient status: No patient cases established
+Next action: Find licensed, clinically documented folate-deficiency images.
+
+CLASS: Vitamin C deficiency
+Records: 3
+Training approved: 0
+Modality: Clinical and histopathology
+Assessment: LIMITED / MODALITY-SPECIFIC
+Patient status: Patient identities unknown
+Next action: Review the histopathology record and find more independent cases.
+
+CLASS: Vitamin D deficiency
+Records: 8
+Training approved: 0
+Modality: Clinical photograph; Bone histopathology; X-ray
+Assessment: LIMITED; EIGHT SOURCE RECORDS ACROSS MULTIPLE MODALITIES. Patient identity and reuse reviews remain pending.
+Patient status: PHIL 2435/2436 conservatively grouped; PHIL 21274 contains three views of one patient; PHIL 21271/21272/21273/21275 have unknown patient identities within one educational source series; PHIL 21276 is an adult case with independence unconfirmed.
+Next action: Resolve patient relationships, review modality-specific clinical suitability, and complete source rights review.
+
+CLASS: Vitamin E deficiency
+Records: 1
+Training approved: 0
+Modality: Muscle histopathology
+Assessment: MODALITY-SPECIFIC; VERY LIMITED
+Patient status: Patient identity unknown
+Next action: Find additional verified Vitamin E cases and compatible images.
+
+CLASS: Vitamin K deficiency
+Records: 1
+Training approved: 0
+Modality: Clinical photograph
+Assessment: VERY LIMITED
+Patient status: Patient identity unknown
+Next action: Find additional independently documented cases.
+
+CLASS: Zinc deficiency
+Records: 5
+Training approved: 0
+Modality: Clinical photographs
+Assessment: CONDITIONAL; THREE CASES ONLY
+Patient status: Three patient cases; two have before/after images
+Next action: Check figure permissions and find more independent cases.
+
+CLASS: Iron deficiency
+Records: 2
+Training approved: 0
+Modality: Bone marrow and blood microscopy
+Assessment: MODALITY-SPECIFIC; VERY LIMITED
+Patient status: Patient identities unknown
+Next action: Verify clinical context and find additional confirmed cases.
+
+CLASS: Biotin deficiency
+Records: 0
+Training approved: 0
+Modality: None established
+Assessment: NO VERIFIED SOURCE
+Patient status: No patient cases established
+Next action: Find licensed images with confirmed nutritional biotin deficiency.
+
+CLASS: Protein deficiency
+Records: 11
+Training approved: 0
+Modality: Clinical photographs
+Assessment: PROMISING SOURCE MATERIAL; REVIEW REQUIRED
+Patient status: Repeated views, possible overlap and group photographs; independent cases not established
+Next action: Exclude group photos, resolve overlap and verify usable patient cases.
+
+UNASSIGNED / UNESTABLISHED RECORDS
+------------------------------------------------------------------------
+source_family source_record_id clinical_proposed_target_class       clinical_evidence_category clinical_review_decision training_approval_final
+     CDC PHIL             4001                                                                                                               No
+     CDC PHIL             6188                                                                                                               No
+     CDC PHIL             6899                                                                                                               No
+     CDC PHIL             6901                                                                                                               No
+     CDC PHIL             6903                                                                                                               No
+     CDC PHIL            19461                Not established No target deficiency established                  Exclude                      No
+     CDC PHIL            21257                                                                                                               No
+
+MATRIX ID RECONCILIATION
+------------------------------------------------------------------------
+Matrix entries: 52
+Unique matrix IDs: 51
+Evidence register unique IDs: 59
+
+RECORD IDS APPEARING IN MULTIPLE MATRIX CLASSES
+------------------------------------------------------------------------
+6180: 2 matrix entries
+
+MATRIX IDS NOT FOUND IN EVIDENCE REGISTER
+------------------------------------------------------------------------
+None
+
+EVIDENCE IDS NOT REPRESENTED IN MATRIX
+------------------------------------------------------------------------
+14662
+19461
+21257
+4001
+6188
+6899
+6901
+6903
+
+CLASS VALIDATION
+------------------------------------------------------------------------
+Missing expected classes: None
+Unexpected classes: None
+
+RESEARCH LIMITATIONS
+------------------------------------------------------------------------
+1. Source records are not equivalent to independent patients.
+2. Multiple images may belong to the same patient.
+3. Repeated views must not be treated as independent cases.
+4. Multiple modalities require modality-aware evaluation.
+5. A documented article licence does not automatically clear every figure.
+6. Clinical suitability and patient independence require review.
+7. No model performance or accuracy is established by this audit.
+8. No training approval is granted by this report.
+9. Vitamin B9 and biotin currently have no verified source records.
+
+FINAL TRAINING STATUS
+------------------------------------------------------------------------
+TRAINING AUTHORIZATION: NOT GRANTED
+All source approvals must be explicitly reviewed before training.
+
+OUTPUT FILES
+------------------------------------------------------------------------
+research\metrics\consolidated_source_feasibility_report.csv
+research\metrics\consolidated_source_feasibility_report.txt

@@ -1,0 +1,105 @@
+TRAINING READINESS BLOCKER AUDIT
+======================================================================
+Total records: 59
+Training-approved records: 0
+Records not ready: 50
+Excluded / exclusion review: 9
+Ready for manual final review: 0
+
+BLOCKER CATEGORY COUNTS
+----------------------------------------------------------------------
+Clinical label: 59 records
+Patient identity / split: 59 records
+Image integrity: 9 records
+Rights / attribution: 59 records
+Modality: 59 records
+Explicit exclusion: 9 records
+
+CLASS-BY-CLASS READINESS
+----------------------------------------------------------------------
+
+[NO CLINICAL TARGET]
+Records: 15
+Not ready: 10
+Excluded / review: 5
+Ready for manual review: 0
+
+Iron deficiency
+Records: 2
+Not ready: 2
+Excluded / review: 0
+Ready for manual review: 0
+
+Not established
+Records: 1
+Not ready: 0
+Excluded / review: 1
+Ready for manual review: 0
+
+Protein deficiency
+Records: 10
+Not ready: 8
+Excluded / review: 2
+Ready for manual review: 0
+
+Vitamin A deficiency
+Records: 5
+Not ready: 5
+Excluded / review: 0
+Ready for manual review: 0
+
+Vitamin B complex deficiency; Protein deficiency
+Records: 1
+Not ready: 0
+Excluded / review: 1
+Ready for manual review: 0
+
+Vitamin B12 deficiency
+Records: 4
+Not ready: 4
+Excluded / review: 0
+Ready for manual review: 0
+
+Vitamin B2 deficiency
+Records: 5
+Not ready: 5
+Excluded / review: 0
+Ready for manual review: 0
+
+Vitamin B3 deficiency
+Records: 4
+Not ready: 4
+Excluded / review: 0
+Ready for manual review: 0
+
+Vitamin C deficiency
+Records: 2
+Not ready: 2
+Excluded / review: 0
+Ready for manual review: 0
+
+Vitamin D deficiency
+Records: 8
+Not ready: 8
+Excluded / review: 0
+Ready for manual review: 0
+
+Vitamin E deficiency
+Records: 1
+Not ready: 1
+Excluded / review: 0
+Ready for manual review: 0
+
+Vitamin K deficiency
+Records: 1
+Not ready: 1
+Excluded / review: 0
+Ready for manual review: 0
+
+IMPORTANT
+----------------------------------------------------------------------
+This is a conservative blocker audit, not clinical approval.
+It does not grant training approval.
+It does not modify any input register.
+A cleared blocker still requires manual evidence review.
+No model training readiness is inferred from image presence alone.

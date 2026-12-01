@@ -1,0 +1,19 @@
+CORRECTED SINGLE-LABEL FEASIBILITY MATRIX
+=================================================================
+Original matrix and evidence register were not modified.
+
+Vitamin B complex deficiency: 1 -> 0 records
+Protein deficiency: 11 -> 10 records
+
+Target class rows: 14
+Matrix record entries: 50
+Unique matrix IDs: 50
+Repeated IDs: None
+Matrix IDs missing from evidence: None
+Evidence IDs not in matrix: ['14662', '19461', '21257', '4001', '6180', '6188', '6899', '6901', '6903']
+
+PHIL 6180 remains in the evidence register as a combined
+Vitamin B-complex/protein case, not a single-label example.
+
+TRAINING APPROVALS WERE NOT GRANTED OR CHANGED.
+This corrected matrix does not establish model-training readiness.

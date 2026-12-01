@@ -1,0 +1,44 @@
+phil_id,effective_download_status,file_match_status,match_count,matched_paths
+1699,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_1699_lores.jpg
+1701,DOWNLOADED,MULTIPLE_MATCHES,2,dataset\external_sources\cdc_phil_review\PHIL_1701_lores.jpg | dataset\external_sources\cdc_verified_collection\PHIL_1701_lores.jpg
+2435,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_verified_collection\PHIL_2435_lores.jpg
+2656,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_2656_lores.jpg
+3750,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_3750_lores.jpg
+3751,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_3751_lores.jpg
+3757,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_3757_lores.jpg
+3990,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_3990_lores.jpg
+4001,NOT_DOWNLOADED,NO_MATCH,0,
+5788,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_5788_lores.jpg
+6180,DOWNLOADED,MULTIPLE_MATCHES,2,dataset\external_sources\cdc_phil_review\PHIL_6180_lores.jpg | dataset\external_sources\cdc_verified_collection\PHIL_6180_lores.jpg
+6188,NOT_DOWNLOADED,NO_MATCH,0,
+6898,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_verified_collection\PHIL_6898_lores.jpg
+6899,NOT_DOWNLOADED,NO_MATCH,0,
+6901,NOT_DOWNLOADED,NO_MATCH,0,
+6902,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_verified_collection\PHIL_6902_lores.jpg
+6903,NOT_DOWNLOADED,NO_MATCH,0,
+6904,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_verified_collection\PHIL_6904_lores.jpg
+14662,NOT_DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_phil_review\PHIL_14662_lores.jpg
+16212,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_16212_lores.jpg
+16213,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_16213_lores.jpg
+19448,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_19448_lores.jpg
+19452,NOT_DOWNLOADED,NO_MATCH,0,
+19455,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_19455_lores.jpg
+19458,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_19458_lores.jpg
+19461,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_19461_lores.jpg
+21239,DOWNLOADED,MULTIPLE_MATCHES,2,dataset\external_sources\cdc_candidate_collection\PHIL_21239_lores.jpg | dataset\external_sources\cdc_phil_review\PHIL_21239_lores.jpg
+21252,DOWNLOADED,MULTIPLE_MATCHES,2,dataset\external_sources\cdc_candidate_collection\PHIL_21252_lores.jpg | dataset\external_sources\cdc_phil_review\PHIL_21252_lores.jpg
+21255,NOT_DOWNLOADED,NO_MATCH,0,
+21257,NOT_DOWNLOADED,NO_MATCH,0,
+21259,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_verified_collection\PHIL_21259_lores.jpg
+21260,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_verified_collection\PHIL_21260_lores.jpg
+21277,DOWNLOADED,MULTIPLE_MATCHES,2,dataset\external_sources\cdc_candidate_collection\PHIL_21277_lores.jpg | dataset\external_sources\cdc_phil_review\PHIL_21277_lores.jpg
+21280,DOWNLOADED,MULTIPLE_MATCHES,2,dataset\external_sources\cdc_candidate_collection\PHIL_21280_lores.jpg | dataset\external_sources\cdc_phil_review\PHIL_21280_lores.jpg
+21282,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_21282_lores.jpg
+21284,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_candidate_collection\PHIL_21284_lores.jpg
+28700,NOT_DOWNLOADED,NO_MATCH,0,
+28716,DOWNLOADED,MULTIPLE_MATCHES,2,dataset\external_sources\cdc_candidate_collection\PHIL_28716_lores.jpg | dataset\external_sources\cdc_phil_review\PHIL_28716_lores.jpg
+20259,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_protein_expansion\PHIL_20259.jpg
+23680,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_protein_expansion\PHIL_23680.jpg
+23681,DOWNLOADED,MULTIPLE_MATCHES,2,dataset\external_sources\cdc_phil_review\PHIL_23681_lores.jpg | dataset\external_sources\cdc_protein_expansion\PHIL_23681.jpg
+23682,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_protein_expansion\PHIL_23682.jpg
+23683,DOWNLOADED,ONE_MATCH,1,dataset\external_sources\cdc_protein_expansion\PHIL_23683.jpg

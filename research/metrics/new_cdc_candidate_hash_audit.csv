@@ -1,0 +1,12 @@
+﻿phil_id,target_class,local_file,sha256,hash_matches_existing_canonical,status
+6189,Vitamin A deficiency,,,False,NO_LOCAL_FILE
+21264,Vitamin A deficiency,,,False,NO_LOCAL_FILE
+18894,Vitamin A deficiency,,,False,NO_LOCAL_FILE
+3996,Vitamin A deficiency,,,False,NO_LOCAL_FILE
+2436,Vitamin D deficiency,,,False,NO_LOCAL_FILE
+21272,Vitamin D deficiency,,,False,NO_LOCAL_FILE
+21273,Vitamin D deficiency,,,False,NO_LOCAL_FILE
+21274,Vitamin D deficiency,,,False,NO_LOCAL_FILE
+21275,Vitamin D deficiency,dataset\external_sources\cdc_phil_review\PHIL_21275_lores.jpg,b41bde75c6b4222392adfed959e5a4d680628f434fd3285b69078e9c7649cc5e,False,LOCAL_FILE_FOUND
+21276,Vitamin D deficiency,,,False,NO_LOCAL_FILE
+21271,Vitamin D deficiency,,,False,NO_LOCAL_FILE

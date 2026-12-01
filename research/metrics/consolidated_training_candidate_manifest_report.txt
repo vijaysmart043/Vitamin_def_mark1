@@ -1,0 +1,40 @@
+CONSOLIDATED TRAINING CANDIDATE MANIFEST
+=================================================================
+Matrix candidate IDs: 50
+Manifest records: 50
+Image files existing: 47
+Valid images: 47
+Matching SHA-256: 47
+Fully image verified: 47
+Clinical and rights reviewed: 0
+Training approved: 0
+
+IMAGE ORIGIN COUNTS
+image_origin
+CDC_CANONICAL        34
+CDC_NEW_CANDIDATE    11
+EUROPE_PMC_ZINC       5
+
+TARGET CLASS COUNTS
+target_class
+Iron deficiency            2
+Protein deficiency        10
+Vitamin A deficiency       5
+Vitamin B12 deficiency     4
+Vitamin B2 deficiency      5
+Vitamin B3 deficiency      6
+Vitamin C deficiency       3
+Vitamin D deficiency       8
+Vitamin E deficiency       1
+Vitamin K deficiency       1
+Zinc deficiency            5
+
+IMAGE VERIFICATION FAILURES
+source_record_id  image_origin image_path expected_sha256 actual_sha256 image_error
+           21255 CDC_CANONICAL                                                     
+           28700 CDC_CANONICAL                                                     
+           19452 CDC_CANONICAL                                                     
+
+TRAINING GATE
+CLOSED: no record has final training approval.
+This manifest does not grant clinical, licensing, or patient-level approval.

@@ -1,0 +1,285 @@
+CLASS-LEVEL EVIDENCE REVIEW V2
+========================================================================
+
+Purpose: evidence inventory and review planning only.
+This report does not approve labels, licences, patient splits,
+training records, or dataset partitions.
+
+Source queue records: 59
+Unique source records: 59
+Configured target classes: 14
+Class-to-record evidence associations: 54
+Source records without class evidence: 7
+Total report rows: 61
+Training-approved source records: 0
+Assigned source partitions: 0
+
+SOURCE COVERAGE SUMMARY
+------------------------------------------------------------------------
+Source records represented: 59
+Records without class evidence: 7
+These records remain in the inventory without an invented class label.
+
+SOURCE RECORDS WITHOUT CLASS EVIDENCE
+------------------------------------------------------------------------
+  - CDC PHIL / 4001 | image=NO_VERIFIED_IMAGE | modality=UNKNOWN_OR_UNRESOLVED | review=IMAGE_NOT_VERIFIED; TARGET_LABEL_NOT_ESTABLISHED; CLINICAL_EVIDENCE_MISSING; PATIENT_INDEPENDENCE_REVIEW; MODALITY_REVIEW_OR_EXCLUSION; LICENCE_REVIEW
+  - CDC PHIL / 6188 | image=NO_VERIFIED_IMAGE | modality=CLINICAL_PHOTOGRAPH | review=IMAGE_NOT_VERIFIED; TARGET_LABEL_NOT_ESTABLISHED; CLINICAL_EVIDENCE_MISSING; LICENCE_REVIEW
+  - CDC PHIL / 6899 | image=NO_VERIFIED_IMAGE | modality=GROUP_PHOTOGRAPH | review=IMAGE_NOT_VERIFIED; TARGET_LABEL_NOT_ESTABLISHED; CLINICAL_EVIDENCE_MISSING; LICENCE_REVIEW
+  - CDC PHIL / 6901 | image=NO_VERIFIED_IMAGE | modality=CLINICAL_PHOTOGRAPH | review=IMAGE_NOT_VERIFIED; TARGET_LABEL_NOT_ESTABLISHED; CLINICAL_EVIDENCE_MISSING; LICENCE_REVIEW
+  - CDC PHIL / 6903 | image=NO_VERIFIED_IMAGE | modality=GROUP_PHOTOGRAPH | review=IMAGE_NOT_VERIFIED; TARGET_LABEL_NOT_ESTABLISHED; CLINICAL_EVIDENCE_MISSING; MODALITY_REVIEW_OR_EXCLUSION; LICENCE_REVIEW
+  - CDC PHIL / 19461 | image=IMAGE_VERIFIED | modality=MICROSCOPY_HISTOPATHOLOGY | review=PATIENT_INDEPENDENCE_REVIEW
+  - CDC PHIL / 21257 | image=NO_VERIFIED_IMAGE | modality=UNKNOWN_OR_UNRESOLVED | review=IMAGE_NOT_VERIFIED; TARGET_LABEL_NOT_ESTABLISHED; CLINICAL_EVIDENCE_MISSING; PATIENT_INDEPENDENCE_REVIEW; MODALITY_REVIEW_OR_EXCLUSION; LICENCE_REVIEW
+
+CLASS-BY-CLASS EVIDENCE SUMMARY
+------------------------------------------------------------------------
+
+Vitamin A deficiency
+  Candidate single-label records: 5
+  Candidate verified images: 5
+  Clinical single-label proposals: 1
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 0
+  Records with any class evidence: 5
+  Verified images with any evidence: 5
+  Queue associations cross-check: 5
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - CDC PHIL / 1701 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+    - CDC PHIL / 6189 | candidate=True | clinical=False | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+    - CDC PHIL / 21264 | candidate=True | clinical=False | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+    - CDC PHIL / 18894 | candidate=True | clinical=False | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+    - CDC PHIL / 3996 | candidate=True | clinical=False | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+Vitamin B complex deficiency
+  Candidate single-label records: 0
+  Candidate verified images: 0
+  Clinical single-label proposals: 0
+  Clinical combined/multilabel records: 1
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 0
+  Records with any class evidence: 1
+  Verified images with any evidence: 1
+  Queue associations cross-check: 1
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - CDC PHIL / 6180 | candidate=False | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+Vitamin B12 deficiency
+  Candidate single-label records: 4
+  Candidate verified images: 4
+  Clinical single-label proposals: 4
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 0
+  Records with any class evidence: 4
+  Verified images with any evidence: 4
+  Queue associations cross-check: 4
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - CDC PHIL / 16212 | candidate=True | clinical=True | adjudication=False | final=False | modality=BLOOD_MICROSCOPY | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 16213 | candidate=True | clinical=True | adjudication=False | final=False | modality=BLOOD_MICROSCOPY | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 19455 | candidate=True | clinical=True | adjudication=False | final=False | modality=BONE_OR_TISSUE_HISTOPATHOLOGY | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 19458 | candidate=True | clinical=True | adjudication=False | final=False | modality=SPINAL_CORD_HISTOPATHOLOGY | patient=UNKNOWN_PATIENT_IDENTITY
+
+Vitamin B2 deficiency
+  Candidate single-label records: 5
+  Candidate verified images: 5
+  Clinical single-label proposals: 5
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 0
+  Records with any class evidence: 5
+  Verified images with any evidence: 5
+  Queue associations cross-check: 5
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - CDC PHIL / 3990 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 5788 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 21280 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 21282 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 21284 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+
+Vitamin B3 deficiency
+  Candidate single-label records: 6
+  Candidate verified images: 6
+  Clinical single-label proposals: 4
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 2
+  Adjudication combined/multilabel records: 1
+  Final single-label targets: 0
+  Records with any class evidence: 7
+  Verified images with any evidence: 7
+  Queue associations cross-check: 7
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - CDC PHIL / 3750 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 3751 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 3757 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 14662 | candidate=False | clinical=False | adjudication=True | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 21252 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 21255 | candidate=True | clinical=False | adjudication=True | final=False | modality=SPINAL_CORD_HISTOPATHOLOGY | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 28700 | candidate=True | clinical=False | adjudication=True | final=False | modality=GROSS_PATHOLOGY | patient=UNKNOWN_PATIENT_IDENTITY
+
+Vitamin B9 deficiency
+  Candidate single-label records: 0
+  Candidate verified images: 0
+  Clinical single-label proposals: 0
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 0
+  Records with any class evidence: 0
+  Verified images with any evidence: 0
+  Queue associations cross-check: 0
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - NO CLASS EVIDENCE IN THE CURRENT REVIEW QUEUE
+
+Vitamin C deficiency
+  Candidate single-label records: 3
+  Candidate verified images: 3
+  Clinical single-label proposals: 2
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 1
+  Adjudication combined/multilabel records: 1
+  Final single-label targets: 0
+  Records with any class evidence: 4
+  Verified images with any evidence: 4
+  Queue associations cross-check: 4
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - CDC PHIL / 1699 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 14662 | candidate=False | clinical=False | adjudication=True | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 19448 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 19452 | candidate=True | clinical=False | adjudication=True | final=False | modality=BONE_OR_TISSUE_HISTOPATHOLOGY | patient=UNKNOWN_PATIENT_IDENTITY
+
+Vitamin D deficiency
+  Candidate single-label records: 8
+  Candidate verified images: 8
+  Clinical single-label proposals: 1
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 0
+  Records with any class evidence: 8
+  Verified images with any evidence: 8
+  Queue associations cross-check: 8
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - CDC PHIL / 2435 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=POSSIBLE_LINK_CONSERVATIVE_GROUP
+    - CDC PHIL / 2436 | candidate=True | clinical=False | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=POSSIBLE_LINK_CONSERVATIVE_GROUP
+    - CDC PHIL / 21272 | candidate=True | clinical=False | adjudication=False | final=False | modality=BONE_HISTOPATHOLOGY | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 21273 | candidate=True | clinical=False | adjudication=False | final=False | modality=BONE_HISTOPATHOLOGY | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 21274 | candidate=True | clinical=False | adjudication=False | final=False | modality=RADIOGRAPH | patient=SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+    - CDC PHIL / 21275 | candidate=True | clinical=False | adjudication=False | final=False | modality=BONE_HISTOPATHOLOGY | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 21276 | candidate=True | clinical=False | adjudication=False | final=False | modality=BONE_HISTOPATHOLOGY | patient=SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+    - CDC PHIL / 21271 | candidate=True | clinical=False | adjudication=False | final=False | modality=BONE_HISTOPATHOLOGY | patient=UNKNOWN_PATIENT_IDENTITY
+
+Vitamin E deficiency
+  Candidate single-label records: 1
+  Candidate verified images: 1
+  Clinical single-label proposals: 1
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 0
+  Records with any class evidence: 1
+  Verified images with any evidence: 1
+  Queue associations cross-check: 1
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - CDC PHIL / 21277 | candidate=True | clinical=True | adjudication=False | final=False | modality=MUSCLE_HISTOPATHOLOGY | patient=UNKNOWN_PATIENT_IDENTITY
+
+Vitamin K deficiency
+  Candidate single-label records: 1
+  Candidate verified images: 1
+  Clinical single-label proposals: 1
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 0
+  Records with any class evidence: 1
+  Verified images with any evidence: 1
+  Queue associations cross-check: 1
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - CDC PHIL / 28716 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=UNKNOWN_PATIENT_IDENTITY
+
+Zinc deficiency
+  Candidate single-label records: 5
+  Candidate verified images: 5
+  Clinical single-label proposals: 0
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 5
+  Records with any class evidence: 5
+  Verified images with any evidence: 5
+  Queue associations cross-check: 5
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - Europe PMC / PMC7260157_FIG1 | candidate=True | clinical=False | adjudication=False | final=True | modality=CLINICAL_PHOTOGRAPH | patient=SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+    - Europe PMC / PMC3519260_FIG1 | candidate=True | clinical=False | adjudication=False | final=True | modality=CLINICAL_PHOTOGRAPH | patient=CONFIRMED_SAME_PATIENT_RELATIONSHIP
+    - Europe PMC / PMC3519260_FIG2 | candidate=True | clinical=False | adjudication=False | final=True | modality=CLINICAL_PHOTOGRAPH | patient=CONFIRMED_SAME_PATIENT_RELATIONSHIP
+    - Europe PMC / PMC11979562_FIG1 | candidate=True | clinical=False | adjudication=False | final=True | modality=CLINICAL_PHOTOGRAPH | patient=CONFIRMED_SAME_PATIENT_RELATIONSHIP
+    - Europe PMC / PMC11979562_FIG2 | candidate=True | clinical=False | adjudication=False | final=True | modality=CLINICAL_PHOTOGRAPH | patient=CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+Iron deficiency
+  Candidate single-label records: 2
+  Candidate verified images: 2
+  Clinical single-label proposals: 2
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 0
+  Records with any class evidence: 2
+  Verified images with any evidence: 2
+  Queue associations cross-check: 2
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - CDC PHIL / 2656 | candidate=True | clinical=True | adjudication=False | final=False | modality=BONE_MARROW_MICROSCOPY | patient=UNKNOWN_PATIENT_IDENTITY
+    - CDC PHIL / 21239 | candidate=True | clinical=True | adjudication=False | final=False | modality=BLOOD_MICROSCOPY | patient=UNKNOWN_PATIENT_IDENTITY
+
+Biotin deficiency
+  Candidate single-label records: 0
+  Candidate verified images: 0
+  Clinical single-label proposals: 0
+  Clinical combined/multilabel records: 0
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 0
+  Records with any class evidence: 0
+  Verified images with any evidence: 0
+  Queue associations cross-check: 0
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - NO CLASS EVIDENCE IN THE CURRENT REVIEW QUEUE
+
+Protein deficiency
+  Candidate single-label records: 10
+  Candidate verified images: 10
+  Clinical single-label proposals: 10
+  Clinical combined/multilabel records: 1
+  Adjudication single-label proposals: 0
+  Adjudication combined/multilabel records: 0
+  Final single-label targets: 0
+  Records with any class evidence: 11
+  Verified images with any evidence: 11
+  Queue associations cross-check: 11
+  Class readiness: NOT_APPROVED_RESEARCH_REVIEW_REQUIRED
+    - CDC PHIL / 6180 | candidate=False | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=CONFIRMED_SAME_PATIENT_RELATIONSHIP
+    - CDC PHIL / 6898 | candidate=True | clinical=True | adjudication=False | final=False | modality=GROUP_PHOTOGRAPH | patient=CONFIRMED_RELATIONSHIP_GROUP_PHOTOGRAPH
+    - CDC PHIL / 6902 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=CONFIRMED_SAME_PATIENT_RELATIONSHIP
+    - CDC PHIL / 6904 | candidate=True | clinical=True | adjudication=False | final=False | modality=GROUP_PHOTOGRAPH | patient=GROUP_PHOTOGRAPH_IDENTITIES_UNKNOWN
+    - CDC PHIL / 21259 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=POSSIBLE_LINK_CONSERVATIVE_GROUP
+    - CDC PHIL / 21260 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=POSSIBLE_LINK_CONSERVATIVE_GROUP
+    - CDC PHIL / 20259 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+    - CDC PHIL / 23680 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=CONFIRMED_SAME_PATIENT_RELATIONSHIP
+    - CDC PHIL / 23681 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=CONFIRMED_SAME_PATIENT_RELATIONSHIP
+    - CDC PHIL / 23682 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=CONFIRMED_SAME_PATIENT_RELATIONSHIP
+    - CDC PHIL / 23683 | candidate=True | clinical=True | adjudication=False | final=False | modality=CLINICAL_PHOTOGRAPH | patient=CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+MANDATORY INTERPRETATION NOTES
+------------------------------------------------------------------------
+1. Candidate evidence and clinical proposals are not final labels.
+2. Adjudication proposals are not automatically approved targets.
+3. Combined or multilabel cases must not be forced into one class.
+4. Image verification does not establish clinical label validity.
+5. Patient-group confidence does not establish independent patients.
+6. Licence and figure-credit clearance remain separate requirements.
+7. All records remain subject to the training readiness gate.
+8. No training approval or dataset partition was changed.
+
+END OF REPORT

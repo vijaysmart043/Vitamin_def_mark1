@@ -1,0 +1,1062 @@
+P1 EVIDENCE REVIEW - COMPLETE REPORT
+================================================================================
+Total records: 8
+
+================================================================================
+SOURCE RECORD: 1701
+
+source_patient_group_priority:
+PATIENT_1701
+
+patient_group_confidence_priority:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_priority:
+One recorded case; independence from other records is not established.
+
+single_patient_classifier_eligibility_priority:
+Conditional; do not count as proven independent patient
+
+image_download_status_patient_priority:
+Downloaded - original collection
+
+copyright_status_priority:
+CDC PHIL page states public domain
+
+assigned_modality_group_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_priority:
+CLINICAL_REVIEW_REQUIRED
+
+sha256_priority:
+322f1857f0ac24c5b4ca6263d2f336f6b8932099a348a49b6036fb2f117a29bf
+
+clinical_proposed_target_class_priority:
+Vitamin A deficiency
+
+clinical_evidence_category_priority:
+Explicit CDC attribution
+
+clinical_review_decision_priority:
+Single-label candidate
+
+clinical_clinical_review_reason_priority:
+Xerophthalmia is explicitly associated with Vitamin A deficiency.
+
+assigned_modality_group_modality_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_priority:
+CLINICAL_REVIEW_REQUIRED
+
+patient_group_confidence_patient_priority:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_patient_priority:
+One recorded case; independence from other records is not established.
+
+single_patient_classifier_eligibility_patient_priority:
+Conditional; do not count as proven independent patient
+
+final_image_status_priority:
+IMAGE_VERIFIED
+
+effective_target_class:
+Vitamin A deficiency
+
+source_patient_group_source:
+PATIENT_1701
+
+patient_group_confidence_source:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_source:
+One recorded case; independence from other records is not established.
+
+single_patient_classifier_eligibility_source:
+Conditional; do not count as proven independent patient
+
+image_download_status_patient_source:
+Downloaded - original collection
+
+copyright_status_source:
+CDC PHIL page states public domain
+
+assigned_modality_group_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_source:
+CLINICAL_REVIEW_REQUIRED
+
+sha256_source:
+322f1857f0ac24c5b4ca6263d2f336f6b8932099a348a49b6036fb2f117a29bf
+
+clinical_proposed_target_class_source:
+Vitamin A deficiency
+
+clinical_evidence_category_source:
+Explicit CDC attribution
+
+clinical_review_decision_source:
+Single-label candidate
+
+clinical_clinical_review_reason_source:
+Xerophthalmia is explicitly associated with Vitamin A deficiency.
+
+assigned_modality_group_modality_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_source:
+CLINICAL_REVIEW_REQUIRED
+
+patient_group_confidence_patient_source:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_patient_source:
+One recorded case; independence from other records is not established.
+
+single_patient_classifier_eligibility_patient_source:
+Conditional; do not count as proven independent patient
+
+final_image_status_source:
+IMAGE_VERIFIED
+
+================================================================================
+SOURCE RECORD: 2435
+
+source_patient_group_priority:
+PATIENT_2435
+
+patient_group_confidence_priority:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_priority:
+One recorded case; independence from other records is not established.
+
+single_patient_classifier_eligibility_priority:
+Conditional; do not count as proven independent patient
+
+image_download_status_patient_priority:
+Downloaded - original collection
+
+copyright_status_priority:
+CDC PHIL page states public domain
+
+assigned_modality_group_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_priority:
+CLINICAL_REVIEW_REQUIRED
+
+sha256_priority:
+a71fcea51f4fe454c08e867c31a3147c7f19aeb5dcecf15deb96976db8d983ec
+
+clinical_proposed_target_class_priority:
+Vitamin D deficiency
+
+clinical_evidence_category_priority:
+Explicit CDC attribution
+
+clinical_review_decision_priority:
+Single-label candidate
+
+clinical_clinical_review_reason_priority:
+Nutritional rickets; source associates it with Vitamin D deficiency.
+
+assigned_modality_group_modality_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_priority:
+CLINICAL_REVIEW_REQUIRED
+
+patient_group_confidence_patient_priority:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_patient_priority:
+One recorded case; independence from other records is not established.
+
+single_patient_classifier_eligibility_patient_priority:
+Conditional; do not count as proven independent patient
+
+final_image_status_priority:
+IMAGE_VERIFIED
+
+effective_target_class:
+Vitamin D deficiency
+
+source_patient_group_source:
+PATIENT_2435
+
+patient_group_confidence_source:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_source:
+One recorded case; independence from other records is not established.
+
+single_patient_classifier_eligibility_source:
+Conditional; do not count as proven independent patient
+
+image_download_status_patient_source:
+Downloaded - original collection
+
+copyright_status_source:
+CDC PHIL page states public domain
+
+assigned_modality_group_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_source:
+CLINICAL_REVIEW_REQUIRED
+
+sha256_source:
+a71fcea51f4fe454c08e867c31a3147c7f19aeb5dcecf15deb96976db8d983ec
+
+clinical_proposed_target_class_source:
+Vitamin D deficiency
+
+clinical_evidence_category_source:
+Explicit CDC attribution
+
+clinical_review_decision_source:
+Single-label candidate
+
+clinical_clinical_review_reason_source:
+Nutritional rickets; source associates it with Vitamin D deficiency.
+
+assigned_modality_group_modality_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_source:
+CLINICAL_REVIEW_REQUIRED
+
+patient_group_confidence_patient_source:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_patient_source:
+One recorded case; independence from other records is not established.
+
+single_patient_classifier_eligibility_patient_source:
+Conditional; do not count as proven independent patient
+
+final_image_status_source:
+IMAGE_VERIFIED
+
+================================================================================
+SOURCE RECORD: 20259
+
+source_patient_group_priority:
+PATIENT_20259
+
+patient_group_confidence_priority:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_priority:
+Separate CDC record; no link identified to the 23680-23683 patient, but independence is not proven.
+
+single_patient_classifier_eligibility_priority:
+Conditional; do not count as proven independent patient
+
+image_download_status_patient_priority:
+SUCCESS
+
+copyright_status_priority:
+CDC public domain; attribution required
+
+assigned_modality_group_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_priority:
+CLINICAL_REVIEW_REQUIRED
+
+sha256_priority:
+b7d13a6b8ce4e3b1d6b349f6f73227660ae9ab031a754347bdffc27e999bec0a
+
+clinical_proposed_target_class_priority:
+Protein deficiency
+
+clinical_evidence_category_priority:
+CDC caption: diagnosed kwashiorkor / marasmic kwashiorkor
+
+clinical_review_decision_priority:
+Review required
+
+clinical_clinical_review_reason_priority:
+Source caption supports the diagnosis; patient independence, clinical interpretation and image suitability require review.
+
+clinical_cdc_caption_excerpt_priority:
+This image depicted a right lateral view of the lower body of a young Nigerian child, who had presented to a clinical setting with a condition known as marasmic kwashiorkor. Note the overall wasting of the patient’s body mass, sloughing of dead skin from the hips and legs, and the subcutaneous wounds exposed by the missing skin, all of which are symptoms of this extreme case of nutritional deficiency.
+
+assigned_modality_group_modality_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_priority:
+CLINICAL_REVIEW_REQUIRED
+
+patient_group_confidence_patient_priority:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_patient_priority:
+Separate CDC record; no link identified to the 23680-23683 patient, but independence is not proven.
+
+single_patient_classifier_eligibility_patient_priority:
+Conditional; do not count as proven independent patient
+
+final_image_status_priority:
+IMAGE_VERIFIED
+
+effective_target_class:
+Protein deficiency
+
+source_patient_group_source:
+PATIENT_20259
+
+patient_group_confidence_source:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_source:
+Separate CDC record; no link identified to the 23680-23683 patient, but independence is not proven.
+
+single_patient_classifier_eligibility_source:
+Conditional; do not count as proven independent patient
+
+image_download_status_patient_source:
+SUCCESS
+
+copyright_status_source:
+CDC public domain; attribution required
+
+assigned_modality_group_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_source:
+CLINICAL_REVIEW_REQUIRED
+
+sha256_source:
+b7d13a6b8ce4e3b1d6b349f6f73227660ae9ab031a754347bdffc27e999bec0a
+
+clinical_proposed_target_class_source:
+Protein deficiency
+
+clinical_evidence_category_source:
+CDC caption: diagnosed kwashiorkor / marasmic kwashiorkor
+
+clinical_review_decision_source:
+Review required
+
+clinical_clinical_review_reason_source:
+Source caption supports the diagnosis; patient independence, clinical interpretation and image suitability require review.
+
+clinical_cdc_caption_excerpt_source:
+This image depicted a right lateral view of the lower body of a young Nigerian child, who had presented to a clinical setting with a condition known as marasmic kwashiorkor. Note the overall wasting of the patient’s body mass, sloughing of dead skin from the hips and legs, and the subcutaneous wounds exposed by the missing skin, all of which are symptoms of this extreme case of nutritional deficiency.
+
+assigned_modality_group_modality_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_source:
+CLINICAL_REVIEW_REQUIRED
+
+patient_group_confidence_patient_source:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_patient_source:
+Separate CDC record; no link identified to the 23680-23683 patient, but independence is not proven.
+
+single_patient_classifier_eligibility_patient_source:
+Conditional; do not count as proven independent patient
+
+final_image_status_source:
+IMAGE_VERIFIED
+
+================================================================================
+SOURCE RECORD: PMC7260157_FIG1
+
+figure_priority:
+Figure 1
+
+source_patient_group_priority:
+ZINC_PATIENT_7260157
+
+patient_group_confidence_priority:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_priority:
+One published case; no multi-image patient group established.
+
+single_patient_classifier_eligibility_priority:
+Conditional; do not count as proven independent patient
+
+local_path_priority:
+dataset\external_sources\zinc_expansion\PMC7260157_JGF2-21-82-g001.jpg
+
+licence_x_priority:
+CC BY 4.0
+
+assigned_modality_group_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_priority:
+LICENCE_AND_LABEL_REVIEW
+
+target_class_priority:
+Zinc deficiency
+
+clinical_context_priority:
+Acquired zinc deficiency in adult male
+
+label_evidence_priority:
+Case report diagnosis; clinical findings and response to treatment
+
+licence_y_priority:
+CC BY 4.0
+
+figure_credit_review_priority:
+No separate credit found in XML; verify article page
+
+patient_level_split_required_priority:
+Yes
+
+independent_patient_count_priority:
+1
+
+assigned_modality_group_modality_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_priority:
+LICENCE_AND_LABEL_REVIEW
+
+patient_group_confidence_patient_priority:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_patient_priority:
+One published case; no multi-image patient group established.
+
+single_patient_classifier_eligibility_patient_priority:
+Conditional; do not count as proven independent patient
+
+final_image_status_priority:
+IMAGE_VERIFIED
+
+effective_target_class:
+Zinc deficiency
+
+figure_source:
+Figure 1
+
+source_patient_group_source:
+ZINC_PATIENT_7260157
+
+patient_group_confidence_source:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_source:
+One published case; no multi-image patient group established.
+
+single_patient_classifier_eligibility_source:
+Conditional; do not count as proven independent patient
+
+local_path_source:
+dataset\external_sources\zinc_expansion\PMC7260157_JGF2-21-82-g001.jpg
+
+licence_x_source:
+CC BY 4.0
+
+assigned_modality_group_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_source:
+LICENCE_AND_LABEL_REVIEW
+
+target_class_source:
+Zinc deficiency
+
+clinical_context_source:
+Acquired zinc deficiency in adult male
+
+label_evidence_source:
+Case report diagnosis; clinical findings and response to treatment
+
+licence_y_source:
+CC BY 4.0
+
+figure_credit_review_source:
+No separate credit found in XML; verify article page
+
+patient_level_split_required_source:
+Yes
+
+independent_patient_count_source:
+1
+
+assigned_modality_group_modality_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_source:
+LICENCE_AND_LABEL_REVIEW
+
+patient_group_confidence_patient_source:
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN
+
+patient_relationship_reason_patient_source:
+One published case; no multi-image patient group established.
+
+single_patient_classifier_eligibility_patient_source:
+Conditional; do not count as proven independent patient
+
+final_image_status_source:
+IMAGE_VERIFIED
+
+================================================================================
+SOURCE RECORD: PMC3519260_FIG1
+
+figure_priority:
+Figure 1
+
+source_patient_group_priority:
+ZINC_PATIENT_3519260
+
+patient_group_confidence_priority:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_priority:
+Two figures from the same published patient case, including before/after images.
+
+single_patient_classifier_eligibility_priority:
+Conditional; same-patient split required
+
+local_path_priority:
+dataset\external_sources\zinc_expansion\PMC3519260_IJD-57-492-g001.jpg
+
+licence_x_priority:
+CC BY-NC-SA 3.0
+
+assigned_modality_group_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_priority:
+LICENCE_AND_LABEL_REVIEW
+
+target_class_priority:
+Zinc deficiency
+
+clinical_context_priority:
+Acquired zinc deficiency in adult female
+
+label_evidence_priority:
+Case report diagnosis; perioral and perigenital lesions
+
+licence_y_priority:
+CC BY-NC-SA 3.0
+
+figure_credit_review_priority:
+No separate credit found in XML; verify article page
+
+patient_level_split_required_priority:
+Yes
+
+independent_patient_count_priority:
+1
+
+assigned_modality_group_modality_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_priority:
+LICENCE_AND_LABEL_REVIEW
+
+patient_group_confidence_patient_priority:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_patient_priority:
+Two figures from the same published patient case, including before/after images.
+
+single_patient_classifier_eligibility_patient_priority:
+Conditional; same-patient split required
+
+final_image_status_priority:
+IMAGE_VERIFIED
+
+effective_target_class:
+Zinc deficiency
+
+figure_source:
+Figure 1
+
+source_patient_group_source:
+ZINC_PATIENT_3519260
+
+patient_group_confidence_source:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_source:
+Two figures from the same published patient case, including before/after images.
+
+single_patient_classifier_eligibility_source:
+Conditional; same-patient split required
+
+local_path_source:
+dataset\external_sources\zinc_expansion\PMC3519260_IJD-57-492-g001.jpg
+
+licence_x_source:
+CC BY-NC-SA 3.0
+
+assigned_modality_group_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_source:
+LICENCE_AND_LABEL_REVIEW
+
+target_class_source:
+Zinc deficiency
+
+clinical_context_source:
+Acquired zinc deficiency in adult female
+
+label_evidence_source:
+Case report diagnosis; perioral and perigenital lesions
+
+licence_y_source:
+CC BY-NC-SA 3.0
+
+figure_credit_review_source:
+No separate credit found in XML; verify article page
+
+patient_level_split_required_source:
+Yes
+
+independent_patient_count_source:
+1
+
+assigned_modality_group_modality_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_source:
+LICENCE_AND_LABEL_REVIEW
+
+patient_group_confidence_patient_source:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_patient_source:
+Two figures from the same published patient case, including before/after images.
+
+single_patient_classifier_eligibility_patient_source:
+Conditional; same-patient split required
+
+final_image_status_source:
+IMAGE_VERIFIED
+
+================================================================================
+SOURCE RECORD: PMC3519260_FIG2
+
+figure_priority:
+Figure 2
+
+source_patient_group_priority:
+ZINC_PATIENT_3519260
+
+patient_group_confidence_priority:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_priority:
+Two figures from the same published patient case, including before/after images.
+
+single_patient_classifier_eligibility_priority:
+Conditional; same-patient split required
+
+local_path_priority:
+dataset\external_sources\zinc_expansion\PMC3519260_IJD-57-492-g002.jpg
+
+licence_x_priority:
+CC BY-NC-SA 3.0
+
+assigned_modality_group_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_priority:
+LICENCE_AND_LABEL_REVIEW
+
+target_class_priority:
+Zinc deficiency
+
+clinical_context_priority:
+Acquired zinc deficiency in adult female
+
+label_evidence_priority:
+Same patient; clearance after two weeks of zinc therapy
+
+licence_y_priority:
+CC BY-NC-SA 3.0
+
+figure_credit_review_priority:
+No separate credit found in XML; verify article page
+
+patient_level_split_required_priority:
+Yes
+
+independent_patient_count_priority:
+1
+
+assigned_modality_group_modality_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_priority:
+LICENCE_AND_LABEL_REVIEW
+
+patient_group_confidence_patient_priority:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_patient_priority:
+Two figures from the same published patient case, including before/after images.
+
+single_patient_classifier_eligibility_patient_priority:
+Conditional; same-patient split required
+
+final_image_status_priority:
+IMAGE_VERIFIED
+
+effective_target_class:
+Zinc deficiency
+
+figure_source:
+Figure 2
+
+source_patient_group_source:
+ZINC_PATIENT_3519260
+
+patient_group_confidence_source:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_source:
+Two figures from the same published patient case, including before/after images.
+
+single_patient_classifier_eligibility_source:
+Conditional; same-patient split required
+
+local_path_source:
+dataset\external_sources\zinc_expansion\PMC3519260_IJD-57-492-g002.jpg
+
+licence_x_source:
+CC BY-NC-SA 3.0
+
+assigned_modality_group_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_source:
+LICENCE_AND_LABEL_REVIEW
+
+target_class_source:
+Zinc deficiency
+
+clinical_context_source:
+Acquired zinc deficiency in adult female
+
+label_evidence_source:
+Same patient; clearance after two weeks of zinc therapy
+
+licence_y_source:
+CC BY-NC-SA 3.0
+
+figure_credit_review_source:
+No separate credit found in XML; verify article page
+
+patient_level_split_required_source:
+Yes
+
+independent_patient_count_source:
+1
+
+assigned_modality_group_modality_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_source:
+LICENCE_AND_LABEL_REVIEW
+
+patient_group_confidence_patient_source:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_patient_source:
+Two figures from the same published patient case, including before/after images.
+
+single_patient_classifier_eligibility_patient_source:
+Conditional; same-patient split required
+
+final_image_status_source:
+IMAGE_VERIFIED
+
+================================================================================
+SOURCE RECORD: PMC11979562_FIG1
+
+figure_priority:
+Figure 1
+
+source_patient_group_priority:
+ZINC_PATIENT_11979562
+
+patient_group_confidence_priority:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_priority:
+Two figures from the same infant case, including before/after images.
+
+single_patient_classifier_eligibility_priority:
+Conditional; same-patient split required
+
+local_path_priority:
+dataset\external_sources\zinc_expansion\PMC11979562_DDG-23-509-g002.jpg
+
+licence_x_priority:
+CC BY-NC 4.0
+
+assigned_modality_group_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_priority:
+LICENCE_AND_LABEL_REVIEW
+
+target_class_priority:
+Zinc deficiency
+
+clinical_context_priority:
+Zinc deficiency-associated dermatitis in premature infant
+
+label_evidence_priority:
+Case report diagnosis; dermatitis and oral lesions
+
+licence_y_priority:
+CC BY-NC 4.0
+
+figure_credit_review_priority:
+No separate credit found in XML; verify article page
+
+patient_level_split_required_priority:
+Yes
+
+independent_patient_count_priority:
+1
+
+assigned_modality_group_modality_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_priority:
+LICENCE_AND_LABEL_REVIEW
+
+patient_group_confidence_patient_priority:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_patient_priority:
+Two figures from the same infant case, including before/after images.
+
+single_patient_classifier_eligibility_patient_priority:
+Conditional; same-patient split required
+
+final_image_status_priority:
+IMAGE_VERIFIED
+
+effective_target_class:
+Zinc deficiency
+
+figure_source:
+Figure 1
+
+source_patient_group_source:
+ZINC_PATIENT_11979562
+
+patient_group_confidence_source:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_source:
+Two figures from the same infant case, including before/after images.
+
+single_patient_classifier_eligibility_source:
+Conditional; same-patient split required
+
+local_path_source:
+dataset\external_sources\zinc_expansion\PMC11979562_DDG-23-509-g002.jpg
+
+licence_x_source:
+CC BY-NC 4.0
+
+assigned_modality_group_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_source:
+LICENCE_AND_LABEL_REVIEW
+
+target_class_source:
+Zinc deficiency
+
+clinical_context_source:
+Zinc deficiency-associated dermatitis in premature infant
+
+label_evidence_source:
+Case report diagnosis; dermatitis and oral lesions
+
+licence_y_source:
+CC BY-NC 4.0
+
+figure_credit_review_source:
+No separate credit found in XML; verify article page
+
+patient_level_split_required_source:
+Yes
+
+independent_patient_count_source:
+1
+
+assigned_modality_group_modality_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_source:
+LICENCE_AND_LABEL_REVIEW
+
+patient_group_confidence_patient_source:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_patient_source:
+Two figures from the same infant case, including before/after images.
+
+single_patient_classifier_eligibility_patient_source:
+Conditional; same-patient split required
+
+final_image_status_source:
+IMAGE_VERIFIED
+
+================================================================================
+SOURCE RECORD: PMC11979562_FIG2
+
+figure_priority:
+Figure 2
+
+source_patient_group_priority:
+ZINC_PATIENT_11979562
+
+patient_group_confidence_priority:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_priority:
+Two figures from the same infant case, including before/after images.
+
+single_patient_classifier_eligibility_priority:
+Conditional; same-patient split required
+
+local_path_priority:
+dataset\external_sources\zinc_expansion\PMC11979562_DDG-23-509-g001.jpg
+
+licence_x_priority:
+CC BY-NC 4.0
+
+assigned_modality_group_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_priority:
+LICENCE_AND_LABEL_REVIEW
+
+target_class_priority:
+Zinc deficiency
+
+clinical_context_priority:
+Zinc deficiency-associated dermatitis in premature infant
+
+label_evidence_priority:
+Same infant; improvement after zinc substitution
+
+licence_y_priority:
+CC BY-NC 4.0
+
+figure_credit_review_priority:
+No separate credit found in XML; verify article page
+
+patient_level_split_required_priority:
+Yes
+
+independent_patient_count_priority:
+1
+
+assigned_modality_group_modality_priority:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_priority:
+LICENCE_AND_LABEL_REVIEW
+
+patient_group_confidence_patient_priority:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_patient_priority:
+Two figures from the same infant case, including before/after images.
+
+single_patient_classifier_eligibility_patient_priority:
+Conditional; same-patient split required
+
+final_image_status_priority:
+IMAGE_VERIFIED
+
+effective_target_class:
+Zinc deficiency
+
+figure_source:
+Figure 2
+
+source_patient_group_source:
+ZINC_PATIENT_11979562
+
+patient_group_confidence_source:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_source:
+Two figures from the same infant case, including before/after images.
+
+single_patient_classifier_eligibility_source:
+Conditional; same-patient split required
+
+local_path_source:
+dataset\external_sources\zinc_expansion\PMC11979562_DDG-23-509-g001.jpg
+
+licence_x_source:
+CC BY-NC 4.0
+
+assigned_modality_group_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_source:
+LICENCE_AND_LABEL_REVIEW
+
+target_class_source:
+Zinc deficiency
+
+clinical_context_source:
+Zinc deficiency-associated dermatitis in premature infant
+
+label_evidence_source:
+Same infant; improvement after zinc substitution
+
+licence_y_source:
+CC BY-NC 4.0
+
+figure_credit_review_source:
+No separate credit found in XML; verify article page
+
+patient_level_split_required_source:
+Yes
+
+independent_patient_count_source:
+1
+
+assigned_modality_group_modality_source:
+CLINICAL_PHOTOGRAPH
+
+modality_decision_modality_source:
+LICENCE_AND_LABEL_REVIEW
+
+patient_group_confidence_patient_source:
+CONFIRMED_SAME_PATIENT_RELATIONSHIP
+
+patient_relationship_reason_patient_source:
+Two figures from the same infant case, including before/after images.
+
+single_patient_classifier_eligibility_patient_source:
+Conditional; same-patient split required
+
+final_image_status_source:
+IMAGE_VERIFIED
+
+================================================================================
+REPORT COMPLETED

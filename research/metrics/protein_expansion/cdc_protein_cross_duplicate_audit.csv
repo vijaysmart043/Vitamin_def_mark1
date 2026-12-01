@@ -1,0 +1,2 @@
+﻿new_image,comparison_image,exact_sha256_match,perceptual_hamming_distance,review_required
+dataset\external_sources\cdc_protein_expansion\PHIL_23681.jpg,dataset\external_sources\cdc_phil_review\PHIL_23681_lores.jpg,True,0,Yes

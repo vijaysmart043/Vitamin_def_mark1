@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block title %}Prediction History | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <p class="eyebrow">YOUR RECORDS</p>
+    <h1>Prediction History</h1>
+    <p>Review your completed AI prediction results.</p>
+</section>
+
+{% if predictions %}
+
+<div class="card-grid">
+
+    {% for prediction in predictions %}
+
+    <article class="feature-card">
+
+        <h2>{{ prediction.predicted_class or "Unavailable" }}</h2>
+
+        <p>
+            <strong>Confidence:</strong>
+            {% if prediction.confidence is not none %}
+                {{ "%.2f"|format(prediction.confidence * 100) }}%
+            {% else %}
+                Not recorded
+            {% endif %}
+        </p>
+
+        <p>
+            <strong>Model:</strong>
+            {{ prediction.model_name or "Not recorded" }}
+        </p>
+
+        <p>
+            <strong>Status:</strong>
+            {{ prediction.result_status }}
+        </p>
+
+        <p>
+            <strong>Date:</strong>
+            {{ prediction.created_at.strftime("%d-%m-%Y %H:%M") }}
+        </p>
+
+    </article>
+
+    {% endfor %}
+
+</div>
+
+{% else %}
+
+<article class="feature-card">
+    <h2>No prediction records yet</h2>
+    <p>
+        Your completed predictions will appear here after a validated
+        model has generated actual results.
+    </p>
+
+    <a class="primary-button"
+       href="{{ url_for('predictions.prediction') }}">
+        Open Prediction
+    </a>
+</article>
+
+{% endif %}
+
+{% endblock %}

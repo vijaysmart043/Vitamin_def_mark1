@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Register | VitaScan AI{% endblock %}
+
+{% block content %}
+<section class="auth-wrapper">
+    <div class="auth-card">
+        <p class="eyebrow">CREATE YOUR ACCOUNT</p>
+        <h1>Register</h1>
+        <p class="muted">Create an account to access your research dashboard.</p>
+
+        <form method="POST">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text"
+                   minlength="3" maxlength="80" required
+                   autocomplete="username">
+
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email"
+                   maxlength="150" required autocomplete="email">
+
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password"
+                   minlength="8" required autocomplete="new-password">
+
+            <label for="confirm_password">Confirm password</label>
+            <input id="confirm_password" name="confirm_password"
+                   type="password" minlength="8" required
+                   autocomplete="new-password">
+
+            <button class="primary-button full-width" type="submit">
+                Create Account
+            </button>
+        </form>
+
+        <p class="auth-footer">
+            Already registered?
+            <a href="{{ url_for('auth.login') }}">Log in</a>
+        </p>
+    </div>
+</section>
+{% endblock %}

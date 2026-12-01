@@ -1,0 +1,4 @@
+phil_id,image_url,download_status,local_path,image_bytes,training_approved
+2435,https://wwwn.cdc.gov/phil///phil_images/20021118/22/PHIL_2435_lores.jpg,Downloaded - pending review,dataset\external_sources\cdc_verified_collection\PHIL_2435_lores.jpg,62168,No
+6902,https://wwwn.cdc.gov/phil///PHIL_Images/20050210/b7796111f9474c618975dec6329256c3/6902_lores.jpg,Downloaded - pending review,dataset\external_sources\cdc_verified_collection\PHIL_6902_lores.jpg,32870,No
+6904,https://wwwn.cdc.gov/phil///PHIL_Images/20050210/6f406b1291f84f839561124ec8f20757/6904_lores.jpg,Downloaded - pending review,dataset\external_sources\cdc_verified_collection\PHIL_6904_lores.jpg,91290,No

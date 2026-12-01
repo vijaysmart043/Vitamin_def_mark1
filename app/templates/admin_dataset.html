@@ -1,0 +1,773 @@
+
+{% extends "base.html" %}
+
+{% block title %}Dataset Management | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<style>
+    .dataset-page {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding-bottom: 40px;
+    }
+
+    .dataset-card {
+        background: var(--card-bg, #fff);
+        border: 1px solid var(--border-color, #e5e5e5);
+        border-radius: 13px;
+        padding: 22px;
+        margin-bottom: 22px;
+        min-width: 0;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.035);
+    }
+
+    .dataset-card h2 {
+        margin-top: 0;
+    }
+
+    .dataset-stats {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+        margin: 22px 0;
+    }
+
+    .dataset-stat {
+        padding: 18px;
+        border: 1px solid var(--border-color, #e5e5e5);
+        background: var(--card-bg, #fff);
+        border-radius: 12px;
+        min-width: 0;
+    }
+
+    .dataset-stat small {
+        display: block;
+        color: #777;
+        margin-bottom: 9px;
+    }
+
+    .dataset-stat strong {
+        font-size: 27px;
+        overflow-wrap: anywhere;
+    }
+
+    .dataset-stat.pending {
+        border-left: 4px solid #d69a28;
+    }
+
+    .dataset-stat.rejected {
+        border-left: 4px solid #c84a4a;
+    }
+
+    .dataset-stat.approved {
+        border-left: 4px solid #398b51;
+    }
+
+    .dataset-form-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 18px;
+    }
+
+    .dataset-form label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 7px;
+    }
+
+    .dataset-form input,
+    .dataset-form select {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 11px;
+        border: 1px solid var(--border-color, #ccc);
+        border-radius: 7px;
+        margin-bottom: 16px;
+        font: inherit;
+    }
+
+    .dataset-toolbar {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 12px;
+        margin: 18px 0;
+    }
+
+    .dataset-toolbar input,
+    .dataset-toolbar select {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 11px;
+        border: 1px solid var(--border-color, #ccc);
+        border-radius: 7px;
+        font: inherit;
+        min-width: 0;
+    }
+
+    .dataset-record-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .dataset-record {
+        border: 1px solid var(--border-color, #e5e5e5);
+        background: var(--card-bg, #fff);
+        padding: 19px;
+        border-radius: 12px;
+        min-width: 0;
+    }
+
+    .dataset-record h3 {
+        margin-top: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .dataset-record p {
+        overflow-wrap: anywhere;
+    }
+
+    .dataset-badge {
+        display: inline-block;
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-size: 11px;
+        font-weight: 700;
+        background: #eeeeee;
+        color: #444;
+    }
+
+    .dataset-badge.pending {
+        background: #fff1cf;
+        color: #805600;
+    }
+
+    .dataset-badge.rejected {
+        background: #fde2e2;
+        color: #a32222;
+    }
+
+    .dataset-badge.approved {
+        background: #dff4e5;
+        color: #176534;
+    }
+
+    .dataset-badge.test {
+        background: #e9edf2;
+        color: #435064;
+    }
+
+    .dataset-class-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .dataset-class-item {
+        padding: 12px;
+        background: var(--background-secondary, #f7f7f7);
+        border-radius: 8px;
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .dataset-class-item span:first-child {
+        overflow-wrap: anywhere;
+    }
+
+    .dataset-class-item strong {
+        white-space: nowrap;
+    }
+
+    .dataset-empty {
+        padding: 25px;
+        text-align: center;
+        color: #777;
+        background: var(--background-secondary, #f7f7f7);
+        border-radius: 10px;
+    }
+
+    .dataset-note {
+        font-size: 13px;
+        color: #777;
+        line-height: 1.6;
+    }
+
+    .dataset-review-link {
+        display: inline-block;
+        margin-top: 8px;
+        font-weight: 700;
+    }
+
+    .dataset-record[hidden] {
+        display: none !important;
+    }
+
+    @media (max-width: 850px) {
+        .dataset-stats {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .dataset-toolbar {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @media (max-width: 600px) {
+        .dataset-form-grid,
+        .dataset-record-grid,
+        .dataset-class-list {
+            grid-template-columns: 1fr;
+        }
+
+        .dataset-toolbar {
+            grid-template-columns: 1fr;
+        }
+
+        .dataset-card {
+            padding: 16px;
+        }
+    }
+</style>
+
+<div class="dataset-page">
+
+    <!-- PAGE HEADER -->
+
+    <section class="page-heading">
+        <p class="eyebrow">ADMINISTRATION / RESEARCH QUALITY CONTROL</p>
+
+        <h1>Dataset Management</h1>
+
+        <p>
+            Register research images, inspect provenance and manage
+            clinical evidence, rights and training approval.
+        </p>
+    </section>
+
+
+    <!-- SUMMARY CALCULATIONS -->
+
+    {% set ns = namespace(
+        total=records|length,
+        pending=0,
+        rejected=0,
+        approved=0,
+        test=0,
+        classes={}
+    ) %}
+
+    {% for record in records %}
+
+        {% if record.review_status in ["PENDING", "PENDING_FINAL_APPROVAL", "REVIEW_CHECKS_PASSED"] %}
+            {% set ns.pending = ns.pending + 1 %}
+        {% endif %}
+
+        {% if record.review_status == "REJECTED" %}
+            {% set ns.rejected = ns.rejected + 1 %}
+        {% endif %}
+
+        {% if record.training_approved %}
+            {% set ns.approved = ns.approved + 1 %}
+        {% endif %}
+
+        {% if record.review_status == "TEST_ONLY" %}
+            {% set ns.test = ns.test + 1 %}
+        {% endif %}
+
+        {% set current_count = ns.classes.get(record.target_class, 0) %}
+        {% set _ = ns.classes.update({record.target_class: current_count + 1}) %}
+
+    {% endfor %}
+
+
+    <!-- DATASET SUMMARY -->
+
+    <section class="dataset-stats">
+
+        <div class="dataset-stat">
+            <small>Total Research Records</small>
+            <strong>{{ ns.total }}</strong>
+        </div>
+
+        <div class="dataset-stat pending">
+            <small>Pending Review</small>
+            <strong>{{ ns.pending }}</strong>
+        </div>
+
+        <div class="dataset-stat rejected">
+            <small>Rejected Records</small>
+            <strong>{{ ns.rejected }}</strong>
+        </div>
+
+        <div class="dataset-stat approved">
+            <small>Approved for Training</small>
+            <strong>{{ ns.approved }}</strong>
+        </div>
+
+    </section>
+
+
+    <!-- ADD DATASET RECORD -->
+
+    <section class="dataset-card">
+
+        <h2>Add Dataset Record</h2>
+
+        <p class="dataset-note">
+            Register a research image using its original source,
+            project-relative path, target class and patient-group
+            information.
+        </p>
+
+        <form method="POST" class="dataset-form">
+
+            <input
+                type="hidden"
+                name="csrf_token"
+                value="{{ csrf_token() }}"
+            >
+
+            <div class="dataset-form-grid">
+
+                <div>
+                    <label for="image_id">Image ID</label>
+
+                    <input
+                        type="text"
+                        id="image_id"
+                        name="image_id"
+                        required
+                        maxlength="100"
+                        placeholder="Unique research image ID"
+                    >
+                </div>
+
+                <div>
+                    <label for="image_path">
+                        Project-relative Image Path
+                    </label>
+
+                    <input
+                        type="text"
+                        id="image_path"
+                        name="image_path"
+                        placeholder="dataset/example/image.jpg"
+                        required
+                        maxlength="500"
+                    >
+                </div>
+
+                <div>
+                    <label for="target_class">Target Class</label>
+
+                    <select
+                        id="target_class"
+                        name="target_class"
+                        required
+                    >
+                        <option value="">Select deficiency class</option>
+
+                        {% for target in target_classes %}
+                            <option value="{{ target }}">
+                                {{ target }}
+                            </option>
+                        {% endfor %}
+
+                    </select>
+                </div>
+
+                <div>
+                    <label for="source_name">Source Name</label>
+
+                    <input
+                        type="text"
+                        id="source_name"
+                        name="source_name"
+                        required
+                        maxlength="200"
+                    >
+                </div>
+
+                <div>
+                    <label for="source_url">Source URL</label>
+
+                    <input
+                        type="url"
+                        id="source_url"
+                        name="source_url"
+                        required
+                        maxlength="500"
+                    >
+                </div>
+
+                <div>
+                    <label for="patient_group">
+                        Patient Group / Patient Identifier
+                    </label>
+
+                    <input
+                        type="text"
+                        id="patient_group"
+                        name="patient_group"
+                        required
+                        maxlength="150"
+                    >
+                </div>
+
+                <div>
+                    <label for="modality">Image Modality</label>
+
+                    <input
+                        type="text"
+                        id="modality"
+                        name="modality"
+                        placeholder="Clinical photograph, microscopy, X-ray"
+                        required
+                        maxlength="100"
+                    >
+                </div>
+
+                <div>
+                    <label for="licence">Licence Information</label>
+
+                    <input
+                        type="text"
+                        id="licence"
+                        name="licence"
+                        required
+                        maxlength="150"
+                    >
+                </div>
+
+            </div>
+
+            <button type="submit" class="primary-button">
+                Add Dataset Record
+            </button>
+
+        </form>
+
+        <p class="dataset-note">
+            New records are automatically marked PENDING.
+            Registration does not grant clinical approval, copyright
+            permission or training eligibility.
+        </p>
+
+    </section>
+
+
+    <!-- CLASS DISTRIBUTION -->
+
+    <section class="dataset-card">
+
+        <h2>Research Class Distribution</h2>
+
+        <p class="dataset-note">
+            Number of registered records per target class.
+            These counts do not represent approved training samples.
+        </p>
+
+        <div class="dataset-class-list">
+
+            {% for target in target_classes %}
+
+                <div class="dataset-class-item">
+
+                    <span>{{ target }}</span>
+
+                    <strong>
+                        {{ ns.classes.get(target, 0) }}
+                    </strong>
+
+                </div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+    <!-- RECORD SEARCH AND FILTERS -->
+
+    <section class="dataset-card">
+
+        <h2>Registered Dataset Records</h2>
+
+        <p>
+            Total records: <strong>{{ ns.total }}</strong>
+            <span id="visible-record-count"></span>
+        </p>
+
+        <div class="dataset-toolbar">
+
+            <input
+                type="search"
+                id="dataset-search"
+                placeholder="Search ID, source or patient group..."
+                aria-label="Search dataset records"
+            >
+
+            <select id="filter-class" aria-label="Filter by target class">
+                <option value="">All Target Classes</option>
+
+                {% for target in target_classes %}
+                    <option value="{{ target|lower }}">
+                        {{ target }}
+                    </option>
+                {% endfor %}
+
+            </select>
+
+            <select id="filter-modality" aria-label="Filter by modality">
+                <option value="">All Modalities</option>
+
+                {% for modality in records|map(attribute="modality")|select|unique|sort %}
+                    <option value="{{ modality|lower }}">
+                        {{ modality }}
+                    </option>
+                {% endfor %}
+
+            </select>
+
+            <select id="filter-status" aria-label="Filter by review status">
+                <option value="">All Review Statuses</option>
+                <option value="pending">Pending</option>
+                <option value="pending_final_approval">Pending Final Approval</option>
+                <option value="review_checks_passed">Review Checks Passed</option>
+                <option value="rejected">Rejected</option>
+                <option value="approved_for_training">Approved for Training</option>
+                <option value="test_only">Test Only</option>
+            </select>
+
+        </div>
+
+
+        {% if records %}
+
+            <div class="dataset-record-grid" id="dataset-record-list">
+
+                {% for record in records %}
+
+                    <article
+                        class="dataset-record"
+                        data-search="{{ (
+                            record.image_id ~ ' ' ~
+                            (record.source_name or '') ~ ' ' ~
+                            (record.patient_group or '')
+                        )|lower }}"
+                        data-class="{{ record.target_class|lower }}"
+                        data-modality="{{ (record.modality or '')|lower }}"
+                        data-status="{{ record.review_status|lower }}"
+                    >
+
+                        <h3>{{ record.image_id }}</h3>
+
+                        <p>
+                            <strong>Target Class:</strong>
+                            {{ record.target_class }}
+                        </p>
+
+                        <p>
+                            <strong>Source:</strong>
+                            {{ record.source_name or "Not recorded" }}
+                        </p>
+
+                        <p>
+                            <strong>Patient Group:</strong>
+                            {{ record.patient_group or "Not recorded" }}
+                        </p>
+
+                        <p>
+                            <strong>Modality:</strong>
+                            {{ record.modality or "Not recorded" }}
+                        </p>
+
+                        <p>
+                            <strong>Licence field:</strong>
+                            {{ record.licence or "Not recorded" }}
+                        </p>
+
+                        <p>
+                            <strong>Review Status:</strong>
+
+                            {% if record.review_status == "REJECTED" %}
+                                <span class="dataset-badge rejected">
+                                    REJECTED
+                                </span>
+
+                            {% elif record.review_status == "APPROVED_FOR_TRAINING" %}
+                                <span class="dataset-badge approved">
+                                    APPROVED
+                                </span>
+
+                            {% elif record.review_status == "TEST_ONLY" %}
+                                <span class="dataset-badge test">
+                                    TEST ONLY
+                                </span>
+
+                            {% elif record.review_status in ["PENDING", "PENDING_FINAL_APPROVAL"] %}
+                                <span class="dataset-badge pending">
+                                    {{ record.review_status }}
+                                </span>
+
+                            {% else %}
+                                <span class="dataset-badge">
+                                    {{ record.review_status }}
+                                </span>
+                            {% endif %}
+
+                        </p>
+
+                        <p>
+                            <strong>Training Approval:</strong>
+
+                            {% if record.training_approved %}
+                                <span class="dataset-badge approved">
+                                    YES
+                                </span>
+                            {% else %}
+                                <span class="dataset-badge pending">
+                                    NO
+                                </span>
+                            {% endif %}
+
+                        </p>
+
+                        {% if record.review_status != "TEST_ONLY" %}
+
+                            <a
+                                class="dataset-review-link"
+                                href="{{ url_for(
+                                    'dataset.review_dataset_record',
+                                    record_id=record.id
+                                ) }}"
+                            >
+                                Review Research Record →
+                            </a>
+
+                        {% else %}
+
+                            <p>
+                                <strong>
+                                    Test-only record — not eligible for
+                                    research review.
+                                </strong>
+                            </p>
+
+                        {% endif %}
+
+                    </article>
+
+                {% endfor %}
+
+            </div>
+
+            <div
+                id="dataset-no-results"
+                class="dataset-empty"
+                hidden
+            >
+                No records match the selected search or filters.
+            </div>
+
+        {% else %}
+
+            <div class="dataset-empty">
+                No dataset records have been registered yet.
+            </div>
+
+        {% endif %}
+
+    </section>
+
+
+    <p class="dataset-note">
+        VitaScan AI — Experimental academic research project.
+        Dataset registration, technical verification and administrator
+        review are separate stages. No record should enter model training
+        without documented evidence and final approval.
+    </p>
+
+</div>
+
+
+<!-- CLIENT-SIDE SEARCH AND FILTERS -->
+
+<script>
+(function () {
+    const search = document.getElementById("dataset-search");
+    const classFilter = document.getElementById("filter-class");
+    const modalityFilter = document.getElementById("filter-modality");
+    const statusFilter = document.getElementById("filter-status");
+
+    const records = Array.from(
+        document.querySelectorAll(".dataset-record")
+    );
+
+    const count = document.getElementById("visible-record-count");
+    const noResults = document.getElementById("dataset-no-results");
+
+    if (!search || !count) {
+        return;
+    }
+
+    function filterRecords() {
+        const query = search.value.trim().toLowerCase();
+        const selectedClass = classFilter.value;
+        const selectedModality = modalityFilter.value;
+        const selectedStatus = statusFilter.value;
+
+        let visible = 0;
+
+        records.forEach(function (record) {
+            const matchesSearch =
+                record.dataset.search.includes(query);
+
+            const matchesClass =
+                !selectedClass ||
+                record.dataset.class === selectedClass;
+
+            const matchesModality =
+                !selectedModality ||
+                record.dataset.modality === selectedModality;
+
+            const matchesStatus =
+                !selectedStatus ||
+                record.dataset.status === selectedStatus;
+
+            const matches =
+                matchesSearch &&
+                matchesClass &&
+                matchesModality &&
+                matchesStatus;
+
+            record.hidden = !matches;
+
+            if (matches) {
+                visible += 1;
+            }
+        });
+
+        count.textContent =
+            " | Showing " + visible + " of " + records.length;
+
+        if (noResults) {
+            noResults.hidden = visible !== 0;
+        }
+    }
+
+    search.addEventListener("input", filterRecords);
+    classFilter.addEventListener("change", filterRecords);
+    modalityFilter.addEventListener("change", filterRecords);
+    statusFilter.addEventListener("change", filterRecords);
+
+    filterRecords();
+})();
+</script>
+
+{% endblock %}

@@ -1,0 +1,50 @@
+====================================================================
+FINAL P1 ATTRIBUTION EVIDENCE AUDIT
+====================================================================
+Records audited: 8
+Unique source IDs: 8
+
+SOURCE FAMILIES:
+source_family
+Europe PMC    5
+CDC PHIL      3
+
+EVIDENCE COMPLETENESS:
+citation_present: 8/8
+proposed_attribution_present: 8/8
+source_url_present: 8/8
+reuse_conditions_present: 8/8
+source_review_recorded: 8/8
+figure_credit_review_recorded: 8/8
+licence_evidence_recorded: 8/8
+rights_source_url_present: 8/8
+licence_consistent: 8/8
+
+ATTRIBUTION STATUS:
+attribution_status
+PENDING    8
+
+FIGURE-CREDIT STATUS:
+figure_credit_status
+PENDING    8
+
+RIGHTS DECISIONS:
+rights_decision
+HOLD    8
+
+RECORD-LEVEL RESULTS:
+1701 (CDC PHIL): ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+2435 (CDC PHIL): ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+20259 (CDC PHIL): ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+PMC7260157_FIG1 (Europe PMC): ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+PMC3519260_FIG1 (Europe PMC): ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+PMC3519260_FIG2 (Europe PMC): ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+PMC11979562_FIG1 (Europe PMC): ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+PMC11979562_FIG2 (Europe PMC): ATTRIBUTION_SIGNOFF_PENDING; FIGURE_CREDIT_SIGNOFF_PENDING
+
+FINAL SAFETY CHECK:
+Rights HOLD: 8/8
+Training NO: 8/8
+No attribution or figure-credit status was changed.
+No training approval or dataset partition was changed.
+This audit checks register consistency, not legal clearance.

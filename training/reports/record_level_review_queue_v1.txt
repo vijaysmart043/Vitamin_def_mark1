@@ -1,0 +1,35 @@
+RECORD-LEVEL REVIEW QUEUE — VERSION 1
+========================================================================
+Source records: 59
+Queue records: 59
+Unique source keys: 59
+
+QUEUE STATUS
+------------------------------------------------------------------------
+REVIEW_REQUIRED: 59
+
+REVIEW ACTION FREQUENCY
+------------------------------------------------------------------------
+OUTSTANDING_REVIEW_ITEMS_PRESENT: 59
+FINAL_TRAINING_APPROVAL_OUTSTANDING: 59
+PATIENT_SAFE_PARTITION_NOT_ASSIGNED: 59
+FINAL_TARGET_ADJUDICATION_REQUIRED: 54
+ADMIN_CLINICAL_REVIEW_REQUIRED: 54
+ADMIN_RIGHTS_REVIEW_REQUIRED: 54
+FIGURE_CREDIT_REVIEW_REQUIRED: 54
+ADMIN_PATIENT_GROUP_REVIEW_REQUIRED: 54
+MODALITY_REVIEW_REQUIRED: 48
+PATIENT_INDEPENDENCE_REVIEW_REQUIRED: 45
+IMAGE_VALIDATION_REVIEW_REQUIRED: 9
+IMAGE_VERIFICATION_REQUIRED: 6
+
+IMPORTANT INTERPRETATION
+------------------------------------------------------------------------
+Candidate and clinical proposed labels are preserved separately.
+They are not promoted to final training labels.
+No administrator decision or training approval was changed.
+No patient split or dataset partition was assigned.
+No image was copied, moved or loaded.
+The source register, readiness gate and SQLite database were not modified.
+
+CSV: C:\Users\FRIDAY.GANTA\OneDrive\Desktop\Vitamin_Deficiency_Detection\research\metrics\record_level_review_queue_v1.csv

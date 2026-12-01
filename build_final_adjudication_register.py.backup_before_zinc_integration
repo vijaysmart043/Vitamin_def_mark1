@@ -1,0 +1,485 @@
+
+from pathlib import Path
+from datetime import datetime
+import hashlib
+import shutil
+
+import pandas as pd
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent
+BASE = ROOT / "research" / "metrics"
+
+MASTER_FILE = BASE / "patient_level_split_register_v2.csv"
+MANIFEST_FILE = BASE / "consolidated_training_candidate_manifest.csv"
+ELIGIBILITY_FILE = BASE / "source_eligibility_register.csv"
+MODALITY_FILE = BASE / "modality_architecture_register.csv"
+PATIENT_FILE = BASE / "patient_group_confidence_register.csv"
+
+OUTPUT_FILE = BASE / "final_record_adjudication_register.csv"
+KEYS = ["source_family", "source_record_id"]
+
+
+def load_csv(path):
+    if not path.exists():
+        raise FileNotFoundError(f"Required file not found: {path}")
+
+    return pd.read_csv(path, dtype=str).fillna("")
+
+
+def validate_keys(name, frame):
+    missing = [column for column in KEYS if column not in frame.columns]
+
+    if missing:
+        raise ValueError(f"{name}: missing join columns: {missing}")
+
+    if frame.duplicated(KEYS).any():
+        raise ValueError(f"{name}: duplicate source keys detected.")
+
+
+def sha256_file(path):
+    digest = hashlib.sha256()
+
+    with path.open("rb") as file:
+        for chunk in iter(lambda: file.read(1024 * 1024), b""):
+            digest.update(chunk)
+
+    return digest.hexdigest()
+
+
+def verify_manifest_image(row):
+    relative_path = str(row.get("image_path", "")).strip()
+    expected_hash = str(row.get("expected_sha256", "")).strip().lower()
+
+    if not relative_path or not expected_hash:
+        return False, "", "IMAGE_PATH_OR_EXPECTED_HASH_MISSING"
+
+    path = Path(relative_path)
+
+    if not path.is_absolute():
+        path = ROOT / path
+
+    if not path.is_file():
+        return False, "", "IMAGE_FILE_MISSING"
+
+    try:
+        with Image.open(path) as image:
+            image.verify()
+
+        actual_hash = sha256_file(path)
+
+    except Exception as error:
+        return False, "", f"IMAGE_VALIDATION_ERROR: {error}"
+
+    if actual_hash.lower() != expected_hash:
+        return False, actual_hash, "SHA256_MISMATCH"
+
+    return True, actual_hash, "VERIFIED"
+
+
+def synchronize_master_images(master, manifest):
+    required = [
+        "source_family",
+        "source_record_id",
+        "image_path",
+        "expected_sha256",
+    ]
+
+    missing = [column for column in required if column not in manifest.columns]
+
+    if missing:
+        raise ValueError(f"Manifest missing columns: {missing}")
+
+    # Verify each image using its physical file and SHA-256.
+    checks = manifest.apply(
+        verify_manifest_image,
+        axis=1,
+        result_type="expand",
+    )
+
+    manifest = manifest.copy()
+    manifest["physical_check_passed"] = checks[0]
+    manifest["actual_sha256_checked"] = checks[1]
+    manifest["physical_check_reason"] = checks[2]
+
+    verified = manifest[manifest["physical_check_passed"]].copy()
+
+    # Ensure all target columns exist in the master.
+    image_columns = [
+        "image_path",
+        "local_path",
+        "file_exists",
+        "image_valid",
+        "sha256_matches",
+        "physical_file_verified",
+        "final_image_status",
+        "expected_sha256",
+        "actual_sha256",
+    ]
+
+    for column in image_columns:
+        if column not in master.columns:
+            master[column] = ""
+
+    updated = 0
+    unmatched = []
+
+    # IMPORTANT: update the original master DataFrame directly.
+    for _, row in verified.iterrows():
+        source_family = str(row["source_family"]).strip()
+        source_record_id = str(row["source_record_id"]).strip()
+
+        mask = (
+            (master["source_family"].astype(str).str.strip() == source_family)
+            & (
+                master["source_record_id"].astype(str).str.strip()
+                == source_record_id
+            )
+        )
+
+        matching_indices = master.index[mask].tolist()
+
+        if len(matching_indices) == 0:
+            unmatched.append((source_family, source_record_id))
+            continue
+
+        if len(matching_indices) != 1:
+            raise ValueError(
+                f"Expected exactly one master record for "
+                f"{source_family}/{source_record_id}; "
+                f"found {len(matching_indices)}."
+            )
+
+        index = matching_indices[0]
+        relative_path = str(row["image_path"]).strip()
+        expected_hash = str(row["expected_sha256"]).strip()
+        actual_hash = str(row["actual_sha256_checked"]).strip()
+
+        values = {
+            "image_path": relative_path,
+            "local_path": relative_path,
+            "file_exists": "True",
+            "image_valid": "True",
+            "sha256_matches": "True",
+            "physical_file_verified": "Yes",
+            "final_image_status": "IMAGE_VERIFIED",
+            "expected_sha256": expected_hash,
+            "actual_sha256": actual_hash,
+        }
+
+        for column, value in values.items():
+            master.at[index, column] = value
+
+        updated += 1
+
+    print("\nIMAGE MANIFEST SYNCHRONIZATION")
+    print("Manifest records:", len(manifest))
+    print("Physically verified manifest images:", len(verified))
+    print("Master records updated:", updated)
+    print("Unmatched verified records:", len(unmatched))
+    print(
+        "Manifest images not verified:",
+        int((~manifest["physical_check_passed"]).sum()),
+    )
+
+    if unmatched:
+        print("\nUNMATCHED RECORDS:")
+        for item in unmatched:
+            print(item)
+
+    # Do not proceed if any verified manifest record failed to match.
+    if unmatched:
+        raise ValueError(
+            "Some verified manifest records could not be matched. "
+            "Final register was not written."
+        )
+
+    # Explicitly verify the three recovered CDC records.
+    required_recovered_ids = {"19452", "21255", "28700"}
+
+    for record_id in required_recovered_ids:
+        mask = (
+            (master["source_family"] == "CDC PHIL")
+            & (master["source_record_id"] == record_id)
+        )
+
+        if int(mask.sum()) != 1:
+            raise ValueError(
+                f"Recovered CDC record {record_id} is missing or duplicated."
+            )
+
+        row = master.loc[mask].iloc[0]
+
+        if (
+            row["physical_file_verified"] != "Yes"
+            or row["final_image_status"] != "IMAGE_VERIFIED"
+            or not str(row["image_path"]).strip()
+        ):
+            raise ValueError(
+                f"Recovered CDC record {record_id} failed synchronization."
+            )
+
+    print("Recovered CDC records 19452, 21255 and 28700: VERIFIED")
+
+    return master
+
+
+def build_review_status(row):
+    issues = []
+
+    if row["final_image_status"] != "IMAGE_VERIFIED":
+        issues.append("IMAGE_NOT_VERIFIED")
+
+    if not str(row.get("clinical_proposed_target_class", "")).strip():
+        issues.append("TARGET_LABEL_NOT_ESTABLISHED")
+
+    if not str(row.get("clinical_evidence_category", "")).strip():
+        issues.append("CLINICAL_EVIDENCE_MISSING")
+
+    if row.get("patient_group_confidence", "") in [
+        "UNKNOWN_PATIENT_IDENTITY",
+        "SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN",
+        "POSSIBLE_LINK_CONSERVATIVE_GROUP",
+    ]:
+        issues.append("PATIENT_INDEPENDENCE_REVIEW")
+
+    if row.get("assigned_modality_group", "") in [
+        "GROUP_PHOTOGRAPH",
+        "UNKNOWN_OR_UNRESOLVED",
+    ]:
+        issues.append("MODALITY_REVIEW_OR_EXCLUSION")
+
+    if (
+        not str(row.get("licence", "")).strip()
+        and not str(row.get("copyright_status", "")).strip()
+    ):
+        issues.append("LICENCE_REVIEW")
+
+    return (
+        "; ".join(issues)
+        if issues
+        else "MANUAL_CLINICAL_REVIEW_REQUIRED"
+    )
+
+
+def main():
+    master = load_csv(MASTER_FILE)
+    manifest = load_csv(MANIFEST_FILE)
+    eligibility = load_csv(ELIGIBILITY_FILE)
+    modality = load_csv(MODALITY_FILE)
+    patient = load_csv(PATIENT_FILE)
+
+    for name, frame in [
+        ("Master", master),
+        ("Manifest", manifest),
+        ("Eligibility", eligibility),
+        ("Modality", modality),
+        ("Patient", patient),
+    ]:
+        validate_keys(name, frame)
+
+    original_count = len(master)
+
+    master = synchronize_master_images(master, manifest)
+
+    if len(master) != original_count:
+        raise ValueError("Master record count changed unexpectedly.")
+
+
+    
+
+    result = master.copy()
+
+    eligibility_columns = [
+        "source_family",
+        "source_record_id",
+        "clinical_proposed_target_class",
+        "clinical_evidence_category",
+        "clinical_review_decision",
+        "clinical_clinical_review_reason",
+        "clinical_cdc_caption_excerpt",
+        "adjudication_proposed_target",
+        "adjudication_evidence_category",
+        "adjudication_review_decision",
+        "adjudication_decision_reason",
+        "target_class",
+        "clinical_context",
+        "label_evidence",
+        "licence",
+        "commercial_use",
+        "adaptation",
+        "figure_credit_review",
+        "review_decision",
+        "patient_level_split_required",
+        "independent_patient_count",
+    ]
+
+    eligibility_columns = [
+        column for column in eligibility_columns
+        if column in eligibility.columns
+    ]
+
+
+    # Preserve original candidate-manifest labels separately from
+    # clinical review and final adjudication fields.
+    candidate_columns = [
+        "source_family",
+        "source_record_id",
+        "target_class",
+        "clinical_evidence_category",
+        "clinical_review_decision",
+        "rights_decision",
+        "training_approval_final",
+        "final_training_decision",
+        "image_origin",
+    ]
+
+    candidate_columns = [
+        column for column in candidate_columns
+        if column in manifest.columns
+    ]
+
+    candidate_manifest = manifest[candidate_columns].copy()
+
+    candidate_manifest = candidate_manifest.rename(columns={
+        "target_class": "candidate_target_class",
+        "clinical_evidence_category": "candidate_clinical_evidence",
+        "clinical_review_decision": "candidate_clinical_review_status",
+        "rights_decision": "candidate_rights_decision",
+        "training_approval_final": "candidate_training_approval",
+        "final_training_decision": "candidate_training_decision",
+        "image_origin": "candidate_image_origin",
+    })
+
+    result = result.merge(
+        candidate_manifest,
+        on=KEYS,
+        how="left",
+        validate="one_to_one",
+    )
+
+
+    result = result.merge(
+        eligibility[eligibility_columns],
+        on=KEYS,
+        how="left",
+        validate="one_to_one",
+    )
+
+    modality_columns = [
+        "source_family",
+        "source_record_id",
+        "assigned_modality_group",
+        "modality_decision",
+    ]
+
+    result = result.merge(
+        modality[modality_columns],
+        on=KEYS,
+        how="left",
+        validate="one_to_one",
+        suffixes=("", "_modality"),
+    )
+
+    patient_columns = [
+        "source_family",
+        "source_record_id",
+        "patient_group_confidence",
+        "patient_relationship_reason",
+        "single_patient_classifier_eligibility",
+    ]
+
+    result = result.merge(
+        patient[patient_columns],
+        on=KEYS,
+        how="left",
+        validate="one_to_one",
+        suffixes=("", "_patient"),
+    )
+
+    result["final_image_status"] = result[
+        "physical_file_verified"
+    ].map({
+        "Yes": "IMAGE_VERIFIED",
+        "No": "NO_VERIFIED_IMAGE",
+    }).fillna("NO_VERIFIED_IMAGE")
+
+    result["outstanding_review_items"] = result.apply(
+        build_review_status,
+        axis=1,
+    )
+
+    # Training remains blocked. No partition is assigned.
+    result["training_approval_final"] = "No"
+    result["dataset_partition"] = "NOT_ASSIGNED"
+    result["final_training_decision"] = "NOT_APPROVED_PENDING_REVIEW"
+
+    if len(result) != original_count:
+        raise ValueError("Final record count differs from master record count.")
+
+    if result[KEYS].duplicated().any():
+        raise ValueError("Duplicate source records detected.")
+
+    if not (result["training_approval_final"] == "No").all():
+        raise ValueError("Training approval safety check failed.")
+
+    if not (result["dataset_partition"] == "NOT_ASSIGNED").all():
+        raise ValueError("Unexpected dataset partition assignment.")
+
+    # Write to a temporary file first.
+    temporary_file = OUTPUT_FILE.with_name(
+        OUTPUT_FILE.stem + "_temporary" + OUTPUT_FILE.suffix
+    )
+
+    result.to_csv(temporary_file, index=False, encoding="utf-8-sig")
+
+    # Back up the current final register, then replace it.
+    if OUTPUT_FILE.exists():
+        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+        backup_file = OUTPUT_FILE.with_name(
+            f"{OUTPUT_FILE.stem}_backup_{timestamp}{OUTPUT_FILE.suffix}"
+        )
+
+        shutil.copy2(OUTPUT_FILE, backup_file)
+        print("\nPrevious final register backed up to:", backup_file)
+
+    temporary_file.replace(OUTPUT_FILE)
+
+    print("\n========== FINAL RECORD ADJUDICATION REGISTER ==========")
+    print("Records:", len(result))
+    print("Unique source records:", result[KEYS].drop_duplicates().shape[0])
+
+    print("\nIMAGE STATUS:")
+    print(result["final_image_status"].value_counts().to_string())
+
+    print("\nTRAINING APPROVAL:")
+    print(result["training_approval_final"].value_counts().to_string())
+
+    print("\nDATASET PARTITION:")
+    print(result["dataset_partition"].value_counts().to_string())
+
+    print("\nRECOVERED CDC IMAGE CHECK:")
+    recovered = result[
+        (result["source_family"] == "CDC PHIL")
+        & result["source_record_id"].isin(["19452", "21255", "28700"])
+    ]
+
+    print(
+        recovered[
+            [
+                "source_record_id",
+                "image_path",
+                "physical_file_verified",
+                "final_image_status",
+            ]
+        ].to_string(index=False)
+    )
+
+    print("\nOUTPUT:", OUTPUT_FILE)
+    print("Training approvals granted: 0")
+    print("All dataset partitions remain NOT_ASSIGNED.")
+    print("========================================================")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,11 @@
+﻿effective_target_class,source_record_count,verified_image_count,unique_patient_group_ids,unknown_patient_records,combined_or_multilabel_records,training_approved_count,patient_count_interpretation,training_status
+Protein deficiency,8,8,4,0,0,0,Group-ID count only; not confirmed independent patients,NOT_APPROVED
+Vitamin A deficiency,1,1,1,0,0,0,Group-ID count only; not confirmed independent patients,NOT_APPROVED
+Vitamin B complex deficiency; Protein deficiency,1,1,1,0,1,0,Group-ID count only; not confirmed independent patients,NOT_APPROVED
+Vitamin B2 deficiency,5,5,5,5,0,0,Group-ID count only; not confirmed independent patients,NOT_APPROVED
+Vitamin B3 deficiency,4,4,4,4,0,0,Group-ID count only; not confirmed independent patients,NOT_APPROVED
+Vitamin B3 deficiency; Vitamin C deficiency,1,1,1,1,1,0,Group-ID count only; not confirmed independent patients,NOT_APPROVED
+Vitamin C deficiency,2,2,2,2,0,0,Group-ID count only; not confirmed independent patients,NOT_APPROVED
+Vitamin D deficiency,1,1,1,0,0,0,Group-ID count only; not confirmed independent patients,NOT_APPROVED
+Vitamin K deficiency,1,1,1,1,0,0,Group-ID count only; not confirmed independent patients,NOT_APPROVED
+Zinc deficiency,5,5,3,0,0,0,Group-ID count only; not confirmed independent patients,NOT_APPROVED

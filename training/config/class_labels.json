@@ -1,0 +1,25 @@
+﻿{
+  "project": "Vitamin Deficiency Detection Using Deep Learning and Explainable AI",
+  "version": "1.0",
+  "num_classes": 14,
+  "classes": [
+    "Vitamin A deficiency",
+    "Vitamin B complex deficiency",
+    "Vitamin B12 deficiency",
+    "Vitamin B2 deficiency",
+    "Vitamin B3 deficiency",
+    "Vitamin B9 deficiency",
+    "Vitamin C deficiency",
+    "Vitamin D deficiency",
+    "Vitamin E deficiency",
+    "Vitamin K deficiency",
+    "Zinc deficiency",
+    "Iron deficiency",
+    "Biotin deficiency",
+    "Protein deficiency"
+  ],
+  "training_status": "BLOCKED_PENDING_DATASET_APPROVAL",
+  "class_indices_are_provisional": true,
+  "clinical_use": false,
+  "prediction_disclaimer": "Research and educational use only. Not a medical diagnosis."
+}

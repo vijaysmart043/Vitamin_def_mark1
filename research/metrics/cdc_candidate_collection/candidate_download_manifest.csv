@@ -1,0 +1,21 @@
+phil_id,source_url,download_status,local_path,image_bytes,clinical_label_review,image_type_review,patient_identity_review,training_approved
+21280,https://wwwn.cdc.gov/phil/PHIL_Images/21280/21280_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_21280_lores.jpg,44986,Pending,Pending,Pending,No
+21282,https://wwwn.cdc.gov/phil/PHIL_Images/21282/21282_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_21282_lores.jpg,40835,Pending,Pending,Pending,No
+21284,https://wwwn.cdc.gov/phil/PHIL_Images/21284/21284_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_21284_lores.jpg,50798,Pending,Pending,Pending,No
+5788,https://wwwn.cdc.gov/phil/PHIL_Images/5788/5788_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_5788_lores.jpg,39550,Pending,Pending,Pending,No
+3990,https://wwwn.cdc.gov/phil/PHIL_Images/3990/3990_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_3990_lores.jpg,55151,Pending,Pending,Pending,No
+3750,https://wwwn.cdc.gov/phil/PHIL_Images/3750/3750_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_3750_lores.jpg,54623,Pending,Pending,Pending,No
+3751,https://wwwn.cdc.gov/phil/PHIL_Images/3751/3751_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_3751_lores.jpg,76288,Pending,Pending,Pending,No
+3757,https://wwwn.cdc.gov/phil/PHIL_Images/3757/3757_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_3757_lores.jpg,55846,Pending,Pending,Pending,No
+21252,https://wwwn.cdc.gov/phil/PHIL_Images/21252/21252_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_21252_lores.jpg,40400,Pending,Pending,Pending,No
+19448,https://wwwn.cdc.gov/phil/PHIL_Images/19448/19448_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_19448_lores.jpg,45757,Pending,Pending,Pending,No
+1699,https://wwwn.cdc.gov/phil/PHIL_Images/1699/1699_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_1699_lores.jpg,30613,Pending,Pending,Pending,No
+21277,https://wwwn.cdc.gov/phil/PHIL_Images/21277/21277_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_21277_lores.jpg,66167,Pending,Pending,Pending,No
+28716,https://wwwn.cdc.gov/phil/PHIL_Images/28716/28716_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_28716_lores.jpg,36946,Pending,Pending,Pending,No
+19455,https://wwwn.cdc.gov/phil/PHIL_Images/19455/19455_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_19455_lores.jpg,41807,Pending,Pending,Pending,No
+19458,https://wwwn.cdc.gov/phil/PHIL_Images/19458/19458_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_19458_lores.jpg,69791,Pending,Pending,Pending,No
+16212,https://wwwn.cdc.gov/phil/PHIL_Images/16212/16212_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_16212_lores.jpg,28541,Pending,Pending,Pending,No
+16213,https://wwwn.cdc.gov/phil/PHIL_Images/16213/16213_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_16213_lores.jpg,25989,Pending,Pending,Pending,No
+2656,https://wwwn.cdc.gov/phil/PHIL_Images/2656/2656_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_2656_lores.jpg,52408,Pending,Pending,Pending,No
+21239,https://wwwn.cdc.gov/phil/PHIL_Images/21239/21239_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_21239_lores.jpg,36611,Pending,Pending,Pending,No
+19461,https://wwwn.cdc.gov/phil/PHIL_Images/19461/19461_lores.jpg,Downloaded - pending source review,dataset\external_sources\cdc_candidate_collection\PHIL_19461_lores.jpg,73774,Pending,Pending,Pending,No

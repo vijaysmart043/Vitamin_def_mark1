@@ -1,0 +1,6 @@
+﻿phil_id,source_url,http_status,download_status,file_path,file_size_bytes,format,width,height,sha256,training_approval
+20259,https://wwwn.cdc.gov/phil///PHIL_Images/20259/20259_lores.jpg,200,SUCCESS,dataset\external_sources\cdc_protein_expansion\PHIL_20259.jpg,29589,JPEG,700,460,b7d13a6b8ce4e3b1d6b349f6f73227660ae9ab031a754347bdffc27e999bec0a,No
+23680,https://wwwn.cdc.gov/phil///PHIL_Images/23680/23680_lores.jpg,200,SUCCESS,dataset\external_sources\cdc_protein_expansion\PHIL_23680.jpg,32309,JPEG,700,460,4c9d09f0f02ba83ffe5ce46b3fe90edc569745c8be3663ccfbdec5f95576b0d4,No
+23681,https://wwwn.cdc.gov/phil///PHIL_Images/23681/23681_lores.jpg,200,SUCCESS,dataset\external_sources\cdc_protein_expansion\PHIL_23681.jpg,50770,JPEG,700,1063,e286eec578e9565f2bc153fe36c8be251215d47391ebf197a2aaa7cc92c53f9f,No
+23682,https://wwwn.cdc.gov/phil///PHIL_Images/23682/23682_lores.jpg,200,SUCCESS,dataset\external_sources\cdc_protein_expansion\PHIL_23682.jpg,40096,JPEG,700,460,d6c8aa540ad4fdb4cca5c33e643e7e54f765b3499e68ac55312da61f4c529841,No
+23683,https://wwwn.cdc.gov/phil///PHIL_Images/23683/23683_lores.jpg,200,SUCCESS,dataset\external_sources\cdc_protein_expansion\PHIL_23683.jpg,22990,JPEG,700,460,e4b7a73f39592387300c4f1dbe7250cef6c2f22ef652fadf2a340399691e1513,No

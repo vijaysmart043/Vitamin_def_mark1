@@ -1,0 +1,69 @@
+{
+  "project": "Vitamin Deficiency Detection Using Deep Learning and Explainable AI",
+  "framework": "TensorFlow/Keras",
+  "execution_environment": "Google Colab",
+  "training_status": "BLOCKED_PENDING_DATASET_APPROVAL",
+  "image": {
+    "height": 224,
+    "width": 224,
+    "channels": 3,
+    "color_mode": "RGB"
+  },
+  "reproducibility": {
+    "random_seed": 42
+  },
+  "training": {
+    "batch_size": 16,
+    "epochs": 30,
+    "early_stopping": true,
+    "early_stopping_patience": 5,
+    "save_best_model": true,
+    "augmentation": "TRAIN_SPLIT_ONLY"
+  },
+  "models": {
+    "custom_cnn": {
+      "enabled": true,
+      "role": "baseline"
+    },
+    "mobilenet_v2": {
+      "enabled": true,
+      "role": "lightweight_comparison",
+      "pretrained_weights": "imagenet"
+    },
+    "efficientnet_b0": {
+      "enabled": true,
+      "role": "primary_candidate",
+      "pretrained_weights": "imagenet"
+    }
+  },
+  "data_governance": {
+    "require_training_approval": true,
+    "require_verified_image": true,
+    "require_verified_sha256": true,
+    "require_final_target_class": true,
+    "require_patient_group": true,
+    "require_modality_review": true,
+    "require_licence_clearance": true,
+    "split_strategy": "PATIENT_GROUP_AWARE",
+    "prevent_patient_leakage": true,
+    "allow_unapproved_records": false,
+    "allow_unknown_patient_independence": false
+  },
+  "evaluation": [
+    "accuracy",
+    "precision_macro",
+    "recall_macro",
+    "f1_macro",
+    "confusion_matrix",
+    "per_class_metrics",
+    "training_curves",
+    "inference_time",
+    "model_size"
+  ],
+  "explainability": {
+    "grad_cam": true,
+    "clinical_interpretation": false
+  },
+  "clinical_use": false,
+  "class_indices_are_provisional": true
+}

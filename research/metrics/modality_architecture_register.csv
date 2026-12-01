@@ -1,0 +1,60 @@
+source_family,source_record_id,source_patient_group,source_label,clinical_target,adjudication_target,zinc_target,assigned_modality_group,modality_decision,image_download_status,training_approved
+CDC PHIL,1699,UNKNOWN_1699,Requires manual label verification,Vitamin C deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,1701,PATIENT_1701,Vitamin A deficiency,Vitamin A deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,2435,PATIENT_2435,Vitamin D deficiency,Vitamin D deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,2656,UNKNOWN_2656,Requires manual label verification,Iron deficiency,,,BONE_MARROW_MICROSCOPY,SEPARATE_REVIEW,Downloaded - original collection,No
+CDC PHIL,3750,UNKNOWN_3750,Requires manual label verification,Vitamin B3 deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,3751,UNKNOWN_3751,Requires manual label verification,Vitamin B3 deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,3757,UNKNOWN_3757,Requires manual label verification,Vitamin B3 deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,3990,UNKNOWN_3990,Requires manual label verification,Vitamin B2 deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,4001,UNKNOWN_4001,,,Unresolved vitamin deficiency,,UNKNOWN_OR_UNRESOLVED,EXCLUDE_LABEL,Not downloaded,No
+CDC PHIL,5788,UNKNOWN_5788,Requires manual label verification,Vitamin B2 deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,6180,PATIENT_GROUP_6180_6188,Vitamin B deficiency; Protein deficiency,Vitamin B complex deficiency; Protein deficiency,,,CLINICAL_PHOTOGRAPH,EXCLUDE_SINGLE_LABEL_COMBINED,Downloaded - original collection,No
+CDC PHIL,6188,PATIENT_GROUP_6180_6188,,,,,CLINICAL_PHOTOGRAPH,REFERENCE_OR_LINKED_IMAGE,Not downloaded,No
+CDC PHIL,6898,PATIENT_GROUP_6898_6899,Protein deficiency - Kwashiorkor,Protein deficiency,,,GROUP_PHOTOGRAPH,EXCLUDE_SINGLE_PATIENT,Downloaded - original collection,No
+CDC PHIL,6899,PATIENT_GROUP_6898_6899,,,,,GROUP_PHOTOGRAPH,EXCLUDE_SINGLE_PATIENT,Not downloaded,No
+CDC PHIL,6901,PATIENT_GROUP_6901_6902,,,,,CLINICAL_PHOTOGRAPH,REFERENCE_OR_LINKED_IMAGE,Not downloaded,No
+CDC PHIL,6902,PATIENT_GROUP_6901_6902,Protein deficiency - Kwashiorkor,Protein deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,6903,GROUP_PHOTO_6903,,,,,GROUP_PHOTOGRAPH,EXCLUDE_SINGLE_PATIENT,Not downloaded,No
+CDC PHIL,6904,GROUP_PHOTO_6904,Protein deficiency - Kwashiorkor,Protein deficiency,,,GROUP_PHOTOGRAPH,EXCLUDE_SINGLE_PATIENT,Downloaded - original collection,No
+CDC PHIL,14662,UNKNOWN_14662,,,Vitamin B3 deficiency; Vitamin C deficiency,,CLINICAL_PHOTOGRAPH,EXCLUDE_SINGLE_LABEL_MULTILABEL,Not downloaded,No
+CDC PHIL,16212,UNKNOWN_16212,Requires manual label verification,Vitamin B12 deficiency,,,BLOOD_MICROSCOPY,LABEL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,16213,UNKNOWN_16213,Requires manual label verification,Vitamin B12 deficiency,,,BLOOD_MICROSCOPY,LABEL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,19448,UNKNOWN_19448,Requires manual label verification,Vitamin C deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,19452,UNKNOWN_19452,,,Vitamin C deficiency,,BONE_OR_TISSUE_HISTOPATHOLOGY,SEPARATE_REVIEW,Not downloaded,No
+CDC PHIL,19455,UNKNOWN_19455,Requires manual label verification,Vitamin B12 deficiency,,,BONE_OR_TISSUE_HISTOPATHOLOGY,SEPARATE_REVIEW,Downloaded - original collection,No
+CDC PHIL,19458,UNKNOWN_19458,Requires manual label verification,Vitamin B12 deficiency,,,SPINAL_CORD_HISTOPATHOLOGY,SEPARATE_REVIEW,Downloaded - original collection,No
+CDC PHIL,19461,UNKNOWN_19461,Requires manual label verification,Not established,,,MICROSCOPY_HISTOPATHOLOGY,EXCLUDE_LABEL,Downloaded - original collection,No
+CDC PHIL,21239,UNKNOWN_21239,Requires manual label verification,Iron deficiency,,,BLOOD_MICROSCOPY,SEPARATE_REVIEW,Downloaded - original collection,No
+CDC PHIL,21252,UNKNOWN_21252,Requires manual label verification,Vitamin B3 deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,21255,UNKNOWN_21255,,,Vitamin B3 deficiency,,SPINAL_CORD_HISTOPATHOLOGY,SEPARATE_REVIEW,Not downloaded,No
+CDC PHIL,21257,UNKNOWN_21257,,,Unconfirmed,,UNKNOWN_OR_UNRESOLVED,EXCLUDE_LABEL,Not downloaded,No
+CDC PHIL,21259,POSSIBLE_CASE_21259_21260,Protein deficiency - Kwashiorkor,Protein deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,21260,POSSIBLE_CASE_21259_21260,Protein deficiency - Kwashiorkor,Protein deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,21277,UNKNOWN_21277,Requires manual label verification,Vitamin E deficiency,,,MUSCLE_HISTOPATHOLOGY,SEPARATE_REVIEW,Downloaded - original collection,No
+CDC PHIL,21280,UNKNOWN_21280,Requires manual label verification,Vitamin B2 deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,21282,UNKNOWN_21282,Requires manual label verification,Vitamin B2 deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,21284,UNKNOWN_21284,Requires manual label verification,Vitamin B2 deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,28700,UNKNOWN_28700,,,Vitamin B3 deficiency,,GROSS_PATHOLOGY,SEPARATE_REVIEW,Not downloaded,No
+CDC PHIL,28716,UNKNOWN_28716,Requires manual label verification,Vitamin K deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,Downloaded - original collection,No
+CDC PHIL,20259,PATIENT_20259,Protein deficiency,Protein deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,SUCCESS,No
+CDC PHIL,23680,PATIENT_GROUP_23680_23681_23682_23683,Protein deficiency,Protein deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,SUCCESS,No
+CDC PHIL,23681,PATIENT_GROUP_23680_23681_23682_23683,Protein deficiency,Protein deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,SUCCESS,No
+CDC PHIL,23682,PATIENT_GROUP_23680_23681_23682_23683,Protein deficiency,Protein deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,SUCCESS,No
+CDC PHIL,23683,PATIENT_GROUP_23680_23681_23682_23683,Protein deficiency,Protein deficiency,,,CLINICAL_PHOTOGRAPH,CLINICAL_REVIEW_REQUIRED,SUCCESS,No
+Europe PMC,PMC7260157_FIG1,ZINC_PATIENT_7260157,,,,Zinc deficiency,CLINICAL_PHOTOGRAPH,LICENCE_AND_LABEL_REVIEW,,No
+Europe PMC,PMC3519260_FIG1,ZINC_PATIENT_3519260,,,,Zinc deficiency,CLINICAL_PHOTOGRAPH,LICENCE_AND_LABEL_REVIEW,,No
+Europe PMC,PMC3519260_FIG2,ZINC_PATIENT_3519260,,,,Zinc deficiency,CLINICAL_PHOTOGRAPH,LICENCE_AND_LABEL_REVIEW,,No
+Europe PMC,PMC11979562_FIG1,ZINC_PATIENT_11979562,,,,Zinc deficiency,CLINICAL_PHOTOGRAPH,LICENCE_AND_LABEL_REVIEW,,No
+Europe PMC,PMC11979562_FIG2,ZINC_PATIENT_11979562,,,,Zinc deficiency,CLINICAL_PHOTOGRAPH,LICENCE_AND_LABEL_REVIEW,,No
+CDC PHIL,6189,UNCONFIRMED_PHIL_6189,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,CLINICAL_PHOTOGRAPH,REVIEW_REQUIRED,Downloaded and integrity verified,No
+CDC PHIL,21264,UNCONFIRMED_PHIL_21264,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,CLINICAL_PHOTOGRAPH,REVIEW_REQUIRED,Downloaded and integrity verified,No
+CDC PHIL,18894,UNCONFIRMED_PHIL_18894,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,CLINICAL_PHOTOGRAPH,REVIEW_REQUIRED,Downloaded and integrity verified,No
+CDC PHIL,3996,UNCONFIRMED_PHIL_3996,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,Vitamin A deficiency,CLINICAL_PHOTOGRAPH,REVIEW_REQUIRED,Downloaded and integrity verified,No
+CDC PHIL,2436,POSSIBLE_LINK_PHIL_2435_2436,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,CLINICAL_PHOTOGRAPH,REVIEW_REQUIRED,Downloaded and integrity verified,No
+CDC PHIL,21272,UNKNOWN_PATIENT_21272,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,BONE_HISTOPATHOLOGY,SEPARATE_REVIEW,Downloaded and integrity verified,No
+CDC PHIL,21273,UNKNOWN_PATIENT_21273,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,BONE_HISTOPATHOLOGY,SEPARATE_REVIEW,Downloaded and integrity verified,No
+CDC PHIL,21274,ONE_PATIENT_PHIL_21274,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,RADIOGRAPH,SEPARATE_REVIEW,Downloaded and integrity verified,No
+CDC PHIL,21275,UNKNOWN_PATIENT_21275,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,BONE_HISTOPATHOLOGY,SEPARATE_REVIEW,Existing local file; integrity verified,No
+CDC PHIL,21276,UNCONFIRMED_ADULT_CASE_21276,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,BONE_HISTOPATHOLOGY,SEPARATE_REVIEW,Downloaded and integrity verified,No
+CDC PHIL,21271,UNKNOWN_PATIENT_21271,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,Vitamin D deficiency,BONE_HISTOPATHOLOGY,SEPARATE_REVIEW,Downloaded and integrity verified,No

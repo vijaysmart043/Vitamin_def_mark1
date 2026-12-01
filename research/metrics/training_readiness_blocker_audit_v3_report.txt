@@ -1,0 +1,186 @@
+TRAINING READINESS BLOCKER AUDIT — VERSION 3
+======================================================================
+Total source records: 59
+Training approvals granted by this audit: 0
+Original approval values: {'No': 59}
+Dataset partition values: {'NOT_ASSIGNED': 59}
+
+CLINICAL EVIDENCE STATUS
+----------------------------------------------------------------------
+TARGET_LABEL_MISSING_OR_UNCONFIRMED: 20
+CLINICAL_CANDIDATE_NOT_APPROVED: 17
+CLINICAL_REVIEW_PENDING: 8
+EXPLICIT_EXCLUSION_REVIEW: 7
+CLINICAL_REVIEW_PENDING;EVIDENCE_QUALIFICATION_REVIEW: 4
+MANUAL_CLINICAL_REVIEW_REQUIRED: 2
+CLINICAL_CANDIDATE_NOT_APPROVED;EVIDENCE_QUALIFICATION_REVIEW: 1
+
+PATIENT IDENTITY / SPLIT STATUS
+----------------------------------------------------------------------
+PATIENT_INDEPENDENCE_UNRESOLVED: 42
+SAME_PATIENT_GROUP_SPLIT_REQUIRED: 13
+EXCLUDE_FROM_SINGLE_PATIENT_CLASSIFICATION: 4
+
+IMAGE INTEGRITY STATUS
+----------------------------------------------------------------------
+IMAGE_FILE_VERIFIED: 53
+IMAGE_FILE_NOT_VERIFIED: 6
+
+SOURCE RIGHTS EVIDENCE STATUS
+----------------------------------------------------------------------
+SOURCE_TERMS_DOCUMENTED: 49
+SOURCE_TERMS_NOT_RECORDED_IN_REGISTER: 10
+
+FIGURE CREDIT REVIEW STATUS
+----------------------------------------------------------------------
+CREDIT_REVIEW_NOT_RECORDED_IN_REGISTER: 54
+CREDIT_REVIEW_STATUS_RECORDED: 5
+
+MODALITY STATUS
+----------------------------------------------------------------------
+MODALITY_REVIEW_REQUIRED: 49
+MODALITY_OR_LABEL_EXCLUSION_REVIEW: 6
+MODALITY_UNRESOLVED: 2
+MODALITY_ASSIGNED_REQUIRES_SIGNOFF: 2
+
+OVERALL REVIEW STATUS
+----------------------------------------------------------------------
+FURTHER_REVIEW_REQUIRED: 48
+EXCLUSION_OR_EXCLUSION_REVIEW: 9
+IMAGE_VERIFICATION_REQUIRED: 2
+
+ADMINISTRATOR REVIEW STATUS
+----------------------------------------------------------------------
+ADMIN_REVIEW_NOT_APPLICABLE: 54
+ADMIN_REVIEW_ACCEPTED_TRAINING_NOT_APPROVED: 5
+
+ADMINISTRATOR REVIEW RECONCILIATION
+----------------------------------------------------------------------
+Administrator-reviewed Zinc records: 5
+Clinical decisions: {'ACCEPTED': 5}
+Rights decisions: {'ACCEPTED': 5}
+Patient-group review confirmations: {'True': 5}
+Administrator training approvals: {'False': 5}
+
+ZINC RECORD-LEVEL RECONCILIATION
+----------------------------------------------------------------------
+PMC11979562_FIG1 | Clinical=ACCEPTED | Rights=ACCEPTED | Patient=ZINC_PATIENT_11979562 | Confidence=CONFIRMED_SAME_PATIENT_RELATIONSHIP | Training=False | Partition=NOT_ASSIGNED
+PMC11979562_FIG2 | Clinical=ACCEPTED | Rights=ACCEPTED | Patient=ZINC_PATIENT_11979562 | Confidence=CONFIRMED_SAME_PATIENT_RELATIONSHIP | Training=False | Partition=NOT_ASSIGNED
+PMC3519260_FIG1 | Clinical=ACCEPTED | Rights=ACCEPTED | Patient=ZINC_PATIENT_3519260 | Confidence=CONFIRMED_SAME_PATIENT_RELATIONSHIP | Training=False | Partition=NOT_ASSIGNED
+PMC3519260_FIG2 | Clinical=ACCEPTED | Rights=ACCEPTED | Patient=ZINC_PATIENT_3519260 | Confidence=CONFIRMED_SAME_PATIENT_RELATIONSHIP | Training=False | Partition=NOT_ASSIGNED
+PMC7260157_FIG1 | Clinical=ACCEPTED | Rights=ACCEPTED | Patient=ZINC_PATIENT_7260157 | Confidence=SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN | Training=False | Partition=NOT_ASSIGNED
+
+PATIENT GROUP CONSISTENCY: PASS
+
+CANDIDATE LABEL DISTRIBUTION — ORIGINAL MANIFEST
+----------------------------------------------------------------------
+Iron deficiency: 2
+Protein deficiency: 10
+Vitamin A deficiency: 5
+Vitamin B12 deficiency: 4
+Vitamin B2 deficiency: 5
+Vitamin B3 deficiency: 6
+Vitamin C deficiency: 3
+Vitamin D deficiency: 8
+Vitamin E deficiency: 1
+Vitamin K deficiency: 1
+Zinc deficiency: 5
+[NO CANDIDATE LABEL]: 9
+
+Records without candidate labels: 9
+
+CLINICAL PROPOSED TARGET SUMMARY
+----------------------------------------------------------------------
+
+CLINICAL TARGET: Iron deficiency
+Records: 2
+Verified images: 2
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: Not established
+Records: 1
+Verified images: 1
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: Protein deficiency
+Records: 10
+Verified images: 10
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: Vitamin A deficiency
+Records: 1
+Verified images: 1
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: Vitamin B complex deficiency; Protein deficiency
+Records: 1
+Verified images: 1
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: Vitamin B12 deficiency
+Records: 4
+Verified images: 4
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: Vitamin B2 deficiency
+Records: 5
+Verified images: 5
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: Vitamin B3 deficiency
+Records: 4
+Verified images: 4
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: Vitamin C deficiency
+Records: 2
+Verified images: 2
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: Vitamin D deficiency
+Records: 1
+Verified images: 1
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: Vitamin E deficiency
+Records: 1
+Verified images: 1
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: Vitamin K deficiency
+Records: 1
+Verified images: 1
+Image verification required: 0
+Training approvals: 0
+
+CLINICAL TARGET: [NO CLINICAL TARGET]
+Records: 26
+Verified images: 20
+Image verification required: 6
+Training approvals: 0
+
+IMPORTANT INTERPRETATION
+----------------------------------------------------------------------
+Candidate labels are original dataset labels and are not equivalent to clinical approval.
+Clinical proposed targets are reported separately from original candidate labels.
+Administrator clinical and rights acceptance is separate from source adjudication.
+Administrator review acceptance does not grant training approval.
+The two before/after Zinc image pairs represent the same patients and must remain grouped in future splits.
+The PMC7260157 single-case record retains patient-independence uncertainty.
+A documented licence does not automatically establish figure-level reuse permission.
+A verified image does not establish patient independence or label validity.
+This report is not legal or clinical clearance.
+No training approval is granted or changed.
+No dataset partition is assigned.
+No input register or SQLite database is modified.

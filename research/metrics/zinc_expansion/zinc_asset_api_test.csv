@@ -1,0 +1,6 @@
+pmcid,filename,http_status,content_type,verified_image_response,training_approval
+PMC7260157,JGF2-21-82-g001.jpg,200,image/jpeg;charset=UTF-8,True,No
+PMC3519260,IJD-57-492-g001.jpg,200,image/jpeg;charset=UTF-8,True,No
+PMC3519260,IJD-57-492-g002.jpg,200,image/jpeg;charset=UTF-8,True,No
+PMC11979562,DDG-23-509-g002.jpg,200,image/jpeg;charset=UTF-8,True,No
+PMC11979562,DDG-23-509-g001.jpg,200,image/jpeg;charset=UTF-8,True,No

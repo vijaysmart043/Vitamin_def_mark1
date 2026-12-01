@@ -1,0 +1,12 @@
+phil_id,documented_association,documented_condition,modality,source,license_review,label_review,training_approval
+1701,Vitamin A,Xerophthalmia,Clinical photograph,https://wwwn.cdc.gov/phil/Details.aspx?pid=1701,Public domain; retain CDC attribution,CDC description checked,Pending dataset-level review
+6180,Protein; Vitamin B,Kwashiorkor with accompanying B deficiency,Clinical photograph,https://wwwn.cdc.gov/phil/Details.aspx?pid=6180,Public domain; retain CDC attribution,CDC description checked,Pending dataset-level review
+19456,Vitamin B12,Pernicious anemia with glossitis,Clinical photograph,https://wwwn.cdc.gov/phil/Details.aspx?pid=19456,Public domain; retain CDC attribution,CDC description checked,Pending dataset-level review
+21280,Vitamin B2,Riboflavin deficiency,Clinical photograph,https://wwwn.cdc.gov/phil/Details.aspx?pid=21280,Public domain; retain CDC attribution,CDC description checked,Pending dataset-level review
+21252,Vitamin B3,Pellagra,Clinical photograph,https://wwwn.cdc.gov/phil/Details.aspx?pid=21252,Public domain; retain CDC attribution,CDC description checked,Pending dataset-level review
+14662,Vitamin B3; Vitamin C,Pellagra and scurvy,Clinical photograph,https://wwwn.cdc.gov/phil/Details.aspx?pid=14662,Public domain; retain CDC attribution,CDC description checked,Pending dataset-level review
+21275,Vitamin D,Rickets,Bone histology,https://wwwn.cdc.gov/phil/Details.aspx?pid=21275,Public domain; retain CDC attribution,CDC description checked,Pending dataset-level review
+21277,Vitamin E,Vitamin E deficiency,Muscle histology,https://wwwn.cdc.gov/phil/Details.aspx?pid=21277,Public domain; retain CDC attribution,CDC description checked,Pending dataset-level review
+28716,Vitamin K,Vitamin K deficiency with hemorrhages,Clinical photograph,https://wwwn.cdc.gov/phil/Details.aspx?pid=28716,Public domain; retain CDC attribution,CDC description checked,Pending dataset-level review
+21239,Iron,Iron-deficiency anemia,Blood microscopy,https://wwwn.cdc.gov/phil/Details.aspx?pid=21239,Public domain; retain CDC attribution,CDC description checked,Pending dataset-level review
+23681,Protein,Kwashiorkor,Clinical photograph,https://wwwn.cdc.gov/phil/Details.aspx?pid=23681,Public domain; retain CDC attribution,CDC description checked,Pending dataset-level review

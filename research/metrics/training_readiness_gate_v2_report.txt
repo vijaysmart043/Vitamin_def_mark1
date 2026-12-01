@@ -1,0 +1,75 @@
+TRAINING READINESS GATE — VERSION 2
+============================================================================
+Generated: 2026-11-30T07:28:22
+Source: final_record_adjudication_register_reconciled_v1.csv
+Source records: 59
+Unique composite keys: 59
+Configured target classes: 14
+
+OVERALL GATE STATUS: BLOCKED
+Ready records: 0
+Blocked records: 59
+
+CLASS-LEVEL FINAL TARGET COVERAGE
+----------------------------------------------------------------------------
+                target_class  explicit_final_target_records  ready_records  blocked_records
+        Vitamin A deficiency                              0              0                0
+Vitamin B complex deficiency                              0              0                0
+      Vitamin B12 deficiency                              0              0                0
+       Vitamin B2 deficiency                              0              0                0
+       Vitamin B3 deficiency                              0              0                0
+       Vitamin B9 deficiency                              0              0                0
+        Vitamin C deficiency                              0              0                0
+        Vitamin D deficiency                              0              0                0
+        Vitamin E deficiency                              0              0                0
+        Vitamin K deficiency                              0              0                0
+             Zinc deficiency                              5              0                5
+             Iron deficiency                              0              0                0
+           Biotin deficiency                              0              0                0
+          Protein deficiency                              0              0                0
+
+BLOCKER FREQUENCY
+----------------------------------------------------------------------------
+ACTUAL_FILE_SHA256_MISMATCH: 5
+ADMINISTRATOR_CLINICAL_DECISION_NOT_ACCEPTED: 54
+ADMINISTRATOR_RIGHTS_DECISION_NOT_ACCEPTED: 54
+ADMINISTRATOR_TRAINING_APPROVAL_NOT_GRANTED: 59
+DATASET_PARTITION_NOT_ASSIGNED: 59
+EXPLICIT_MODALITY_TRAINING_APPROVAL_MISSING: 59
+FIGURE_CREDIT_NOT_EXPLICITLY_CLEARED: 59
+FINAL_TARGET_NOT_EXPLICITLY_ASSIGNED: 54
+FINAL_TRAINING_APPROVAL_NOT_GRANTED: 59
+IMAGE_NOT_VERIFIED: 6
+IMAGE_VALIDATION_NOT_CONFIRMED: 9
+LICENCE_VERIFICATION_NOT_CONFIRMED: 59
+MODALITY_DECISION_FIELDS_DISAGREE: 13
+MODALITY_UNKNOWN_OR_UNSUITABLE: 6
+OUTSTANDING_REVIEW_ITEMS_REMAIN: 59
+PATIENT_GROUP_ADMIN_REVIEW_NOT_CONFIRMED: 54
+PATIENT_IDENTITY_OR_INDEPENDENCE_REQUIRES_REVIEW: 47
+PATIENT_SPLIT_ELIGIBILITY_NOT_ESTABLISHED: 47
+PHYSICAL_FILE_VERIFICATION_NOT_CONFIRMED: 6
+RECORD_TRAINING_APPROVAL_FLAG_NOT_TRUE: 59
+REGISTERED_ACTUAL_SHA256_MISMATCH: 5
+SECONDARY_MODALITY_APPROVAL_MISSING: 59
+SHA256_REGISTER_MATCH_NOT_CONFIRMED: 9
+SOURCE_ELIGIBILITY_HOLD_OR_EXCLUSION: 20
+VERIFIED_LOCAL_IMAGE_FILE_NOT_FOUND: 6
+
+SAFETY GUARANTEES
+----------------------------------------------------------------------------
+No approval was granted or changed.
+No dataset partition was assigned.
+No source register or SQLite database was modified.
+No image was changed or deleted.
+No model training was started.
+Actual file hashes were checked where paths existed.
+
+INTERPRETATION
+----------------------------------------------------------------------------
+Eligible for further review is not training approval.
+Separate modality review is not modality training approval.
+Patient grouping does not itself establish independence.
+READY is a record gate result, not clinical validation.
+All 14 classes require adequate approved evidence.
+This audit does not provide legal or clinical clearance.

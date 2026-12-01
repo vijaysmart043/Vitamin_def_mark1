@@ -1,0 +1,54 @@
+P1 FINAL EVIDENCE STATUS REPORT
+=================================================================
+Total records: 8
+Unique source IDs: 8
+Verified images: 8
+Populated hashes: 8
+Training approvals: 0
+
+REVIEW DECISIONS:
+{'HOLD': 8}
+
+TRAINING APPROVAL:
+{'NO': 8}
+
+RECORD-BY-RECORD STATUS:
+
+Source: 1701
+Class: Vitamin A deficiency
+Status: PATIENT_INDEPENDENCE_UNPROVEN; MANUAL_REVIEW_PENDING; NOT_TRAINING_APPROVED
+
+Source: 2435
+Class: Vitamin D deficiency
+Status: PATIENT_INDEPENDENCE_UNPROVEN; MANUAL_REVIEW_PENDING; NOT_TRAINING_APPROVED
+
+Source: 20259
+Class: Protein deficiency
+Status: PATIENT_INDEPENDENCE_UNPROVEN; MANUAL_REVIEW_PENDING; NOT_TRAINING_APPROVED
+
+Source: PMC7260157_FIG1
+Class: Zinc deficiency
+Status: FIGURE_RIGHTS_REVIEW_PENDING; PATIENT_INDEPENDENCE_UNPROVEN; MANUAL_REVIEW_PENDING; NOT_TRAINING_APPROVED
+
+Source: PMC3519260_FIG1
+Class: Zinc deficiency
+Status: FIGURE_RIGHTS_REVIEW_PENDING; MANUAL_REVIEW_PENDING; NOT_TRAINING_APPROVED
+
+Source: PMC3519260_FIG2
+Class: Zinc deficiency
+Status: FIGURE_RIGHTS_REVIEW_PENDING; MANUAL_REVIEW_PENDING; NOT_TRAINING_APPROVED
+
+Source: PMC11979562_FIG1
+Class: Zinc deficiency
+Status: FIGURE_RIGHTS_REVIEW_PENDING; MANUAL_REVIEW_PENDING; NOT_TRAINING_APPROVED
+
+Source: PMC11979562_FIG2
+Class: Zinc deficiency
+Status: FIGURE_RIGHTS_REVIEW_PENDING; MANUAL_REVIEW_PENDING; NOT_TRAINING_APPROVED
+
+IMPORTANT LIMITATIONS:
+- Source-level evidence is not equivalent to clinical validation.
+- Figure-credit review remains pending for the five zinc figures.
+- CDC patient independence is not established.
+- Zinc before/after figures must remain grouped by patient.
+- No record is currently approved for model training.

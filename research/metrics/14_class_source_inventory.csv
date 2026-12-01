@@ -1,0 +1,15 @@
+target_class,in_original_kaggle,additional_source,label_verification,license_verification,approved_for_training
+Vitamin A deficiency,Separate folder,To investigate,Pending,Pending,No
+Vitamin B complex deficiency,Separate folder,To investigate,Pending,Pending,No
+Vitamin B12 deficiency,Separate folder,To investigate,Pending,Pending,No
+Vitamin B2 deficiency,Separate folder,To investigate,Pending,Pending,No
+Vitamin B3 deficiency,Separate folder,To investigate,Pending,Pending,No
+Vitamin B9 deficiency,Separate folder,Penn Dental Medicine - Folic Acid Deficiency images,Candidate found; further review required,Pending,No
+Vitamin C deficiency,Separate folder,To investigate,Pending,Pending,No
+Vitamin D deficiency,Separate folder,To investigate,Pending,Pending,No
+Vitamin E deficiency,Separate folder,To investigate,Pending,Pending,No
+Vitamin K deficiency,Separate folder,To investigate,Pending,Pending,No
+Zinc deficiency,Combined folder only,NCBI Bookshelf - Zinc Deficiency clinical figures,Candidate found; further review required,Pending,No
+Iron deficiency,Combined folder only,To investigate,Pending,Pending,No
+Biotin deficiency,Combined folder only,PMC3862896 - Biotinidase deficiency case report,Candidate found; further review required,Pending,No
+Protein deficiency,Combined folder only,To investigate,Pending,Pending,No

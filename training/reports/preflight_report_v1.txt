@@ -1,0 +1,58 @@
+VITAMIN DEFICIENCY DETECTION — TRAINING PREFLIGHT
+========================================================================
+Generated UTC: 2026-11-29T19:04:37.947417+00:00
+Source records: 59
+Gate records: 59
+Configured classes: 14
+Ready records: 0
+Blocked records: 59
+
+PREFLIGHT AUDIT: FAIL
+TRAINING READINESS: BLOCKED
+
+CHECK RESULTS
+------------------------------------------------------------------------
+[PASS] EXACTLY_14_CLASSES: Configured classes: 14
+[PASS] UNIQUE_CLASS_NAMES: Unique class names: 14
+[PASS] CLASS_MATRIX_HAS_14_ROWS: Matrix rows: 14
+[PASS] SOURCE_REGISTER_HAS_59_RECORDS: Source records: 59
+[PASS] SOURCE_KEYS_UNIQUE: Unique keys: 59
+[PASS] SOURCE_KEYS_NONEMPTY: Every source record must have a family and record ID.
+[PASS] GATE_REGISTER_HAS_59_RECORDS: Gate records: 59
+[PASS] GATE_KEYS_UNIQUE: Unique gate keys: 59
+[PASS] SOURCE_AND_GATE_KEYS_MATCH: Source and gate record keys must match exactly.
+[PASS] NO_UNKNOWN_GATE_STATUSES: Gate status distribution: {'BLOCKED': 59}
+[PASS] NO_UNEXPECTED_TRAINING_APPROVALS: Approval distribution: {'No': 59}
+[PASS] NO_UNEXPECTED_PARTITIONS: Partition distribution: {'NOT_ASSIGNED': 59}
+[FAIL] ALL_SOURCE_RECORDS_HAVE_CONFIGURED_FINAL_TARGETS: Records without a configured final target: 54
+[FAIL] ALL_SOURCE_RECORDS_EXPLICITLY_APPROVED: Unapproved records: 59
+[FAIL] ALL_SOURCE_RECORDS_HAVE_VALID_PARTITIONS: Unassigned or invalid partitions: 59
+[FAIL] ALL_RECORDS_PASS_AUTHORITATIVE_GATE: Ready: 0; blocked: 59
+
+BLOCKER FREQUENCY
+------------------------------------------------------------------------
+DATASET_PARTITION_NOT_ASSIGNED: 59
+FINAL_TRAINING_APPROVAL_NOT_GRANTED: 59
+RECORD_TRAINING_APPROVAL_FLAG_NOT_TRUE: 59
+ADMINISTRATOR_TRAINING_APPROVAL_NOT_GRANTED: 59
+LICENCE_VERIFICATION_NOT_CONFIRMED: 59
+FIGURE_CREDIT_NOT_EXPLICITLY_CLEARED: 59
+OUTSTANDING_REVIEW_ITEMS_REMAIN: 59
+FINAL_TARGET_NOT_EXPLICITLY_ASSIGNED: 54
+ADMINISTRATOR_CLINICAL_DECISION_NOT_ACCEPTED: 54
+ADMINISTRATOR_RIGHTS_DECISION_NOT_ACCEPTED: 54
+PATIENT_GROUP_ADMIN_REVIEW_NOT_CONFIRMED: 54
+PATIENT_IDENTITY_OR_INDEPENDENCE_REQUIRES_REVIEW: 47
+IMAGE_VALIDATION_NOT_CONFIRMED: 9
+SHA256_INTEGRITY_NOT_CONFIRMED: 9
+IMAGE_NOT_VERIFIED: 6
+PHYSICAL_FILE_VERIFICATION_NOT_CONFIRMED: 6
+
+SAFETY
+------------------------------------------------------------------------
+Training started: NO
+Images loaded: NO
+Source register modified: NO
+SQLite database modified: NO
+
+This preflight does not grant clinical, legal or training approval.

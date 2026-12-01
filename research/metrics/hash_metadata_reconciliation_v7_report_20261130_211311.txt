@@ -1,0 +1,34 @@
+HASH METADATA RECONCILIATION V7
+Generated: 2026-11-30T21:13:11
+Source: research\metrics\final_record_adjudication_register_reconciled_v1.csv
+Backup: backups\final_adjudication_before_hash_reconciliation_v7_20261130_211311.csv
+Output: research\metrics\final_record_adjudication_register_reconciled_v6.csv
+
+Source records: 59
+Output records: 59
+Modified records: 8
+
+RECONCILED RECORDS
+6180 | 2d9ad97158fc00796d9a5273f6752525b2c2f47ae750f3c06811446ec95563fe | CDC physical file + integrity audit
+14662 | c745ebe877d0496c009f5d0bb4b68e07f3f1a88deadbff511c6c56931e231e99 | CDC physical file + integrity audit
+19461 | 3da9fde14954e748a8d0235257b8996c74a83f1ef15857cc752cd203375c8641 | CDC physical file + integrity audit
+PMC7260157_FIG1 | 9f424eb43bd09dae243b1284ec003e77c871534d4211f5a27f7b65e209e71dba | Physical file + original manifest + integrity audit
+PMC3519260_FIG1 | 72d44d8094d2345637ed12f12365317e37cb81e8614db385b7c50e62549b236c | Physical file + original manifest + integrity audit
+PMC3519260_FIG2 | 3a8422a9660adebe619c06be14a39cecaec2b9e1ea8e26ba894d49dcbd5ef77a | Physical file + original manifest + integrity audit
+PMC11979562_FIG1 | d2b82b5b85aecad6690e42b5f078f9b1afaab143947721ccbcd210743f32d06d | Physical file + original manifest + integrity audit
+PMC11979562_FIG2 | 3cf11e2e0efee1c329500b1bec9c18a3187604bd6e274706e06bbc7e3e4ee6f0 | Physical file + original manifest + integrity audit
+
+Modified columns: actual_sha256, expected_sha256, sha256, sha256_matches
+Non-hash fields unchanged: PASS
+Physical SHA256 verification: PASS
+Original integrity audit verification: PASS
+Original Zinc manifest verification: PASS
+Original source preserved: PASS
+Training approvals changed: NO
+Dataset partitions changed: NO
+Clinical decisions changed: NO
+Patient groups changed: NO
+Images modified or deleted: NO
+Training started: NO
+
+RECONCILIATION STATUS: PASS

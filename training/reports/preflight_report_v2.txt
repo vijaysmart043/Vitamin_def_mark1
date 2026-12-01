@@ -1,0 +1,56 @@
+VITAMIN DEFICIENCY DETECTION — PREFLIGHT V2
+========================================================================
+Generated UTC: 2026-11-29T19:08:54.696301+00:00
+
+DATA INTEGRITY AUDIT: PASS
+EVIDENCE COMPLETENESS: INCOMPLETE
+TRAINING READINESS: BLOCKED
+
+RECORD COUNTS
+------------------------------------------------------------------------
+{
+  "source": 59,
+  "gate": 59,
+  "matrix": 14,
+  "configured_classes": 14,
+  "ready": 0,
+  "blocked": 59
+}
+
+EVIDENCE GAPS
+------------------------------------------------------------------------
+{
+  "records_without_final_target": 54,
+  "records_without_training_approval": 59,
+  "records_without_partition": 59,
+  "records_without_verified_image": 6,
+  "records_without_patient_confidence": 0,
+  "records_with_unresolved_modality": 2,
+  "records_with_outstanding_review_items": 59
+}
+
+INTEGRITY CHECKS
+------------------------------------------------------------------------
+[PASS] SOURCE_REQUIRED_COLUMNS: Missing: []
+[PASS] GATE_REQUIRED_COLUMNS: Missing: []
+[PASS] MATRIX_NOT_EMPTY: Rows: 14; columns: 21
+[PASS] EXACTLY_14_CLASSES: Configured: 14
+[PASS] UNIQUE_CLASS_NAMES: Unique: 14
+[PASS] MATRIX_HAS_14_ROWS: Matrix rows: 14
+[PASS] SOURCE_HAS_59_RECORDS: Rows: 59
+[PASS] GATE_HAS_59_RECORDS: Rows: 59
+[PASS] SOURCE_KEYS_UNIQUE: Unique: 59
+[PASS] GATE_KEYS_UNIQUE: Unique: 59
+[PASS] SOURCE_AND_GATE_KEYS_MATCH: Source-only: 0; Gate-only: 0
+[PASS] NO_EMPTY_RECORD_KEYS: All records must have source family and source record ID.
+[PASS] SOURCE_APPROVAL_VALUES_VALID: Distribution: {'No': 59}
+[PASS] GATE_APPROVAL_VALUES_VALID: Distribution: {'No': 59}
+[PASS] SOURCE_PARTITION_VALUES_VALID: Distribution: {'NOT_ASSIGNED': 59}
+[PASS] GATE_STATUS_VALUES_VALID: Distribution: {'BLOCKED': 59}
+[PASS] SOURCE_GATE_APPROVAL_AND_PARTITION_CONSISTENCY: Mismatched records: 0
+
+SAFETY
+------------------------------------------------------------------------
+No training started.
+No images loaded.
+No registers or database modified.

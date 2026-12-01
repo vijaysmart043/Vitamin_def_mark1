@@ -1,0 +1,18 @@
+Class A,Class B,Conflicting Image Groups
+Vitamin A deficiency,Vitamin D deficiency,1562
+Vitamin B-12 deficiency,Vitamin D deficiency,1420
+Vitamin A deficiency,Vitamin B-12 deficiency,1034
+Vitamin B-12 deficiency,Vitamin B9 deficiency,820
+Vitamin D deficiency,"zinc, iron, biotin, or protein deficiency",756
+Vitamin B-12 deficiency,"zinc, iron, biotin, or protein deficiency",619
+Vitamin A deficiency,"zinc, iron, biotin, or protein deficiency",612
+Vitamin B complex deficiency,Vitamin B3 deficieny,601
+Vitamin B complex deficiency,Vitamin D deficiency,412
+Vitamin B complex deficiency,Vitamin B-12 deficiency,119
+Vitamin A deficiency,Vitamin B complex deficiency,102
+Vitamin B9 deficiency,Vitamin D deficiency,21
+Vitamin B3 deficieny,Vitamin D deficiency,9
+Vitamin A deficiency,Vitamin B3 deficieny,3
+Vitamin B complex deficiency,"zinc, iron, biotin, or protein deficiency",3
+Vitamin B-12 deficiency,Vitamin B3 deficieny,3
+Vitamin B3 deficieny,"zinc, iron, biotin, or protein deficiency",3

@@ -1,0 +1,144 @@
+import uuid
+import warnings
+from pathlib import Path
+
+from flask import (
+    Blueprint, current_app, render_template, request,
+    redirect, url_for, flash, g, abort, send_from_directory
+)
+from PIL import Image, UnidentifiedImageError, ImageFile
+from sqlalchemy.exc import SQLAlchemyError
+
+from app.extensions import db
+from app.models import UploadRecord
+from app.auth_helpers import login_required
+
+uploads_bp = Blueprint("uploads", __name__)
+
+ALLOWED_FORMATS = {
+    "JPEG": "jpg",
+    "PNG": "png"
+}
+
+MAX_FILE_BYTES = 10 * 1024 * 1024
+MAX_IMAGE_PIXELS = 20_000_000
+
+
+@uploads_bp.route("/upload", methods=["GET", "POST"])
+@login_required
+def upload():
+    if request.method == "POST":
+        image_file = request.files.get("image")
+
+        if image_file is None or not image_file.filename:
+            flash("Please select an image file.", "danger")
+            return redirect(url_for("uploads.upload"))
+
+        # Check the actual uploaded size.
+        image_file.stream.seek(0, 2)
+        file_size = image_file.stream.tell()
+        image_file.stream.seek(0)
+
+        if file_size == 0:
+            flash("The selected file is empty.", "danger")
+            return redirect(url_for("uploads.upload"))
+
+        if file_size > MAX_FILE_BYTES:
+            flash("Image must be 10 MB or smaller.", "danger")
+            return redirect(url_for("uploads.upload"))
+
+        # Verify the image content, not just its filename or extension.
+        try:
+            with warnings.catch_warnings():
+                warnings.simplefilter("error", Image.DecompressionBombWarning)
+
+                image = Image.open(image_file.stream)
+                detected_format = image.format
+                image.verify()
+
+                image_file.stream.seek(0)
+                image = Image.open(image_file.stream)
+
+                width, height = image.size
+
+                if width <= 0 or height <= 0:
+                    raise ValueError("Invalid image dimensions.")
+
+                if width * height > MAX_IMAGE_PIXELS:
+                    raise ValueError("Image dimensions are too large.")
+
+                image.load()
+
+            if detected_format not in ALLOWED_FORMATS:
+                flash("Only genuine JPEG and PNG images are accepted.", "danger")
+                return redirect(url_for("uploads.upload"))
+
+        except (
+            UnidentifiedImageError,
+            OSError,
+            ValueError,
+            Image.DecompressionBombError,
+            Image.DecompressionBombWarning
+        ):
+            flash("The file is not a valid or supported image.", "danger")
+            return redirect(url_for("uploads.upload"))
+
+        extension = ALLOWED_FORMATS[detected_format]
+        stored_filename = f"{uuid.uuid4().hex}.{extension}"
+
+        upload_folder = Path(current_app.config["UPLOAD_FOLDER"])
+        upload_folder.mkdir(parents=True, exist_ok=True)
+
+        destination = upload_folder / stored_filename
+
+        record = UploadRecord(
+            user_id=g.user.id,
+            original_filename=Path(image_file.filename).name[:255],
+            stored_filename=stored_filename,
+            file_size=file_size,
+            image_format=detected_format,
+            review_status="PENDING_REVIEW"
+        )
+
+        try:
+            image_file.stream.seek(0)
+            image_file.save(destination)
+
+            db.session.add(record)
+            db.session.commit()
+
+        except (OSError, SQLAlchemyError):
+            db.session.rollback()
+
+            if destination.exists():
+                destination.unlink()
+
+            current_app.logger.exception("Image upload failed.")
+            flash("The image could not be saved. Please try again.", "danger")
+            return redirect(url_for("uploads.upload"))
+
+        flash("Image uploaded successfully. It is pending review.", "success")
+        return redirect(url_for("uploads.upload"))
+
+    upload_records = (
+        UploadRecord.query
+        .filter_by(user_id=g.user.id)
+        .order_by(UploadRecord.created_at.desc())
+        .all()
+    )
+
+    return render_template("upload.html", uploads=upload_records)
+
+
+@uploads_bp.get("/uploads/<int:upload_id>/image")
+@login_required
+def uploaded_image(upload_id):
+    record = UploadRecord.query.filter_by(
+        id=upload_id,
+        user_id=g.user.id
+    ).first_or_404()
+
+    return send_from_directory(
+        current_app.config["UPLOAD_FOLDER"],
+        record.stored_filename
+    )

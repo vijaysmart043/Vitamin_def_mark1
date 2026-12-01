@@ -1,0 +1,77 @@
+REFRESHED 14-CLASS EVIDENCE MATRIX — VERSION 1
+========================================================================
+Source records: 59
+Unique source keys: 59
+Target classes: 14
+Record reconciliation rows: 59
+
+CLASS-LEVEL EVIDENCE COUNTS
+------------------------------------------------------------------------
+                target_class  candidate_single_label_records  clinical_single_label_proposals  clinical_combined_or_multilabel_records  adjudication_single_label_proposals  records_with_any_class_evidence  verified_images_any_evidence  training_approved_records
+        Vitamin A deficiency                               5                                1                                        0                                    0                                5                             5                          0
+Vitamin B complex deficiency                               0                                0                                        1                                    0                                1                             1                          0
+      Vitamin B12 deficiency                               4                                4                                        0                                    0                                4                             4                          0
+       Vitamin B2 deficiency                               5                                5                                        0                                    0                                5                             5                          0
+       Vitamin B3 deficiency                               6                                4                                        0                                    2                                7                             7                          0
+       Vitamin B9 deficiency                               0                                0                                        0                                    0                                0                             0                          0
+        Vitamin C deficiency                               3                                2                                        0                                    1                                4                             4                          0
+        Vitamin D deficiency                               8                                1                                        0                                    0                                8                             8                          0
+        Vitamin E deficiency                               1                                1                                        0                                    0                                1                             1                          0
+        Vitamin K deficiency                               1                                1                                        0                                    0                                1                             1                          0
+             Zinc deficiency                               5                                0                                        0                                    0                                5                             5                          0
+             Iron deficiency                               2                                2                                        0                                    0                                2                             2                          0
+           Biotin deficiency                               0                                0                                        0                                    0                                0                             0                          0
+          Protein deficiency                              10                               10                                        1                                    0                               11                            11                          0
+
+RECORD-LEVEL LABEL STRUCTURE
+------------------------------------------------------------------------
+record_label_structure
+ONE_CLASS_IN_AVAILABLE_EVIDENCE_FIELDS    50
+NO_TARGET_CLASS_EVIDENCE                   7
+MULTIPLE_CLASSES_REQUIRE_REVIEW            2
+
+IMAGE STATUS
+------------------------------------------------------------------------
+final_image_status
+IMAGE_VERIFIED       53
+NO_VERIFIED_IMAGE     6
+
+PATIENT CONFIDENCE
+------------------------------------------------------------------------
+patient_group_confidence
+UNKNOWN_PATIENT_IDENTITY                      30
+CONFIRMED_SAME_PATIENT_RELATIONSHIP           12
+SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN     9
+POSSIBLE_LINK_CONSERVATIVE_GROUP               4
+CONFIRMED_RELATIONSHIP_GROUP_PHOTOGRAPH        2
+GROUP_PHOTOGRAPH_IDENTITIES_UNKNOWN            2
+
+ADMINISTRATOR DECISIONS
+------------------------------------------------------------------------
+Clinical:
+admin_clinical_decision
+NOT_RECORDED    54
+ACCEPTED         5
+
+Rights:
+admin_rights_decision
+NOT_RECORDED    54
+ACCEPTED         5
+
+SAFETY VALIDATION
+------------------------------------------------------------------------
+Training approvals: 0
+Partitions assigned: 0
+Original source register modified: NO
+SQLite database modified: NO
+Historical matrix files overwritten: NO
+Training approval granted: NO
+
+INTERPRETATION
+------------------------------------------------------------------------
+Candidate, clinical, adjudication and final target fields are separate.
+Combined/multilabel evidence is not treated as single-label evidence.
+Patient-group IDs are not proof of independent patients.
+Image verification is not clinical or legal approval.
+Administrator acceptance is not training approval.
+No model-training readiness is asserted by this report.

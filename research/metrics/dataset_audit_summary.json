@@ -1,0 +1,12 @@
+{
+    "total_valid_images": 25643,
+    "kaggle_images": 25632,
+    "cdc_reference_images": 11,
+    "corrupted_images": 0,
+    "exact_duplicate_groups": 5408,
+    "cross_class_duplicate_groups": 3940,
+    "small_images": 156,
+    "kaggle_class_count": 11,
+    "training_approved_by_this_audit": 0,
+    "elapsed_seconds": 293.74
+}

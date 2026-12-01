@@ -1,0 +1,12 @@
+﻿phil_id,target_class,relationship_status,patient_group_decision,decision_reason,training_approved
+6189,Vitamin A deficiency,UNCONFIRMED,UNCONFIRMED_PHIL_6189,No independent patient evidence established.,No
+21264,Vitamin A deficiency,UNCONFIRMED,UNCONFIRMED_PHIL_21264,No independent patient evidence established.,No
+18894,Vitamin A deficiency,UNCONFIRMED,UNCONFIRMED_PHIL_18894,No independent patient evidence established.,No
+3996,Vitamin A deficiency,UNCONFIRMED,UNCONFIRMED_PHIL_3996,No independent patient evidence established.,No
+2436,Vitamin D deficiency,POSSIBLE_LINK,POSSIBLE_LINK_PHIL_2435_2436,Similar clinical descriptions and same creation year; patient relationship not established.,No
+21272,Vitamin D deficiency,UNKNOWN,UNKNOWN_PATIENT_21272,Same educational article series; patient identity unknown.,No
+21273,Vitamin D deficiency,UNKNOWN,UNKNOWN_PATIENT_21273,Same educational article series; patient identity unknown.,No
+21274,Vitamin D deficiency,ONE_PATIENT_MULTIPLE_VIEWS,ONE_PATIENT_PHIL_21274,Three chronological X-ray views of one patient's knee.,No
+21275,Vitamin D deficiency,UNKNOWN,UNKNOWN_PATIENT_21275,Same educational article series; patient identity unknown.,No
+21276,Vitamin D deficiency,UNCONFIRMED,UNCONFIRMED_ADULT_CASE_21276,Adult osteomalacia case; independence not established.,No
+21271,Vitamin D deficiency,UNKNOWN,UNKNOWN_PATIENT_21271,Same educational article series; patient identity unknown.,No

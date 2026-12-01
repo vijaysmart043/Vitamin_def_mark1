@@ -1,0 +1,71 @@
+
+{% extends "base.html" %}
+
+{% block title %}Dashboard | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <p class="eyebrow">YOUR WORKSPACE</p>
+    <h1>Welcome, {{ current_user.username }}</h1>
+    <p>You are successfully logged in.</p>
+</section>
+
+<div class="card-grid">
+
+    <article class="feature-card">
+        <h2>Image Upload</h2>
+        <p>Upload and manage your clinical images.</p>
+        <a class="primary-button" href="{{ url_for('uploads.upload') }}">
+            Open Uploads
+        </a>
+    </article>
+
+    <article class="feature-card">
+        <h2>Vitamin Deficiency Prediction</h2>
+        <p>Select an uploaded image and check model availability.</p>
+        <a class="primary-button" href="{{ url_for('predictions.prediction') }}">
+            Open Prediction
+        </a>
+    </article>
+
+    <article class="feature-card">
+        <h2>Prediction History</h2>
+        <p>View your previously completed prediction results.</p>
+        <a class="primary-button" href="{{ url_for('history.prediction_history') }}">
+            View History
+        </a>
+    </article>
+
+    <article class="feature-card">
+        <h2>Model Evaluation</h2>
+        <p>Accuracy, precision, recall, F1 and confusion matrix.</p>
+        <a class="primary-button" href="{{ url_for('evaluation.model_evaluation') }}">
+            Open Evaluation
+        </a>
+    </article>
+
+    {% if current_user.role == "admin" %}
+    <article class="feature-card">
+        <h2>Dataset Management</h2>
+        <p>Register research records and manage dataset metadata.</p>
+        <a class="primary-button" href="{{ url_for('dataset.dataset_management') }}">
+            Manage Dataset
+        </a>
+    </article>
+    {% endif %}
+
+    <article class="feature-card">
+        <h2>Explainable AI</h2>
+        <p>Grad-CAM visualization will be integrated here.</p>
+        <span class="status">Coming next</span>
+    </article>
+
+</div>
+
+<p class="muted">
+    Predictions will remain unavailable until a suitable model has been
+    trained and evaluated on an approved dataset.
+</p>
+
+{% endblock %}

@@ -1,0 +1,21 @@
+P1 CONSOLIDATED REVIEW STATUS
+=======================================================
+Total records: 8
+Unique source IDs: 8
+
+VISUAL QUALITY:
+{'ACCEPTABLE': 5, 'GOOD': 3}
+
+VISIBILITY:
+{'CLEAR': 5, 'PARTIAL': 3}
+
+VISUAL DECISIONS:
+{'HOLD': 8}
+
+IMPORTANT REVIEW STATUS:
+All records remain on HOLD.
+No records are approved for training.
+Visual inspection does not establish clinical validity.
+Patient independence and image licensing remain separate checks.
+
+CSV output: research\metrics\p1_consolidated_review_status.csv

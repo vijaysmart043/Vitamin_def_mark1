@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Home | VitaScan AI{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <p class="eyebrow">DEEP LEARNING & EXPLAINABLE AI</p>
+    <h1>Vitamin Deficiency<br><span>Detection System</span></h1>
+    <p class="hero-text">
+        An academic research application for exploring image-based
+        deficiency classification and explainable AI.
+    </p>
+    <a class="primary-button" href="{{ url_for('main.dashboard') }}">
+        Open Dashboard
+    </a>
+</section>
+
+<section class="notice">
+    <strong>Research disclaimer</strong>
+    <p>
+        This application is an experimental academic project.
+        Predictions are not medical diagnoses and must not replace
+        clinical assessment or laboratory testing.
+    </p>
+</section>
+{% endblock %}

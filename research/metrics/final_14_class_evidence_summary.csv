@@ -1,0 +1,15 @@
+target_class,source_record_count,verified_image_count,clinical_photograph_count,patient_groups,training_approved_count,source_records
+Vitamin A deficiency,1,1,1,1,0,1701
+Vitamin B complex deficiency,1,1,1,1,0,6180
+Vitamin B12 deficiency,4,4,0,4,0,"16212, 16213, 19455, 19458"
+Vitamin B2 deficiency,5,5,5,5,0,"3990, 5788, 21280, 21282, 21284"
+Vitamin B3 deficiency,7,5,5,7,0,"3750, 3751, 3757, 14662, 21252, 21255, 28700"
+Vitamin B9 deficiency,0,0,0,0,0,
+Vitamin C deficiency,4,3,3,4,0,"1699, 14662, 19448, 19452"
+Vitamin D deficiency,1,1,1,1,0,2435
+Vitamin E deficiency,1,1,0,1,0,21277
+Vitamin K deficiency,1,1,1,1,0,28716
+Zinc deficiency,5,5,5,3,0,"PMC7260157_FIG1, PMC3519260_FIG1, PMC3519260_FIG2, PMC11979562_FIG1, PMC11979562_FIG2"
+Iron deficiency,2,2,0,2,0,"2656, 21239"
+Biotin deficiency,0,0,0,0,0,
+Protein deficiency,11,11,9,7,0,"6180, 6898, 6902, 6904, 21259, 21260, 20259, 23680, 23681, 23682, 23683"

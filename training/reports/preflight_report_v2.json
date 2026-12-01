@@ -1,0 +1,181 @@
+{
+  "project": "Vitamin Deficiency Detection Using Deep Learning and Explainable AI",
+  "version": "2.0",
+  "generated_at_utc": "2026-11-29T19:08:54.696301+00:00",
+  "data_integrity_audit": "PASS",
+  "evidence_completeness": "INCOMPLETE",
+  "training_readiness": "BLOCKED",
+  "record_counts": {
+    "source": 59,
+    "gate": 59,
+    "matrix": 14,
+    "configured_classes": 14,
+    "ready": 0,
+    "blocked": 59
+  },
+  "evidence_gaps": {
+    "records_without_final_target": 54,
+    "records_without_training_approval": 59,
+    "records_without_partition": 59,
+    "records_without_verified_image": 6,
+    "records_without_patient_confidence": 0,
+    "records_with_unresolved_modality": 2,
+    "records_with_outstanding_review_items": 59
+  },
+  "distributions": {
+    "final_targets": {
+      "[EMPTY]": 54,
+      "Zinc deficiency": 5
+    },
+    "image_status": {
+      "IMAGE_VERIFIED": 53,
+      "NO_VERIFIED_IMAGE": 6
+    },
+    "patient_confidence": {
+      "UNKNOWN_PATIENT_IDENTITY": 30,
+      "SINGLE_CASE_RECORDED_INDEPENDENCE_UNPROVEN": 9,
+      "POSSIBLE_LINK_CONSERVATIVE_GROUP": 4,
+      "CONFIRMED_SAME_PATIENT_RELATIONSHIP": 12,
+      "CONFIRMED_RELATIONSHIP_GROUP_PHOTOGRAPH": 2,
+      "GROUP_PHOTOGRAPH_IDENTITIES_UNKNOWN": 2
+    },
+    "modality": {
+      "CLINICAL_PHOTOGRAPH": 36,
+      "BONE_MARROW_MICROSCOPY": 1,
+      "UNKNOWN_OR_UNRESOLVED": 2,
+      "GROUP_PHOTOGRAPH": 4,
+      "BLOOD_MICROSCOPY": 3,
+      "BONE_OR_TISSUE_HISTOPATHOLOGY": 2,
+      "SPINAL_CORD_HISTOPATHOLOGY": 2,
+      "MICROSCOPY_HISTOPATHOLOGY": 1,
+      "MUSCLE_HISTOPATHOLOGY": 1,
+      "GROSS_PATHOLOGY": 1,
+      "BONE_HISTOPATHOLOGY": 5,
+      "RADIOGRAPH": 1
+    },
+    "approval": {
+      "No": 59
+    },
+    "partition": {
+      "NOT_ASSIGNED": 59
+    },
+    "gate_status": {
+      "BLOCKED": 59
+    },
+    "gate_blockers": {
+      "DATASET_PARTITION_NOT_ASSIGNED": 59,
+      "FINAL_TRAINING_APPROVAL_NOT_GRANTED": 59,
+      "RECORD_TRAINING_APPROVAL_FLAG_NOT_TRUE": 59,
+      "ADMINISTRATOR_TRAINING_APPROVAL_NOT_GRANTED": 59,
+      "LICENCE_VERIFICATION_NOT_CONFIRMED": 59,
+      "FIGURE_CREDIT_NOT_EXPLICITLY_CLEARED": 59,
+      "OUTSTANDING_REVIEW_ITEMS_REMAIN": 59,
+      "FINAL_TARGET_NOT_EXPLICITLY_ASSIGNED": 54,
+      "ADMINISTRATOR_CLINICAL_DECISION_NOT_ACCEPTED": 54,
+      "ADMINISTRATOR_RIGHTS_DECISION_NOT_ACCEPTED": 54,
+      "PATIENT_GROUP_ADMIN_REVIEW_NOT_CONFIRMED": 54,
+      "PATIENT_IDENTITY_OR_INDEPENDENCE_REQUIRES_REVIEW": 47,
+      "IMAGE_VALIDATION_NOT_CONFIRMED": 9,
+      "SHA256_INTEGRITY_NOT_CONFIRMED": 9,
+      "IMAGE_NOT_VERIFIED": 6,
+      "PHYSICAL_FILE_VERIFICATION_NOT_CONFIRMED": 6
+    }
+  },
+  "integrity_checks": [
+    {
+      "check": "SOURCE_REQUIRED_COLUMNS",
+      "status": "PASS",
+      "detail": "Missing: []"
+    },
+    {
+      "check": "GATE_REQUIRED_COLUMNS",
+      "status": "PASS",
+      "detail": "Missing: []"
+    },
+    {
+      "check": "MATRIX_NOT_EMPTY",
+      "status": "PASS",
+      "detail": "Rows: 14; columns: 21"
+    },
+    {
+      "check": "EXACTLY_14_CLASSES",
+      "status": "PASS",
+      "detail": "Configured: 14"
+    },
+    {
+      "check": "UNIQUE_CLASS_NAMES",
+      "status": "PASS",
+      "detail": "Unique: 14"
+    },
+    {
+      "check": "MATRIX_HAS_14_ROWS",
+      "status": "PASS",
+      "detail": "Matrix rows: 14"
+    },
+    {
+      "check": "SOURCE_HAS_59_RECORDS",
+      "status": "PASS",
+      "detail": "Rows: 59"
+    },
+    {
+      "check": "GATE_HAS_59_RECORDS",
+      "status": "PASS",
+      "detail": "Rows: 59"
+    },
+    {
+      "check": "SOURCE_KEYS_UNIQUE",
+      "status": "PASS",
+      "detail": "Unique: 59"
+    },
+    {
+      "check": "GATE_KEYS_UNIQUE",
+      "status": "PASS",
+      "detail": "Unique: 59"
+    },
+    {
+      "check": "SOURCE_AND_GATE_KEYS_MATCH",
+      "status": "PASS",
+      "detail": "Source-only: 0; Gate-only: 0"
+    },
+    {
+      "check": "NO_EMPTY_RECORD_KEYS",
+      "status": "PASS",
+      "detail": "All records must have source family and source record ID."
+    },
+    {
+      "check": "SOURCE_APPROVAL_VALUES_VALID",
+      "status": "PASS",
+      "detail": "Distribution: {'No': 59}"
+    },
+    {
+      "check": "GATE_APPROVAL_VALUES_VALID",
+      "status": "PASS",
+      "detail": "Distribution: {'No': 59}"
+    },
+    {
+      "check": "SOURCE_PARTITION_VALUES_VALID",
+      "status": "PASS",
+      "detail": "Distribution: {'NOT_ASSIGNED': 59}"
+    },
+    {
+      "check": "GATE_STATUS_VALUES_VALID",
+      "status": "PASS",
+      "detail": "Distribution: {'BLOCKED': 59}"
+    },
+    {
+      "check": "SOURCE_GATE_APPROVAL_AND_PARTITION_CONSISTENCY",
+      "status": "PASS",
+      "detail": "Mismatched records: 0"
+    }
+  ],
+  "integrity_errors": [],
+  "safety": {
+    "training_started": false,
+    "images_loaded": false,
+    "source_register_modified": false,
+    "readiness_gate_modified": false,
+    "database_modified": false,
+    "approval_granted": false,
+    "partition_assigned": false
+  }
+}

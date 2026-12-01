@@ -1,0 +1,26 @@
+ACADEMIC-USE LICENCE REGISTER
+============================================================
+Purpose: Noncommercial college project
+Total records: 8
+
+LICENCE DISTRIBUTION:
+PUBLIC DOMAIN - CDC source statement: 3
+CC BY-NC-SA 3.0: 2
+CC BY-NC 4.0: 2
+CC BY 4.0: 1
+
+RIGHTS REVIEW STATUS:
+{'FIGURE_LEVEL_RIGHTS_REVIEW_PENDING': 5, 'CONDITIONAL_SOURCE_VERIFICATION': 3}
+
+ATTRIBUTION VERIFIED: 0
+FIGURE CREDIT VERIFIED: 0
+TRAINING APPROVALS: 0
+
+IMPORTANT:
+Academic use does not automatically resolve third-party rights.
+Verify article figure credits and CDC source attribution.
+Record all image modifications and preprocessing.
+Keep same-patient zinc figure pairs together.
+No record is approved for model training.
+
+CSV: research\metrics\academic_use_licence_register.csv

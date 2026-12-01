@@ -1,0 +1,138 @@
+{
+  "project": "Vitamin Deficiency Detection Using Deep Learning and Explainable AI",
+  "preflight_version": "1.0",
+  "generated_at_utc": "2026-11-29T19:04:37.947417+00:00",
+  "source_register": "final_record_adjudication_register_refreshed.csv",
+  "readiness_gate": "training_readiness_gate_v1.csv",
+  "class_matrix": "14_class_evidence_matrix_refreshed_v1.csv",
+  "source_records": 59,
+  "gate_records": 59,
+  "configured_classes": 14,
+  "ready_records": 0,
+  "blocked_records": 59,
+  "training_approval_distribution": {
+    "No": 59
+  },
+  "dataset_partition_distribution": {
+    "NOT_ASSIGNED": 59
+  },
+  "gate_status_distribution": {
+    "BLOCKED": 59
+  },
+  "blocker_frequency": {
+    "DATASET_PARTITION_NOT_ASSIGNED": 59,
+    "FINAL_TRAINING_APPROVAL_NOT_GRANTED": 59,
+    "RECORD_TRAINING_APPROVAL_FLAG_NOT_TRUE": 59,
+    "ADMINISTRATOR_TRAINING_APPROVAL_NOT_GRANTED": 59,
+    "LICENCE_VERIFICATION_NOT_CONFIRMED": 59,
+    "FIGURE_CREDIT_NOT_EXPLICITLY_CLEARED": 59,
+    "OUTSTANDING_REVIEW_ITEMS_REMAIN": 59,
+    "FINAL_TARGET_NOT_EXPLICITLY_ASSIGNED": 54,
+    "ADMINISTRATOR_CLINICAL_DECISION_NOT_ACCEPTED": 54,
+    "ADMINISTRATOR_RIGHTS_DECISION_NOT_ACCEPTED": 54,
+    "PATIENT_GROUP_ADMIN_REVIEW_NOT_CONFIRMED": 54,
+    "PATIENT_IDENTITY_OR_INDEPENDENCE_REQUIRES_REVIEW": 47,
+    "IMAGE_VALIDATION_NOT_CONFIRMED": 9,
+    "SHA256_INTEGRITY_NOT_CONFIRMED": 9,
+    "IMAGE_NOT_VERIFIED": 6,
+    "PHYSICAL_FILE_VERIFICATION_NOT_CONFIRMED": 6
+  },
+  "preflight_audit": "FAIL",
+  "training_readiness": "BLOCKED",
+  "training_started": false,
+  "images_loaded": false,
+  "source_register_modified": false,
+  "database_modified": false,
+  "checks": [
+    {
+      "check": "EXACTLY_14_CLASSES",
+      "passed": true,
+      "detail": "Configured classes: 14"
+    },
+    {
+      "check": "UNIQUE_CLASS_NAMES",
+      "passed": true,
+      "detail": "Unique class names: 14"
+    },
+    {
+      "check": "CLASS_MATRIX_HAS_14_ROWS",
+      "passed": true,
+      "detail": "Matrix rows: 14"
+    },
+    {
+      "check": "SOURCE_REGISTER_HAS_59_RECORDS",
+      "passed": true,
+      "detail": "Source records: 59"
+    },
+    {
+      "check": "SOURCE_KEYS_UNIQUE",
+      "passed": true,
+      "detail": "Unique keys: 59"
+    },
+    {
+      "check": "SOURCE_KEYS_NONEMPTY",
+      "passed": true,
+      "detail": "Every source record must have a family and record ID."
+    },
+    {
+      "check": "GATE_REGISTER_HAS_59_RECORDS",
+      "passed": true,
+      "detail": "Gate records: 59"
+    },
+    {
+      "check": "GATE_KEYS_UNIQUE",
+      "passed": true,
+      "detail": "Unique gate keys: 59"
+    },
+    {
+      "check": "SOURCE_AND_GATE_KEYS_MATCH",
+      "passed": true,
+      "detail": "Source and gate record keys must match exactly."
+    },
+    {
+      "check": "NO_UNKNOWN_GATE_STATUSES",
+      "passed": true,
+      "detail": "Gate status distribution: {'BLOCKED': 59}"
+    },
+    {
+      "check": "NO_UNEXPECTED_TRAINING_APPROVALS",
+      "passed": true,
+      "detail": "Approval distribution: {'No': 59}"
+    },
+    {
+      "check": "NO_UNEXPECTED_PARTITIONS",
+      "passed": true,
+      "detail": "Partition distribution: {'NOT_ASSIGNED': 59}"
+    },
+    {
+      "check": "ALL_SOURCE_RECORDS_HAVE_CONFIGURED_FINAL_TARGETS",
+      "passed": false,
+      "detail": "Records without a configured final target: 54"
+    },
+    {
+      "check": "ALL_SOURCE_RECORDS_EXPLICITLY_APPROVED",
+      "passed": false,
+      "detail": "Unapproved records: 59"
+    },
+    {
+      "check": "ALL_SOURCE_RECORDS_HAVE_VALID_PARTITIONS",
+      "passed": false,
+      "detail": "Unassigned or invalid partitions: 59"
+    },
+    {
+      "check": "ALL_RECORDS_PASS_AUTHORITATIVE_GATE",
+      "passed": false,
+      "detail": "Ready: 0; blocked: 59"
+    }
+  ],
+  "errors": [
+    "ALL_SOURCE_RECORDS_HAVE_CONFIGURED_FINAL_TARGETS",
+    "ALL_SOURCE_RECORDS_EXPLICITLY_APPROVED",
+    "ALL_SOURCE_RECORDS_HAVE_VALID_PARTITIONS",
+    "ALL_RECORDS_PASS_AUTHORITATIVE_GATE"
+  ],
+  "training_blockers": [
+    "Authoritative readiness gate has not approved every record.",
+    "All target labels, approvals, rights and patient-level partitions must be resolved before training."
+  ]
+}
