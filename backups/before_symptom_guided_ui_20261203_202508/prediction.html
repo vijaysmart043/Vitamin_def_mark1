@@ -1,0 +1,140 @@
+﻿{% extends "base.html" %}
+
+{% block title %}Prediction | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <p class="eyebrow">AI ANALYSIS</p>
+    <h1>Vitamin Deficiency Prediction</h1>
+    <p>Select an uploaded image for experimental research inference.</p>
+</section>
+
+<article class="feature-card">
+    <h2>Model Availability</h2>
+
+    {% if prediction_available %}
+        <p class="status">Approved research model available</p>
+        <p><strong>Model:</strong> {{ model_status.model_name }}</p>
+        <p><strong>Version:</strong> {{ model_status.model_version }}</p>
+    {% else %}
+        <p class="status">Model not yet available</p>
+        <p>{{ model_status.message }}</p>
+        <p>
+            Predictions require approved training data, final class indices,
+            a verified trained model and completed evaluation.
+        </p>
+    {% endif %}
+</article>
+
+<article class="feature-card">
+    <h2>Select an Uploaded Image</h2>
+
+    {% if uploads %}
+        <form method="POST" action="{{ url_for('predictions.prediction') }}">
+            <input
+                type="hidden"
+                name="csrf_token"
+                value="{{ csrf_token() }}"
+            >
+
+            <label for="upload_id">Your uploaded images</label>
+
+            <select id="upload_id" name="upload_id" required>
+                <option value="">Select an image</option>
+
+                {% for upload in uploads %}
+                    <option
+                        value="{{ upload.id }}"
+                        {% if selected_upload and selected_upload.id == upload.id %}
+                            selected
+                        {% endif %}
+                    >
+                        {{ upload.original_filename }}
+                        — {{ upload.created_at.strftime('%d-%m-%Y %H:%M') }}
+                    </option>
+                {% endfor %}
+            </select>
+
+            <button
+                type="submit"
+                class="primary-button"
+                {% if not prediction_available %}disabled{% endif %}
+            >
+                Run Research Prediction
+            </button>
+        </form>
+    {% else %}
+        <p>You have not uploaded any images yet.</p>
+        <a class="primary-button" href="{{ url_for('uploads.upload') }}">
+            Upload an Image
+        </a>
+    {% endif %}
+</article>
+
+{% if selected_upload %}
+    <article class="feature-card">
+        <h2>Selected Image</h2>
+
+        <p>
+            <strong>File:</strong> {{ selected_upload.original_filename }}
+        </p>
+
+        <img
+            src="{{ url_for('uploads.uploaded_image', upload_id=selected_upload.id) }}"
+            alt="Selected uploaded image"
+            style="max-width: 100%; max-height: 350px; border-radius: 12px;"
+        >
+    </article>
+{% endif %}
+
+{% if prediction_result %}
+    <article class="feature-card">
+        <h2>Research Prediction Result</h2>
+
+        <p>
+            <strong>Predicted class:</strong>
+            {{ prediction_result.predicted_class }}
+        </p>
+
+        <p>
+            <strong>Confidence:</strong>
+            {{ "%.2f"|format(prediction_result.confidence * 100) }}%
+        </p>
+
+        <p>
+            <strong>Model:</strong>
+            {{ prediction_result.model_name }}
+        </p>
+
+        <p>
+            <strong>Version:</strong>
+            {{ prediction_result.model_version }}
+        </p>
+
+        <h3>Class Probability Distribution</h3>
+
+        <div class="probability-list">
+            {% for probability in prediction_result.probabilities %}
+                <p>
+                    <strong>{{ class_labels[loop.index0] }}</strong> —
+                    {{ "%.2f"|format(probability * 100) }}%
+                </p>
+                <progress value="{{ probability * 100 }}" max="100" style="width: 100%;"></progress>
+            {% endfor %}
+        </div>
+
+        <p class="status"><strong>EXPERIMENTAL RESEARCH RESULT — NOT A MEDICAL DIAGNOSIS</strong></p>
+    </article>
+{% endif %}
+
+<p class="muted">
+    Research use only. This experimental AI output must not be used to
+    diagnose, treat, or rule out any deficiency. Consult a qualified
+    healthcare professional and obtain appropriate laboratory testing.
+</p>
+
+{% endblock %}
+
+
+

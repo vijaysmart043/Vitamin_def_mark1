@@ -3,6 +3,7 @@ import hashlib
 import json
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from PIL import Image
 
@@ -75,7 +76,8 @@ def technical_checks(record, metadata):
         "hash_matches": False,
         "actual_sha256": "",
         "expected_sha256": str(
-            metadata.get("expected_sha256", "")
+            metadata.get("expected_sha256")
+            or metadata.get("sha256", "")
         ).strip(),
         "message": "",
     }
@@ -213,55 +215,204 @@ def dataset_management():
             source_url, patient_group, modality, licence,
         ]
 
+        field_limits = {
+            "image_id": 100,
+            "image_path": 500,
+            "target_class": 100,
+            "source_name": 200,
+            "source_url": 500,
+            "patient_group": 150,
+            "modality": 100,
+            "licence": 150,
+        }
+
+        submitted_values = {
+            "image_id": image_id,
+            "image_path": image_path,
+            "target_class": target_class,
+            "source_name": source_name,
+            "source_url": source_url,
+            "patient_group": patient_group,
+            "modality": modality,
+            "licence": licence,
+        }
+
+        oversized_fields = [
+            name for name, value in submitted_values.items()
+            if len(value) > field_limits[name]
+        ]
+
         if not all(required_values):
             flash("Please complete all dataset fields.", "danger")
+
+        elif oversized_fields:
+            flash(
+                "One or more fields exceed their permitted length: "
+                + ", ".join(oversized_fields),
+                "danger",
+            )
 
         elif target_class not in TARGET_CLASSES:
             flash("Invalid target class selected.", "danger")
 
-        elif not source_url.startswith(("https://", "http://")):
-            flash("Enter a valid HTTP or HTTPS source URL.", "danger")
-
-        elif Path(image_path).is_absolute():
-            flash("Use a project-relative image path.", "danger")
-
         else:
-            project_root = Path(current_app.root_path).parent.resolve()
-            resolved_path = (project_root / image_path).resolve()
+            try:
+                parsed_url = urlsplit(source_url)
+                valid_url = (
+                    parsed_url.scheme.lower() in {"http", "https"}
+                    and bool(parsed_url.hostname)
+                    and parsed_url.username is None
+                    and parsed_url.password is None
+                )
+                parsed_url.port
+            except ValueError:
+                valid_url = False
 
-            if not resolved_path.is_relative_to(project_root):
-                flash("Image path must remain inside the project folder.", "danger")
+            if not valid_url:
+                flash("Enter a valid HTTP or HTTPS source URL.", "danger")
 
-            elif not resolved_path.is_file():
-                flash("The specified image file does not exist.", "danger")
-
-            elif DatasetRecord.query.filter_by(image_id=image_id).first():
-                flash("This image ID already exists.", "danger")
+            elif Path(image_path).is_absolute():
+                flash("Use a project-relative image path.", "danger")
 
             else:
-                record = DatasetRecord(
-                    image_id=image_id,
-                    image_path=image_path,
-                    target_class=target_class,
-                    source_name=source_name,
-                    source_url=source_url,
-                    patient_group=patient_group,
-                    modality=modality,
-                    licence=licence,
-                    review_status="PENDING",
-                    training_approved=False,
-                )
+                project_root = Path(current_app.root_path).parent.resolve()
 
                 try:
-                    db.session.add(record)
-                    db.session.commit()
-                    flash("Dataset record added as pending review.", "success")
-                    return redirect(url_for("dataset.dataset_management"))
+                    resolved_path = (project_root / image_path).resolve()
+                except (OSError, ValueError, RuntimeError):
+                    resolved_path = None
 
-                except Exception:
-                    db.session.rollback()
-                    current_app.logger.exception("Dataset registration failed")
-                    flash("Could not save the dataset record.", "danger")
+                if resolved_path is None or not resolved_path.is_relative_to(project_root):
+                    flash(
+                        "Image path must remain inside the project folder.",
+                        "danger",
+                    )
+
+                elif not resolved_path.is_file():
+                    flash("The specified image file does not exist.", "danger")
+
+                elif DatasetRecord.query.filter_by(image_id=image_id).first():
+                    flash("This image ID already exists.", "danger")
+
+                else:
+                    try:
+                        with Image.open(resolved_path) as image:
+                            image.verify()
+
+                        with Image.open(resolved_path) as image:
+                            image.load()
+
+                        digest = hashlib.sha256()
+                        with resolved_path.open("rb") as image_file:
+                            for chunk in iter(
+                                lambda: image_file.read(1024 * 1024), b""
+                            ):
+                                digest.update(chunk)
+
+                        image_sha256 = digest.hexdigest()
+
+                        duplicate_found = False
+
+                        for existing_record in DatasetRecord.query.all():
+                            existing_metadata = load_metadata(existing_record)
+                            existing_hash = str(
+                                existing_metadata.get("sha256", "")
+                            ).lower()
+
+                            if existing_hash:
+                                if existing_hash == image_sha256:
+                                    duplicate_found = True
+                                    break
+                                continue
+
+                            existing_relative_path = str(
+                                existing_record.image_path or ""
+                            ).strip()
+
+                            try:
+                                existing_path = (
+                                    project_root / existing_relative_path
+                                ).resolve()
+                            except (OSError, ValueError, RuntimeError):
+                                continue
+
+                            if (
+                                not existing_path.is_relative_to(project_root)
+                                or not existing_path.is_file()
+                            ):
+                                continue
+
+                            existing_digest = hashlib.sha256()
+                            try:
+                                with existing_path.open("rb") as existing_file:
+                                    for chunk in iter(
+                                        lambda: existing_file.read(1024 * 1024),
+                                        b"",
+                                    ):
+                                        existing_digest.update(chunk)
+                            except OSError:
+                                continue
+
+                            if existing_digest.hexdigest() == image_sha256:
+                                duplicate_found = True
+                                break
+
+                        if duplicate_found:
+                            flash(
+                                "This image content is already registered.",
+                                "danger",
+                            )
+
+                        else:
+                            record = DatasetRecord(
+                                image_id=image_id,
+                                image_path=image_path,
+                                target_class=target_class,
+                                source_name=source_name,
+                                source_url=source_url,
+                                patient_group=patient_group,
+                                modality=modality,
+                                licence=licence,
+                                review_status="PENDING",
+                                training_approved=False,
+                                research_metadata_json=json.dumps(
+                                    {
+                                        "sha256": image_sha256,
+                                        "expected_sha256": image_sha256,
+                                    },
+                                    ensure_ascii=False,
+                                ),
+                            )
+
+                            try:
+                                db.session.add(record)
+                                db.session.commit()
+                                flash(
+                                    "Dataset record added as pending review.",
+                                    "success",
+                                )
+                                return redirect(
+                                    url_for("dataset.dataset_management")
+                                )
+
+                            except Exception:
+                                db.session.rollback()
+                                current_app.logger.exception(
+                                    "Dataset registration failed"
+                                )
+                                flash(
+                                    "Could not save the dataset record.",
+                                    "danger",
+                                )
+
+                    except Exception:
+                        current_app.logger.exception(
+                            "Dataset image validation failed"
+                        )
+                        flash(
+                            "The specified file is not a valid readable image.",
+                            "danger",
+                        )
 
     records = DatasetRecord.query.order_by(
         DatasetRecord.created_at.desc()
@@ -450,7 +601,6 @@ def review_dataset_record(record_id):
 )
 @admin_required
 def approve_training_record(record_id):
-
     record = db.session.get(DatasetRecord, record_id)
 
     if record is None:
@@ -459,45 +609,12 @@ def approve_training_record(record_id):
     if record.review_status == "TEST_ONLY":
         abort(403)
 
-    metadata = load_metadata(record)
-
-    confirmation = request.form.get("confirmation", "").strip()
-    approval_notes = request.form.get("approval_notes", "").strip()
-
-    eligible, reason = training_eligibility(record, metadata)
-
-    if confirmation != "APPROVE" or len(approval_notes) < 20:
-        flash(
-            "Approval requires typed confirmation and a detailed rationale.",
-            "danger",
-        )
-
-    elif not eligible:
-        flash(f"Training approval blocked: {reason}", "danger")
-
-    else:
-        metadata["final_training_review"] = {
-            "approved_by": g.user.username,
-            "approved_at": utc_timestamp(),
-            "approval_notes": approval_notes,
-        }
-
-        record.training_approved = True
-        record.review_status = "APPROVED_FOR_TRAINING"
-
-        save_metadata(record, metadata)
-
-        try:
-            db.session.commit()
-            flash(
-                "Record approved for the research training dataset.",
-                "success",
-            )
-
-        except Exception:
-            db.session.rollback()
-            current_app.logger.exception("Final training approval failed")
-            flash("Could not save final training approval.", "danger")
+    flash(
+        "Final training approval is disabled. "
+        "Supervisor and institutional authorization must be "
+        "verified through the project governance process.",
+        "warning",
+    )
 
     return redirect(url_for(
         "dataset.review_dataset_record",

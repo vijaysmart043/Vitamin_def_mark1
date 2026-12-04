@@ -1,5 +1,4 @@
-
-{% extends "base.html" %}
+﻿{% extends "base.html" %}
 
 {% block title %}Dashboard | VitaScan AI{% endblock %}
 
@@ -8,39 +7,64 @@
 <section class="page-heading">
     <p class="eyebrow">YOUR WORKSPACE</p>
     <h1>Welcome, {{ current_user.username }}</h1>
-    <p>You are successfully logged in.</p>
+    <p>Explore nutritional health information and academic research.</p>
 </section>
 
 <div class="card-grid">
 
     <article class="feature-card">
-        <h2>Image Upload</h2>
-        <p>Upload and manage your clinical images.</p>
-        <a class="primary-button" href="{{ url_for('uploads.upload') }}">
-            Open Uploads
+        <h2>Symptom Exploration</h2>
+        <p>
+            Explore educational information about common symptoms,
+            nutritional factors and deficiency-related health topics.
+        </p>
+        <a class="primary-button"
+           href="{{ url_for('main.symptom_exploration') }}">
+            Explore Symptoms
         </a>
     </article>
 
     <article class="feature-card">
-        <h2>Vitamin Deficiency Prediction</h2>
-        <p>Select an uploaded image and check model availability.</p>
-        <a class="primary-button" href="{{ url_for('predictions.prediction') }}">
-            Open Prediction
-        </a>
+        <h2>Image Upload and AI Analysis</h2>
+        <p>
+            Image-based deficiency analysis is planned as a future
+            research enhancement. It is not currently available.
+        </p>
+        <span class="status">FUTURE ENHANCEMENT</span>
     </article>
 
     <article class="feature-card">
         <h2>Prediction History</h2>
-        <p>View your previously completed prediction results.</p>
-        <a class="primary-button" href="{{ url_for('history.prediction_history') }}">
+        <p>
+            Historical prediction records are retained for the future
+            implementation of an approved research model.
+        </p>
+        <a class="primary-button"
+           href="{{ url_for('history.prediction_history') }}">
             View History
         </a>
     </article>
 
     <article class="feature-card">
+        <h2>Research Progress</h2>
+        <p>
+            Explore all five research phases, experimental results,
+            Grad-CAM methodology, model comparisons and future work.
+        </p>
+        <a class="primary-button"
+           href="{{ url_for('main.research_progress') }}">
+            View Research Progress
+        </a>
+    </article>
+
+    <article class="feature-card">
         <h2>Model Evaluation</h2>
-        <p>Accuracy, precision, recall, F1 and confusion matrix.</p>
-        <a class="primary-button" href="{{ url_for('evaluation.model_evaluation') }}">
+        <p>
+            Review experimental accuracy, precision, recall,
+            macro F1 and comparative research results.
+        </p>
+        <a class="primary-button"
+           href="{{ url_for('evaluation.model_evaluation') }}">
             Open Evaluation
         </a>
     </article>
@@ -48,24 +72,63 @@
     {% if current_user.role == "admin" %}
     <article class="feature-card">
         <h2>Dataset Management</h2>
-        <p>Register research records and manage dataset metadata.</p>
-        <a class="primary-button" href="{{ url_for('dataset.dataset_management') }}">
+        <p>
+            Register research records and manage dataset metadata.
+        </p>
+        <a class="primary-button"
+           href="{{ url_for('dataset.dataset_management') }}">
             Manage Dataset
         </a>
     </article>
     {% endif %}
 
     <article class="feature-card">
-        <h2>Explainable AI</h2>
-        <p>Grad-CAM visualization will be integrated here.</p>
-        <span class="status">Coming next</span>
+        <h2>Explainable AI — Grad-CAM</h2>
+        <p>
+            Phase 3 investigated Grad-CAM visualizations
+            for correct and incorrect synthetic image predictions.
+        </p>
+        <p><strong>Experiment:</strong> Phase 3</p>
+        <p><strong>Feature layer:</strong> conv2d_2</p>
+        <p><strong>Feature map:</strong> 32 × 32 × 128</p>
+        <p class="status">
+            EXPERIMENT COMPLETED — SYNTHETIC DATA ONLY
+        </p>
+        <p class="muted">
+            Grad-CAM image files remain in the Colab research
+            environment and have not yet been installed locally.
+        </p>
+    </article>
+
+    <article class="feature-card">
+        <h2>About VitaScan AI</h2>
+        <p>
+            Learn about the research objectives, experimental
+            phases, technologies and scientific limitations.
+        </p>
+        <a class="primary-button"
+           href="{{ url_for('main.about') }}">
+            About Project
+        </a>
     </article>
 
 </div>
 
+<section class="feature-card">
+    <h2>Research Status</h2>
+    <p>
+        Phase 1–4 experiments used synthetic geometric images.
+        Their metrics do not represent clinical diagnostic performance.
+    </p>
+    <p>
+        Image-based AI prediction is reserved for future work,
+        subject to suitable clinical data, validation and research approval.
+    </p>
+</section>
+
 <p class="muted">
-    Predictions will remain unavailable until a suitable model has been
-    trained and evaluated on an approved dataset.
+    VitaScan AI is an academic educational and research prototype,
+    not a medical diagnostic service.
 </p>
 
 {% endblock %}

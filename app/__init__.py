@@ -10,11 +10,17 @@ from app.extensions import db
 csrf = CSRFProtect()
 
 
-def create_app():
+def create_app(config_override=None):
     app = Flask(__name__)
     app.config.from_object(Config)
 
-    upload_folder = Path(app.instance_path) / "uploads"
+    if config_override:
+        app.config.update(config_override)
+
+    upload_folder = Path(
+        app.config.get("UPLOAD_FOLDER")
+        or (Path(app.instance_path) / "uploads")
+    )
     upload_folder.mkdir(parents=True, exist_ok=True)
     app.config["UPLOAD_FOLDER"] = str(upload_folder)
 

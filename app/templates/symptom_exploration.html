@@ -1,0 +1,570 @@
+{% extends "base.html" %}
+
+{% block title %}Symptom Exploration | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <p class="eyebrow">NUTRITIONAL HEALTH EDUCATION</p>
+    <h1>Symptom Exploration</h1>
+    <p>Explore educational information about body systems, nutrition and health.</p>
+</section>
+
+<section class="notice">
+    <strong>Important health information</strong>
+    <p>
+        This section is for education only. Symptoms and visual features are
+        not reliable ways to identify a vitamin or nutrient deficiency.
+        Many conditions can produce similar signs. Do not compare your
+        appearance with the reference photographs to self-diagnose.
+        Consult a qualified healthcare professional for assessment and
+        appropriate testing.
+    </p>
+</section>
+
+<section class="feature-card symptom-matcher" id="symptom-matcher">
+    <h2>Check symptom associations</h2>
+    <p>
+        Select one or more symptoms to see a transparent count of educational
+        rules that match. This is not a diagnosis or a probability score.
+    </p>
+
+    <form method="post" action="{{ url_for('main.symptom_exploration') }}" class="symptom-selection-form">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <div class="symptom-selection-grid">
+            {% for group in symptom_groups %}
+            <fieldset class="symptom-selection-group">
+                <legend>{{ group.title }}</legend>
+                {% for symptom in group.symptoms %}
+                <label class="symptom-checkbox">
+                    <input type="checkbox"
+                           name="symptoms"
+                           value="{{ symptom.id }}"
+                           {% if symptom_results and symptom.id in (symptom_results.selected | map(attribute='id') | list) %}checked{% endif %}>
+                    <span>{{ symptom.label }}</span>
+                </label>
+                {% endfor %}
+            </fieldset>
+            {% endfor %}
+        </div>
+
+        <p class="symptom-selection-message" id="symptom-selection-message" role="alert" hidden>
+            Please select at least one symptom.
+        </p>
+
+        <div class="symptom-selection-actions">
+            <button type="submit" class="primary-button" id="explore-symptoms">
+                Explore
+            </button>
+            <button type="button" class="symptom-clear-button" id="clear-symptoms">
+                Clear
+            </button>
+        </div>
+    </form>
+</section>
+
+{% if symptom_results and not symptom_results.error %}
+<section class="feature-card symptom-results" id="symptom-results" aria-live="polite">
+    <p class="eyebrow">EDUCATIONAL RULE-MATCH RESULTS</p>
+    <div class="symptom-metric-grid" aria-label="Educational rule-match summary">
+        <article class="symptom-metric-card">
+            <strong>{{ symptom_results.metrics.selected_count }}</strong>
+            <span>Selected symptoms</span>
+        </article>
+        <article class="symptom-metric-card">
+            <strong>{{ symptom_results.metrics.association_count }}</strong>
+            <span>Nutrient associations found</span>
+        </article>
+        <article class="symptom-metric-card">
+            <strong>{{ symptom_results.metrics.matched_count }}</strong>
+            <span>Selected symptoms matched</span>
+        </article>
+        <article class="symptom-metric-card">
+            <strong>{{ symptom_results.metrics.coverage_percentage }}%</strong>
+            <span>Symptom coverage</span>
+        </article>
+    </div>
+    <p class="symptom-chart-explanation">
+        Symptom coverage =
+        (unique selected symptoms matched ÷ total unique selected symptoms) × 100.
+        This is an educational rule-match statistic, not a probability or diagnosis.
+    </p>
+
+    <div class="symptom-chart-grid">
+        <section class="symptom-chart-panel" aria-labelledby="nutrient-chart-title">
+            <h3 id="nutrient-chart-title">Nutrient rule-match counts</h3>
+            {% if symptom_results.associations %}
+            <div class="symptom-bar-chart" role="img"
+                 aria-label="Horizontal bar chart of nutrient rule-match counts">
+                {% for association in symptom_results.associations %}
+                <div class="symptom-bar-row">
+                    <span class="symptom-bar-label">{{ association.nutrient }}</span>
+                    <div class="symptom-bar-track">
+                        <div class="symptom-bar-fill"
+                             style="width: {{ association.coverage_percentage }}%">
+                            <span>{{ association.match_count }} match{{ "es" if association.match_count != 1 else "" }}</span>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            <p class="symptom-chart-explanation">
+                Each nutrient coverage = unique selected symptoms matched to that nutrient
+                ÷ total unique selected symptoms × 100.
+            </p>
+            {% else %}
+            <p>No nutrient rule matches were found for this selection.</p>
+            {% endif %}
+        </section>
+
+        <section class="symptom-chart-panel" aria-labelledby="category-chart-title">
+            <h3 id="category-chart-title">Symptom category distribution</h3>
+            <div class="symptom-doughnut-layout">
+                <div class="symptom-doughnut"
+                     role="img"
+                     aria-label="Doughnut chart of selected symptom category distribution"
+                     style="background: {{ symptom_results.metrics.doughnut_gradient }};">
+                    <div class="symptom-doughnut-center">
+                        <strong>{{ symptom_results.metrics.selected_count }}</strong>
+                        <span>selected</span>
+                    </div>
+                </div>
+                <ul class="symptom-chart-legend">
+                    {% for category in symptom_results.metrics.category_distribution %}
+                    <li>
+                        <span class="symptom-chart-key"
+                              style="background: {{ category.color }};"></span>
+                        {{ category.name }}:
+                        <strong>{{ category.count }} ({{ category.percentage }}%)</strong>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+            <p class="symptom-chart-explanation">
+                Category percentages show selected symptoms in each category divided
+                by total unique selected symptoms × 100.
+            </p>
+        </section>
+    </div>
+
+    {% if symptom_results.metrics.unmatched_symptoms %}
+    <section class="symptom-unmatched-panel">
+        <h3>Selected symptoms without an approved rule match</h3>
+        <p>{{ symptom_results.metrics.unmatched_symptoms | join(", ") }}</p>
+    </section>
+    {% endif %}
+
+    <h2>Selected symptoms</h2>
+    <ul class="symptom-selected-list">
+        {% for selected in symptom_results.selected %}
+        <li>
+            <strong>{{ selected.label }}</strong>
+            <span>{{ selected.group }}</span>
+        </li>
+        {% endfor %}
+    </ul>
+
+    {% if symptom_results.associations %}
+    <h2>Potential nutritional associations</h2>
+    <div class="symptom-association-list">
+        {% for association in symptom_results.associations %}
+        <article class="symptom-association-card">
+            <h3>{{ association.nutrient }}</h3>
+            <p class="symptom-match-count">
+                Educational rule-match count:
+                <strong>{{ association.match_count }}</strong>
+                of the selected symptom{{ "s" if association.match_count != 1 else "" }}
+            </p>
+            <p>
+                Nutrient association coverage:
+                <strong>{{ association.coverage_percentage }}%</strong>
+                of unique selected symptoms.
+            </p>
+            <p>
+                <strong>Matched symptoms:</strong>
+                {{ association.matched_symptoms | join(", ") }}
+            </p>
+            <p>{{ association.explanation }}</p>
+
+            <h4>Other possible explanations</h4>
+            <p>{{ association.alternatives }}</p>
+
+            <h4>Relevant existing educational topic</h4>
+            <p>{{ association.topic }}</p>
+
+            <h4>Reliable further reading</h4>
+            <ul>
+                {% for label, url in association.links %}
+                <li>
+                    <a href="{{ url }}" target="_blank" rel="noopener noreferrer">{{ label }}</a>
+                </li>
+                {% endfor %}
+            </ul>
+        </article>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p>
+        No approved educational rules matched the selected symptoms. This does
+        not indicate that a symptom is normal or that no nutritional issue exists.
+    </p>
+    {% endif %}
+
+    <div class="notice detail-disclaimer">
+        <strong>Medical assessment disclaimer</strong>
+        <p>
+            These associations are educational rules, not diagnosis, confirmed
+            deficiency, clinical risk, or probability. Symptoms can have many
+            causes. Consult a qualified healthcare professional for assessment;
+            laboratory testing should be ordered and interpreted when appropriate.
+        </p>
+    </div>
+    <form method="post"
+          action="{{ url_for('main.symptom_exploration_report') }}"
+          class="symptom-report-form">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        {% for selected in symptom_results.selected %}
+        <input type="hidden" name="symptoms" value="{{ selected.id }}">
+        {% endfor %}
+        <button type="submit" class="primary-button">
+            Download PDF Report
+        </button>
+    </form>
+</section>
+{% endif %}
+
+<section class="feature-card">
+    <h2>Explore by body area</h2>
+    <p>Select a topic to read its educational information and references.</p>
+
+    <div class="symptom-gallery">
+
+        <button class="symptom-card" type="button" onclick="showTopic('skin')">
+            <img src="https://wwwn.cdc.gov/phil/PHIL_Images/19448/19448_lores.jpg"
+                 alt="Historical CDC reference photograph associated with scurvy"
+                 loading="lazy">
+            <span class="symptom-card-content">
+                <strong>Skin and Hair</strong>
+                <span>Skin changes, hair health and nutrition</span>
+                <span class="symptom-card-link">Explore topic →</span>
+            </span>
+        </button>
+
+        <button class="symptom-card" type="button" onclick="showTopic('eyes')">
+            <img src="https://wwwn.cdc.gov/phil/PHIL_Images/1701/1701_lores.jpg"
+                 alt="Historical CDC reference photograph associated with vitamin A deficiency"
+                 loading="lazy">
+            <span class="symptom-card-content">
+                <strong>Eyes and Vision</strong>
+                <span>Vision, eye health and vitamin A</span>
+                <span class="symptom-card-link">Explore topic →</span>
+            </span>
+        </button>
+
+        <button class="symptom-card" type="button" onclick="showTopic('mouth')">
+            <img src="https://wwwn.cdc.gov/phil/PHIL_Images/3750/3750_lores.jpg"
+                 alt="Historical CDC reference photograph associated with pellagra"
+                 loading="lazy">
+            <span class="symptom-card-content">
+                <strong>Mouth and Tongue</strong>
+                <span>Oral changes and B-group nutrients</span>
+                <span class="symptom-card-link">Explore topic →</span>
+            </span>
+        </button>
+
+        <button class="symptom-card" type="button" onclick="showTopic('bones')">
+            <img src="https://wwwn.cdc.gov/phil/PHIL_Images/21275/21275_lores.jpg"
+                 alt="Historical CDC bone tissue reference image associated with rickets"
+                 loading="lazy">
+            <span class="symptom-card-content">
+                <strong>Bones and Muscles</strong>
+                <span>Bone development and muscle function</span>
+                <span class="symptom-card-link">Explore topic →</span>
+            </span>
+        </button>
+
+        <button class="symptom-card" type="button" onclick="showTopic('energy')">
+            <span class="symptom-visual-placeholder" aria-hidden="true">♡</span>
+            <span class="symptom-card-content">
+                <strong>Energy and General Health</strong>
+                <span>Fatigue, wellbeing and nutrition</span>
+                <span class="symptom-card-link">Explore topic →</span>
+            </span>
+        </button>
+
+    </div>
+</section>
+
+<section class="feature-card symptom-detail" id="topic-details" hidden>
+    <p class="eyebrow">EDUCATIONAL REFERENCE</p>
+    <h2 id="topic-title"></h2>
+    <p id="topic-description"></p>
+
+    <h3>Possible nutritional associations</h3>
+    <p id="topic-nutrients"></p>
+
+    <h3>Other possible explanations</h3>
+    <p id="topic-alternatives"></p>
+
+    <h3>When to seek medical advice</h3>
+    <p id="topic-when"></p>
+
+    <h3>Further reading</h3>
+    <ul id="topic-sources"></ul>
+
+    <div id="topic-image-reference" class="topic-image-reference" hidden>
+        <img id="topic-reference-image" src="" alt="" loading="lazy">
+        <p id="topic-image-caption" class="muted small-note"></p>
+        <a id="topic-image-source" href="#" target="_blank" rel="noopener noreferrer">
+            View original CDC image record
+        </a>
+    </div>
+
+    <div class="notice detail-disclaimer">
+        <strong>Educational disclaimer</strong>
+        <p>
+            This information cannot confirm or rule out a deficiency.
+            A healthcare professional may consider medical history,
+            examination and laboratory testing when appropriate.
+            Do not start high-dose supplements based on this information.
+        </p>
+    </div>
+
+    <button type="button" class="primary-button"
+            onclick="closeTopic()">
+        Back to topics
+    </button>
+</section>
+
+<section class="feature-card source-section">
+    <h2>Image and information sources</h2>
+    <p>
+        Historical reference photographs are provided by the CDC Public
+        Health Image Library (PHIL). Each image must be interpreted in
+        its original context. The CDC notes that PHIL imagery may be
+        historical and should not be treated as current clinical guidance.
+    </p>
+    <p>
+        <a href="https://wwwn.cdc.gov/PHIL/FAQ.aspx"
+           target="_blank" rel="noopener noreferrer">
+            CDC PHIL image-use and copyright guidance
+        </a>
+    </p>
+</section>
+
+<script>
+(function () {
+    const form = document.querySelector(".symptom-selection-form");
+    const message = document.getElementById("symptom-selection-message");
+    const clearButton = document.getElementById("clear-symptoms");
+
+    if (form) {
+        form.addEventListener("submit", function (event) {
+            const checked = form.querySelectorAll('input[name="symptoms"]:checked');
+            if (checked.length === 0) {
+                event.preventDefault();
+                document.querySelectorAll(".symptom-results").forEach(function (results) {
+                    results.remove();
+                });
+                document.querySelectorAll(".flash").forEach(function (flash) {
+                    flash.remove();
+                });
+                message.hidden = false;
+                const firstCheckbox = form.querySelector('input[name="symptoms"]');
+                if (firstCheckbox) firstCheckbox.focus();
+            }
+        });
+
+        form.querySelectorAll('input[name="symptoms"]').forEach(function (checkbox) {
+            checkbox.addEventListener("change", function () {
+                if (form.querySelectorAll('input[name="symptoms"]:checked').length > 0) {
+                    message.hidden = true;
+                }
+            });
+        });
+    }
+
+    if (clearButton) {
+        clearButton.addEventListener("click", function () {
+            if (form) {
+                form.querySelectorAll('input[name="symptoms"]').forEach(function (checkbox) {
+                    checkbox.checked = false;
+                });
+            }
+            if (message) message.hidden = true;
+            document.querySelectorAll(".symptom-results").forEach(function (results) {
+                results.remove();
+            });
+            document.querySelectorAll(".flash").forEach(function (flash) {
+                flash.remove();
+            });
+            document.querySelectorAll(".symptom-selection-message").forEach(function (notice) {
+                notice.hidden = true;
+            });
+        });
+    }
+})();
+</script>
+
+<script>
+const symptomTopics = {
+    skin: {
+        title: "Skin and Hair",
+        description:
+            "Skin and hair changes can occur for many reasons. Some nutritional disorders may affect skin integrity, wound healing or hair health. A photograph cannot establish the cause of a skin or hair change.",
+        nutrients:
+            "Vitamin C supports collagen formation and wound healing. Vitamin A, niacin (vitamin B3), iron, zinc and protein also have important roles in normal body function. Severe vitamin C deficiency can cause scurvy; niacin deficiency can cause pellagra.",
+        alternatives:
+            "Possible alternatives include eczema, dermatitis, infections, medication effects, hormonal changes, thyroid disorders and other dermatological conditions.",
+        whenToSeek:
+            "Seek medical advice for persistent or worsening skin changes, unexplained bleeding, wounds that do not heal, or signs of infection. Severe or rapidly worsening symptoms need prompt assessment.",
+        sources: [
+            { label: "NIH ODS: Vitamin C", url: "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/" },
+            { label: "NIH ODS: Niacin", url: "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/" }
+        ],
+        image:
+            "https://wwwn.cdc.gov/phil/PHIL_Images/19448/19448_lores.jpg",
+        caption:
+            "CDC PHIL 19448: historical photograph describing skin findings associated with scurvy. This is not a diagnostic comparison image.",
+        source:
+            "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=19448"
+    },
+    eyes: {
+        title: "Eyes and Vision",
+        description:
+            "Vitamin A is essential for normal vision, especially in low-light conditions. Severe deficiency can cause eye surface changes and night blindness. Vision changes require appropriate eye assessment.",
+        nutrients:
+            "Vitamin A is the main nutritional association discussed in this topic. Other nutrients contribute to general eye health, but symptoms alone cannot establish a deficiency.",
+        alternatives:
+            "Dry eye disease, refractive errors, infections, allergies, medication effects and other eye conditions can produce similar complaints.",
+        whenToSeek:
+            "Arrange an eye examination for persistent vision changes or difficulty seeing in low light. Sudden vision loss or severe eye pain requires urgent medical attention.",
+        sources: [
+            { label: "NIH ODS: Vitamin A", url: "https://ods.od.nih.gov/factsheets/vitamina-HealthProfessional/" }
+        ],
+        image:
+            "https://wwwn.cdc.gov/phil/PHIL_Images/1701/1701_lores.jpg",
+        caption:
+            "CDC PHIL 1701: historical reference image associated with xerophthalmia and vitamin A deficiency.",
+        source:
+            "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=1701"
+    },
+    mouth: {
+        title: "Mouth and Tongue",
+        description:
+            "Changes involving the tongue, gums or mouth lining may occur in nutritional disorders, but they are not specific to one nutrient. Persistent oral changes deserve professional assessment.",
+        nutrients:
+            "Vitamin B12, folate, iron and niacin are among the nutrients that may be considered in a clinical assessment. Niacin deficiency can cause pellagra, which may involve skin and mucosal changes.",
+        alternatives:
+            "Other explanations include oral infections, dental or gum disease, dehydration, irritation, medication effects and inflammatory conditions.",
+        whenToSeek:
+            "Consult a healthcare professional for persistent tongue changes, mouth ulcers, unexplained gum bleeding or difficulty eating. Difficulty swallowing or breathing requires urgent attention.",
+        sources: [
+            { label: "NIH ODS: Vitamin B12", url: "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/" },
+            { label: "NIH ODS: Folate", url: "https://ods.od.nih.gov/factsheets/folate-healthprofessional/" },
+            { label: "NIH ODS: Niacin", url: "https://ods.od.nih.gov/factsheets/Niacin-HealthProfessional/" }
+        ],
+        image:
+            "https://wwwn.cdc.gov/phil/PHIL_Images/3750/3750_lores.jpg",
+        caption:
+            "CDC PHIL 3750: historical pellagra reference photograph. The CDC record describes niacin deficiency; the image is not a self-assessment tool.",
+        source:
+            "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=3750"
+    },
+    bones: {
+        title: "Bones and Muscles",
+        description:
+            "Vitamin D and calcium contribute to normal bone mineralisation. Severe deficiency during childhood can cause rickets. Muscle weakness and bone discomfort can have many possible causes.",
+        nutrients:
+            "Vitamin D, calcium and protein contribute to bone and muscle health. Other nutrients are also involved in normal musculoskeletal function.",
+        alternatives:
+            "Possible alternatives include musculoskeletal injuries, inflammatory conditions, endocrine disorders, age-related changes and other medical conditions.",
+        whenToSeek:
+            "Consult a healthcare professional for persistent bone pain, muscle weakness, difficulty walking or suspected bone-development problems in a child. Severe pain or inability to bear weight needs prompt assessment.",
+        sources: [
+            { label: "NIH ODS: Vitamin D", url: "https://ods.od.nih.gov/factsheets/vitamind-healthprofessional/" },
+            { label: "NHS: Rickets and Osteomalacia", url: "https://www.nhs.uk/conditions/rickets-and-osteomalacia/" }
+        ],
+        image:
+            "https://wwwn.cdc.gov/phil/PHIL_Images/21275/21275_lores.jpg",
+        caption:
+            "CDC PHIL 21275: historical bone tissue image associated with rickets. This is a microscopic reference, not a visible symptom guide.",
+        source:
+            "https://wwwn.cdc.gov/PHIL/Details.aspx?pid=21275"
+    },
+    energy: {
+        title: "Energy and General Health",
+        description:
+            "Fatigue, reduced energy and general weakness are common complaints with many possible explanations. They cannot be used alone to identify a nutritional deficiency.",
+        nutrients:
+            "Iron, vitamin B12 and folate are involved in normal blood-cell production. Protein and other nutrients support normal body function. Their relevance depends on individual clinical context.",
+        alternatives:
+            "Sleep problems, stress, infections, anemia from different causes, thyroid conditions, medication effects and other illnesses can contribute to fatigue.",
+                whenToSeek:
+            "Arrange a medical appointment if unexplained fatigue persists for several weeks, worsens or interferes with daily activities, especially with fever, unintentional weight loss or night sweats. Chest pain, severe breathlessness, fainting or confusion requires urgent assessment.",
+        sources: [
+            { label: "MedlinePlus: Fatigue", url: "https://medlineplus.gov/fatigue.html" },
+            { label: "NIH ODS: Iron", url: "https://ods.od.nih.gov/factsheets/iron-healthprofessional/" },
+            { label: "NIH ODS: Vitamin B12", url: "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/" }
+        ],
+image: null,
+        caption: "",
+        source: null
+    }
+};
+
+function showTopic(topic) {
+    const selected = symptomTopics[topic];
+    if (!selected) return;
+
+    document.getElementById("topic-title").textContent = selected.title;
+    document.getElementById("topic-description").textContent = selected.description;
+    document.getElementById("topic-nutrients").textContent = selected.nutrients;
+    document.getElementById("topic-alternatives").textContent = selected.alternatives;
+
+    document.getElementById("topic-when").textContent = selected.whenToSeek;
+
+    const sourceList = document.getElementById("topic-sources");
+    sourceList.replaceChildren();
+
+    selected.sources.forEach(source => {
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+
+        link.textContent = source.label;
+        link.href = source.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+
+        item.appendChild(link);
+        sourceList.appendChild(item);
+    });
+
+    const imageSection = document.getElementById("topic-image-reference");
+    if (selected.image) {
+        document.getElementById("topic-reference-image").src = selected.image;
+        document.getElementById("topic-reference-image").alt = selected.caption;
+        document.getElementById("topic-image-caption").textContent = selected.caption;
+        document.getElementById("topic-image-source").href = selected.source;
+        imageSection.hidden = false;
+    } else {
+        document.getElementById("topic-reference-image").src = "";
+        imageSection.hidden = true;
+    }
+
+    const detail = document.getElementById("topic-details");
+    detail.hidden = false;
+    detail.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function closeTopic() {
+    document.getElementById("topic-details").hidden = true;
+    document.querySelector(".symptom-gallery").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+}
+</script>
+
+{% endblock %}

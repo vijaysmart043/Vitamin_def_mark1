@@ -888,67 +888,36 @@
     </section>
 
 
-    <!-- FINAL TRAINING APPROVAL -->
+    <!-- EXTERNAL TRAINING AUTHORIZATION -->
 
-    {% if eligible and not record.training_approved %}
+    <section class="review-card">
 
-        <section class="review-card">
+        <h2>Research Training Authorization</h2>
 
-            <h2>Final Training Approval</h2>
+        <div class="review-warning">
+            <strong>Final training authorization is not available through this administrator screen.</strong>
 
-            <p>
-                All current eligibility checks passed. This is a separate
-                decision from the clinical and rights evidence reviews.
-            </p>
+            Application-level evidence checks do not establish institutional,
+            supervisor, ethics or copyright authorization.
 
-            <form
-                method="POST"
-                class="review-form"
-                action="{{ url_for(
-                    'dataset.approve_training_record',
-                    record_id=record.id
-                ) }}"
-            >
+            Training remains blocked until all applicable external approvals,
+            dataset decisions, patient-group reviews, licence checks and
+            project-level training requirements are independently verified.
+        </div>
 
-                <input
-                    type="hidden"
-                    name="csrf_token"
-                    value="{{ csrf_token() }}"
-                >
+        <div class="review-field">
+            <small>Application administrator decision</small>
+            <strong>Evidence review only ? not final training authorization</strong>
+        </div>
 
-                <label for="approval_notes">
-                    Final Approval Rationale
-                </label>
+        <div class="review-field" style="margin-top: 12px;">
+            <small>Project training authorization</small>
+            <span class="review-status status-pending">
+                PENDING EXTERNAL AUTHORIZATION
+            </span>
+        </div>
 
-                <textarea
-                    id="approval_notes"
-                    name="approval_notes"
-                    rows="4"
-                    required
-                    placeholder="Explain why this record is suitable for inclusion in the research training dataset."
-                ></textarea>
-
-                <label for="confirmation">
-                    Type APPROVE to confirm
-                </label>
-
-                <input
-                    type="text"
-                    id="confirmation"
-                    name="confirmation"
-                    required
-                    autocomplete="off"
-                >
-
-                <button type="submit" class="primary-button">
-                    Approve for Training
-                </button>
-
-            </form>
-
-        </section>
-
-    {% endif %}
+    </section>
 
 
     <!-- FINAL APPROVAL HISTORY -->

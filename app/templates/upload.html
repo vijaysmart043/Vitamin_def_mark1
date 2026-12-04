@@ -1,50 +1,82 @@
-{% extends "base.html" %}
+﻿{% extends "base.html" %}
 
-{% block title %}Image Upload | VitaScan AI{% endblock %}
+{% block title %}Research Image Upload | VitaScan AI{% endblock %}
 
 {% block content %}
+
 <section class="page-heading">
-    <p class="eyebrow">IMAGE MANAGEMENT</p>
-    <h1>Upload Medical Images</h1>
-    <p class="muted">
-        Upload a clinical image for the experimental project.
-        Uploaded files remain pending review until separately assessed.
+    <p class="eyebrow">RESEARCH DATA COLLECTION</p>
+    <h1>Research Image Upload</h1>
+    <p>
+        Upload JPEG or PNG images for research storage and future
+        dataset review.
     </p>
 </section>
 
-<section class="upload-panel">
-    <h2>Select an image</h2>
+<section class="feature-card">
+    <h2>Upload an Image</h2>
 
-    <form method="POST" enctype="multipart/form-data">
-        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <form method="POST"
+          action="{{ url_for('uploads.upload') }}"
+          enctype="multipart/form-data">
 
-        <label for="image">Choose JPEG or PNG image (maximum 10 MB)</label>
-        <input id="image" name="image" type="file"
-               accept=".jpg,.jpeg,.png,image/jpeg,image/png" required>
+        {% if csrf_token is defined %}
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        {% endif %}
 
-        <button class="primary-button" type="submit">
-            Upload Image
+        <div class="form-group">
+            <label for="image">Select an image</label>
+            <input
+                type="file"
+                id="image"
+                name="image"
+                accept=".jpg,.jpeg,.png,image/jpeg,image/png"
+                required
+            >
+            <p class="muted small-note">
+                Accepted formats: JPEG and PNG. Maximum file size: 10 MB.
+            </p>
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Upload Research Image
         </button>
     </form>
+</section>
 
-    <p class="muted small-note">
-        Uploading does not automatically approve an image for model training
-        and does not produce a diagnosis.
+<section class="notice">
+    <strong>Research and medical limitation</strong>
+    <p>
+        Uploaded images are stored for research purposes and remain
+        pending review. Uploading an image does not approve it for
+        model training or clinical use.
+    </p>
+    <p>
+        VitaScan AI currently does not provide image-based deficiency
+        predictions or medical diagnoses. Any future model requires
+        appropriate dataset approval and independent validation.
     </p>
 </section>
 
 <section class="history-section">
-    <h2>Your Upload History</h2>
+    <h2>Previously Stored Research Images</h2>
+    <p class="muted">
+        These records belong to your account. Their presence does not
+        indicate approval for training or clinical use.
+    </p>
 
     {% if uploads %}
         <div class="upload-grid">
             {% for item in uploads %}
                 <article class="upload-card">
+
                     <a href="{{ url_for('uploads.uploaded_image', upload_id=item.id) }}"
                        target="_blank" rel="noopener">
-                        <img class="upload-preview"
-                             src="{{ url_for('uploads.uploaded_image', upload_id=item.id) }}"
-                             alt="Uploaded medical image">
+                        <img
+                            class="upload-preview"
+                            src="{{ url_for('uploads.uploaded_image', upload_id=item.id) }}"
+                            alt="Stored research image"
+                        >
                     </a>
 
                     <h3>{{ item.original_filename }}</h3>
@@ -62,20 +94,23 @@
 
                     <form method="POST"
                           action="{{ url_for('uploads.delete_upload', upload_id=item.id) }}"
-                          onsubmit="return confirm('Permanently delete this uploaded image?');">
+                          onsubmit="return confirm('Delete this uploaded research image?');">
 
-                        <input type="hidden" name="csrf_token"
-                               value="{{ csrf_token() }}">
+                        {% if csrf_token is defined %}
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                        {% endif %}
 
-                        <button class="delete-button" type="submit">
+                        <button type="submit" class="btn btn-danger">
                             Delete Image
                         </button>
                     </form>
+
                 </article>
             {% endfor %}
         </div>
     {% else %}
-        <p class="muted">You have not uploaded any images yet.</p>
+        <p class="muted">No previously stored research images.</p>
     {% endif %}
 </section>
+
 {% endblock %}

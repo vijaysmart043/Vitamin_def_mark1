@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block title %}Image Upload | VitaScan AI{% endblock %}
+
+{% block content %}
+<section class="page-heading">
+    <p class="eyebrow">IMAGE MANAGEMENT</p>
+    <h1>Upload Medical Images</h1>
+    <p class="muted">
+        Upload a clinical image for the experimental project.
+        Uploaded files remain pending review until separately assessed.
+    </p>
+</section>
+
+<section class="upload-panel">
+    <h2>Select an image</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <label for="image">Choose JPEG or PNG image (maximum 10 MB)</label>
+        <input id="image" name="image" type="file"
+               accept=".jpg,.jpeg,.png,image/jpeg,image/png" required>
+
+        <button class="primary-button" type="submit">
+            Upload Image
+        </button>
+    </form>
+
+    <p class="muted small-note">
+        Uploading does not automatically approve an image for model training
+        and does not produce a diagnosis.
+    </p>
+</section>
+
+<section class="history-section">
+    <h2>Your Upload History</h2>
+
+    {% if uploads %}
+        <div class="upload-grid">
+            {% for item in uploads %}
+                <article class="upload-card">
+                    <a href="{{ url_for('uploads.uploaded_image', upload_id=item.id) }}"
+                       target="_blank" rel="noopener">
+                        <img class="upload-preview"
+                             src="{{ url_for('uploads.uploaded_image', upload_id=item.id) }}"
+                             alt="Uploaded medical image">
+                    </a>
+
+                    <h3>{{ item.original_filename }}</h3>
+
+                    <p>
+                        {{ item.image_format }} ·
+                        {{ "%.2f"|format(item.file_size / 1024) }} KB
+                    </p>
+
+                    <span class="status">{{ item.review_status }}</span>
+
+                    <p class="muted small-note">
+                        {{ item.created_at.strftime("%d %b %Y, %H:%M") }}
+                    </p>
+
+                    <form method="POST"
+                          action="{{ url_for('uploads.delete_upload', upload_id=item.id) }}"
+                          onsubmit="return confirm('Permanently delete this uploaded image?');">
+
+                        <input type="hidden" name="csrf_token"
+                               value="{{ csrf_token() }}">
+
+                        <button class="delete-button" type="submit">
+                            Delete Image
+                        </button>
+                    </form>
+                </article>
+            {% endfor %}
+        </div>
+    {% else %}
+        <p class="muted">You have not uploaded any images yet.</p>
+    {% endif %}
+</section>
+{% endblock %}

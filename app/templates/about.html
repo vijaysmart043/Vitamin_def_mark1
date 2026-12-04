@@ -1,0 +1,156 @@
+
+{% extends "base.html" %}
+
+{% block title %}About | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <p class="eyebrow">ABOUT THE PROJECT</p>
+    <h1>VitaScan AI</h1>
+    <p>
+        Vitamin Deficiency Detection Using Deep Learning
+        and Explainable Artificial Intelligence
+    </p>
+</section>
+
+<section class="feature-card">
+    <h2>Project Overview</h2>
+
+    <p>
+        VitaScan AI is an academic research project exploring
+        deep-learning architectures, image classification,
+        model evaluation, and explainable AI techniques for
+        a proposed vitamin and nutrient deficiency research system.
+    </p>
+
+    <p>
+        The project investigates how computer vision models can
+        process image datasets and how explainability methods
+        can help researchers examine model behaviour.
+    </p>
+</section>
+
+<section class="feature-card">
+    <h2>Research Objectives</h2>
+
+    <ul>
+        <li>Study deep-learning architectures for image classification.</li>
+        <li>Compare CNN-based approaches with traditional machine-learning methods.</li>
+        <li>Evaluate classification using accuracy and macro F1-score.</li>
+        <li>Investigate model reproducibility across random seeds.</li>
+        <li>Explore Grad-CAM for visual model interpretation.</li>
+        <li>Assess the quality and limitations of real-world datasets.</li>
+    </ul>
+</section>
+
+<section class="feature-card">
+    <h2>Proposed Classification Categories</h2>
+
+    <p>
+        The original research plan includes the following
+        provisional categories:
+    </p>
+
+    <ul>
+        <li>Vitamin A</li>
+        <li>Vitamin B Complex</li>
+        <li>Vitamin B12</li>
+        <li>Vitamin B2</li>
+        <li>Vitamin B3</li>
+        <li>Vitamin B9</li>
+        <li>Vitamin C</li>
+        <li>Vitamin D</li>
+        <li>Vitamin E</li>
+        <li>Vitamin K</li>
+        <li>Zinc</li>
+        <li>Iron</li>
+        <li>Biotin</li>
+        <li>Protein</li>
+    </ul>
+
+    <p class="muted">
+        These are proposed research labels, not verified
+        clinical image categories. Some categories overlap
+        biologically and require appropriate dataset validation.
+    </p>
+</section>
+
+<section class="feature-card">
+    <h2>Research Progress</h2>
+
+    <h3>Phase 1 — Technical Smoke Test</h3>
+    <p>
+        Tested Custom CNN, MobileNetV2, and EfficientNetB0
+        using synthetic geometric images.
+    </p>
+
+    <h3>Phase 2 — Synthetic Classification Experiments</h3>
+    <p>
+        Investigated synthetic image classification,
+        model training behaviour, and seed reproducibility.
+    </p>
+
+    <h3>Phase 3 — Explainable AI</h3>
+    <p>
+        Generated Grad-CAM visualizations to examine
+        correct and incorrect synthetic predictions.
+    </p>
+
+    <h3>Phase 4 — Comparative Evaluation</h3>
+    <p>
+        Compared HOG + RBF-SVM with CNN experiments
+        using synthetic data and documented experimental limitations.
+    </p>
+
+    <h3>Phase 5 — Real Dataset Investigation</h3>
+    <p>
+        Planned dataset auditing and assessment of clinical relevance,
+        image provenance, class validity, and data quality before
+        any real-data model training.
+    </p>
+</section>
+
+<section class="feature-card">
+    <h2>Technologies Used</h2>
+
+    <ul>
+        <li>Python</li>
+        <li>Flask</li>
+        <li>TensorFlow / Keras</li>
+        <li>Scikit-learn</li>
+        <li>OpenCV and image-processing tools</li>
+        <li>Grad-CAM explainability</li>
+        <li>HTML, CSS and Jinja templates</li>
+        <li>Google Colab for model experiments</li>
+    </ul>
+</section>
+
+<section class="feature-card">
+    <h2>Scientific Limitations and Disclaimer</h2>
+
+    <p>
+        The Phase 1–4 experiments use synthetic geometric
+        patterns. Their reported metrics do not demonstrate
+        vitamin deficiency recognition or clinical performance.
+    </p>
+
+    <p>
+        Grad-CAM visualizations explain aspects of model
+        behaviour; they do not establish clinical correctness.
+    </p>
+
+    <p>
+        This application currently has no clinically validated
+        prediction model installed. Its prediction functionality
+        remains disabled.
+    </p>
+
+    <p>
+        VitaScan AI is an academic research prototype and
+        must not be used for medical diagnosis, treatment,
+        or health-related decisions.
+    </p>
+</section>
+
+{% endblock %}

@@ -1,121 +1,51 @@
-{% extends "base.html" %}
+﻿{% extends "base.html" %}
 
-{% block title %}Prediction | VitaScan AI{% endblock %}
+{% block title %}AI Image Analysis | VitaScan AI{% endblock %}
 
 {% block content %}
 
 <section class="page-heading">
-    <p class="eyebrow">AI ANALYSIS</p>
-    <h1>Vitamin Deficiency Prediction</h1>
+    <p class="eyebrow">FUTURE RESEARCH DEVELOPMENT</p>
+    <h1>AI-Based Vitamin Deficiency Analysis</h1>
     <p>
-        Select an image from your uploaded images to check prediction
-        availability.
+        Deep-learning image classification is planned as a future
+        enhancement of VitaScan AI.
     </p>
 </section>
 
-<article class="feature-card">
+<section class="feature-card">
+    <h2>Current Availability</h2>
+    <p class="status">NOT CURRENTLY AVAILABLE</p>
+    <p>
+        No approved clinical image-classification model is currently
+        deployed in this application.
+    </p>
+</section>
 
-    <h2>Model Availability</h2>
+<section class="feature-card">
+    <h2>Planned Capabilities</h2>
+    <ul>
+        <li>Image upload and preprocessing.</li>
+        <li>Deep-learning architectures such as CNN, MobileNetV2 and EfficientNet.</li>
+        <li>Experimental classification using an appropriately validated dataset.</li>
+        <li>Explainable AI visualizations using Grad-CAM.</li>
+        <li>Model evaluation using independent research data.</li>
+    </ul>
+</section>
 
-    {% if prediction_available %}
-        <p class="status">Model available</p>
-    {% else %}
-        <p class="status">
-            Model not yet available
-        </p>
-
-        <p>
-            The prediction model is currently under development.
-            A validated model trained and evaluated using approved
-            research data is required before predictions can be made.
-        </p>
-    {% endif %}
-
-</article>
-
-<article class="feature-card">
-
-    <h2>Select an Uploaded Image</h2>
-
-    {% if uploads %}
-
-        <form method="POST" action="{{ url_for('predictions.prediction') }}">
-
-            <input
-                type="hidden"
-                name="csrf_token"
-                value="{{ csrf_token() }}"
-            >
-
-            <label for="upload_id">Your uploaded images</label>
-
-            <select
-                id="upload_id"
-                name="upload_id"
-                required
-            >
-                <option value="">Select an image</option>
-
-                {% for upload in uploads %}
-                    <option
-                        value="{{ upload.id }}"
-                        {% if selected_upload and selected_upload.id == upload.id %}
-                            selected
-                        {% endif %}
-                    >
-                        {{ upload.original_filename }}
-                        — {{ upload.created_at.strftime('%d-%m-%Y %H:%M') }}
-                    </option>
-                {% endfor %}
-
-            </select>
-
-            <button type="submit" class="primary-button">
-                Check Prediction Availability
-            </button>
-
-        </form>
-
-    {% else %}
-
-        <p>You have not uploaded any images yet.</p>
-
-        <a class="primary-button" href="{{ url_for('uploads.upload') }}">
-            Upload an Image
-        </a>
-
-    {% endif %}
-
-</article>
-
-{% if selected_upload %}
-
-    <article class="feature-card">
-
-        <h2>Selected Image</h2>
-
-        <p>
-            **File:** {{ selected_upload.original_filename }}
-        </p>
-
-        <img
-            src="{{ url_for('uploads.uploaded_image', upload_id=selected_upload.id) }}"
-            alt="Selected uploaded image"
-            style="max-width: 100%; max-height: 350px; border-radius: 12px;"
-        >
-
-        <p class="muted">
-            This image has not been analyzed. No deficiency classification
-            or confidence score has been generated.
-        </p>
-
-    </article>
-
-{% endif %}
-
-<p class="muted">
-    This project is intended for academic research and experimental
-    screening, not medical diagnosis.
-</p>
+<section class="notice">
+    <strong>Scientific and medical limitation</strong>
+    <p>
+        Visible symptoms are not sufficient to establish a specific
+        vitamin or nutrient deficiency. Any future image-based system
+        will require suitable clinical evidence, independent validation,
+        appropriate research approvals and careful assessment of its
+        limitations.
+    </p>
+    <p>
+        VitaScan AI does not currently provide medical diagnosis,
+        treatment recommendations or deficiency predictions.
+    </p>
+</section>
 
 {% endblock %}

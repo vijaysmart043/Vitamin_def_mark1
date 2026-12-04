@@ -10,10 +10,10 @@ LABEL_PATH = ROOT / "training/config/class_labels.json"
 
 
 def load_configuration():
-    with CONFIG_PATH.open("r", encoding="utf-8") as file:
+    with CONFIG_PATH.open("r", encoding="utf-8-sig") as file:
         config = json.load(file)
 
-    with LABEL_PATH.open("r", encoding="utf-8") as file:
+    with LABEL_PATH.open("r", encoding="utf-8-sig") as file:
         labels = json.load(file)
 
     if labels["num_classes"] != len(labels["classes"]):
@@ -148,3 +148,4 @@ if __name__ == "__main__":
     print("This module defines architectures only.")
     print("It does not load datasets or start training.")
     print("Use build_model(model_name, pretrained=False) to construct a model.")
+

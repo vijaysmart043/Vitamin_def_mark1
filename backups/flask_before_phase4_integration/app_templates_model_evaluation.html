@@ -1,0 +1,152 @@
+﻿{% extends "base.html" %}
+
+{% block title %}Model Evaluation | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <p class="eyebrow">RESEARCH ANALYTICS</p>
+    <h1>Model Evaluation</h1>
+    <p>Experimental deep-learning architecture assessment.</p>
+</section>
+
+{% if synthetic_experiment %}
+
+<section class="feature-card">
+    <p class="eyebrow">SYNTHETIC DATA EXPERIMENT</p>
+    <h2>Technical Model Comparison</h2>
+
+    <p>
+        This experiment uses synthetic, non-medical geometric images
+        exclusively. It demonstrates the model training and evaluation
+        pipeline, not actual vitamin deficiency detection.
+    </p>
+
+    <p><strong>Experiment:</strong> {{ synthetic_experiment.experiment }}</p>
+    <p><strong>Total synthetic images:</strong> {{ synthetic_experiment.total_images }}</p>
+    <p><strong>Training images:</strong> {{ synthetic_experiment.split_counts.train }}</p>
+    <p><strong>Validation images:</strong> {{ synthetic_experiment.split_counts.validation }}</p>
+    <p><strong>Test images:</strong> {{ synthetic_experiment.split_counts.test }}</p>
+    <p><strong>Epochs per architecture:</strong> {{ synthetic_experiment.epochs }}</p>
+
+    <p class="status">SYNTHETIC TECHNICAL TEST ONLY — NOT CLINICALLY VALIDATED</p>
+</section>
+
+<section class="card-grid">
+
+    {% for result in synthetic_experiment.results %}
+    <article class="feature-card">
+        <h2>{{ result.architecture | replace("_", " ") | title }}</h2>
+
+        <p>
+            <strong>Test accuracy:</strong>
+            {{ "%.2f"|format(result.test_accuracy * 100) }}%
+        </p>
+
+        <p>
+            <strong>Test loss:</strong>
+            {{ "%.4f"|format(result.test_loss) }}
+        </p>
+
+        <p>
+            <strong>Epochs completed:</strong>
+            {{ result.epochs_completed }}
+        </p>
+
+        <p class="muted">
+            Interpretation: synthetic pipeline test only.
+        </p>
+    </article>
+    {% endfor %}
+
+</section>
+
+<article class="feature-card">
+    <h2>Research Interpretation</h2>
+
+    <p>
+        All three architectures completed the two-epoch synthetic
+        training experiment.
+    </p>
+
+    <p>
+        Their test accuracy was approximately 7.14%, equivalent to
+        chance-level performance for a 14-class classification task.
+    </p>
+
+    <p>
+        These results establish technical execution of the experimental
+        pipeline only. They do not demonstrate learned clinical features,
+        vitamin deficiency recognition, or diagnostic performance.
+    </p>
+
+    <p><strong>Medical data used:</strong> No</p>
+    <p><strong>Clinical validation:</strong> Not performed</p>
+    <p><strong>Clinical use:</strong> Not permitted</p>
+</article>
+
+{% else %}
+
+<article class="feature-card">
+    <h2>Synthetic Experiment Report Unavailable</h2>
+    <p>
+        The synthetic experiment report could not be verified.
+        Check the experiment JSON and synthetic dataset manifest.
+    </p>
+</article>
+
+{% endif %}
+
+{% if evaluation %}
+
+<section class="page-heading">
+    <h2>Database Evaluation Records</h2>
+    <p>Separate records from the synthetic technical experiment.</p>
+</section>
+
+<section class="card-grid">
+
+    <article class="feature-card">
+        <h2>Accuracy</h2>
+        <p>{{ "%.4f"|format(evaluation.accuracy) if evaluation.accuracy is not none else "N/A" }}</p>
+    </article>
+
+    <article class="feature-card">
+        <h2>Macro Precision</h2>
+        <p>{{ "%.4f"|format(evaluation.precision_macro) if evaluation.precision_macro is not none else "N/A" }}</p>
+    </article>
+
+    <article class="feature-card">
+        <h2>Macro Recall</h2>
+        <p>{{ "%.4f"|format(evaluation.recall_macro) if evaluation.recall_macro is not none else "N/A" }}</p>
+    </article>
+
+    <article class="feature-card">
+        <h2>Macro F1-score</h2>
+        <p>{{ "%.4f"|format(evaluation.f1_macro) if evaluation.f1_macro is not none else "N/A" }}</p>
+    </article>
+
+</section>
+
+<article class="feature-card">
+    <h2>Database Evaluation Details</h2>
+    <p><strong>Model:</strong> {{ evaluation.model_name }}</p>
+    <p><strong>Version:</strong> {{ evaluation.model_version or "Not specified" }}</p>
+    <p><strong>Test samples:</strong> {{ evaluation.test_samples if evaluation.test_samples is not none else "Not recorded" }}</p>
+    <p><strong>Dataset:</strong> {{ evaluation.dataset_version or "Not specified" }}</p>
+    <p><strong>Status:</strong> {{ evaluation.evaluation_status }}</p>
+    <p><strong>Date:</strong> {{ evaluation.created_at.strftime("%d-%m-%Y %H:%M") }}</p>
+
+    {% if evaluation.evaluation_notes %}
+        <p>{{ evaluation.evaluation_notes }}</p>
+    {% endif %}
+</article>
+
+{% endif %}
+
+<p class="muted">
+    Synthetic experiment results are not clinical performance metrics.
+    No diagnostic claims or clinical validation are implied.
+</p>
+
+{% endblock %}

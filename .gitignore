@@ -26,3 +26,22 @@ database/*.db
 
 # VS Code
 .vscode/
+# Active virtual environment
+venv/
+
+# Flask instance data and user uploads
+instance/uploads/
+instance/*.db
+
+# Additional environment files
+.env.*
+!.env.example
+
+# Test and runtime artifacts
+.pytest_cache/
+*.log
+
+# Local database backups
+backups/*.db
+
+

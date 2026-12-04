@@ -1,3 +1,4 @@
+﻿
 {% extends "base.html" %}
 
 {% block title %}Model Evaluation | VitaScan AI{% endblock %}
@@ -7,85 +8,405 @@
 <section class="page-heading">
     <p class="eyebrow">RESEARCH ANALYTICS</p>
     <h1>Model Evaluation</h1>
-    <p>Performance assessment of trained deep-learning models.</p>
+    <p>Experimental deep-learning architecture assessment.</p>
 </section>
 
+<!-- PHASE 1: SYNTHETIC TECHNICAL EXPERIMENT -->
+
+{% if synthetic_experiment %}
+
+<section class="feature-card">
+    <p class="eyebrow">PHASE 1 — SYNTHETIC DATA EXPERIMENT</p>
+    <h2>Technical Model Comparison</h2>
+
+    <p>
+        This experiment uses synthetic, non-medical geometric images
+        exclusively. It demonstrates the model training and evaluation
+        pipeline, not actual vitamin deficiency detection.
+    </p>
+
+    <p><strong>Experiment:</strong> {{ synthetic_experiment.experiment }}</p>
+    <p><strong>Total synthetic images:</strong> {{ synthetic_experiment.total_images }}</p>
+    <p><strong>Training images:</strong> {{ synthetic_experiment.split_counts.train }}</p>
+    <p><strong>Validation images:</strong> {{ synthetic_experiment.split_counts.validation }}</p>
+    <p><strong>Test images:</strong> {{ synthetic_experiment.split_counts.test }}</p>
+    <p><strong>Epochs per architecture:</strong> {{ synthetic_experiment.epochs }}</p>
+
+    <p class="status">
+        SYNTHETIC TECHNICAL TEST ONLY — NOT CLINICALLY VALIDATED
+    </p>
+</section>
+
+<section class="card-grid">
+
+    {% for result in synthetic_experiment.results %}
+    <article class="feature-card">
+        <h2>{{ result.architecture | replace("_", " ") | title }}</h2>
+
+        <p>
+            <strong>Test accuracy:</strong>
+            {{ "%.2f"|format(result.test_accuracy * 100) }}%
+        </p>
+
+        <p>
+            <strong>Test loss:</strong>
+            {{ "%.4f"|format(result.test_loss) }}
+        </p>
+
+        <p>
+            <strong>Epochs completed:</strong>
+            {{ result.epochs_completed }}
+        </p>
+
+        <p class="muted">
+            Interpretation: synthetic pipeline test only.
+        </p>
+    </article>
+    {% endfor %}
+
+</section>
+
+<article class="feature-card">
+    <h2>Phase 1 Research Interpretation</h2>
+
+    <p>
+        All three architectures completed the two-epoch synthetic
+        training experiment.
+    </p>
+
+    <p>
+        Their test accuracy was approximately 7.14%, equivalent to
+        chance-level performance for a 14-class classification task.
+    </p>
+
+    <p>
+        These results establish technical execution of the experimental
+        pipeline only. They do not demonstrate learned clinical features,
+        vitamin deficiency recognition, or diagnostic performance.
+    </p>
+
+    <p><strong>Medical data used:</strong> No</p>
+    <p><strong>Clinical validation:</strong> Not performed</p>
+    <p><strong>Clinical use:</strong> Not permitted</p>
+</article>
+
+{% else %}
+
+<article class="feature-card">
+    <h2>Phase 1 Synthetic Experiment Report Unavailable</h2>
+    <p>
+        The synthetic experiment report could not be verified.
+        Check the experiment JSON and synthetic dataset manifest.
+    </p>
+</article>
+
+{% endif %}
+
+
+<!-- PHASE 4: COMPARATIVE EVALUATION -->
+
+{% if phase4_experiment %}
+
+<section class="page-heading">
+    <p class="eyebrow">PHASE 4 — COMPARATIVE EVALUATION</p>
+    <h2>Model Comparison on Synthetic Data</h2>
+    <p>
+        Comparison of HOG + RBF-SVM and CNN experiments using
+        the same fixed synthetic test partition.
+    </p>
+</section>
+
+<section class="feature-card">
+    <h2>Experiment Information</h2>
+
+    <p>
+        <strong>Experiment:</strong>
+        {{ phase4_experiment.experiment }}
+    </p>
+
+    <p>
+        <strong>Test samples per run:</strong>
+        {{ phase4_experiment.test_samples }}
+    </p>
+
+    <p>
+        <strong>Test partition:</strong>
+        {{ phase4_experiment.test_partition }}
+    </p>
+
+    <p><strong>Data type:</strong> Synthetic geometric images</p>
+    <p><strong>Clinical meaning:</strong> None</p>
+    <p><strong>Clinical validation:</strong> Not performed</p>
+
+    <p class="status">
+        SYNTHETIC ONLY — NO CLINICAL VALIDATION
+    </p>
+</section>
+
+
+<!-- PHASE 4 MODEL RESULTS -->
+
+<section class="page-heading">
+    <h2>Model Performance Results</h2>
+    <p>Accuracy and macro F1-score for each experimental run.</p>
+</section>
+
+<section class="card-grid">
+
+    {% for result in phase4_experiment.models %}
+
+    <article class="feature-card">
+        <h3>{{ result.model }}</h3>
+
+        <p>
+            <strong>Seed:</strong>
+            {{ result.seed }}
+        </p>
+
+        <p>
+            <strong>Accuracy:</strong>
+            {{ "%.2f"|format(result.accuracy * 100) }}%
+        </p>
+
+        <p>
+            <strong>Macro F1:</strong>
+            {{ "%.4f"|format(result.macro_f1) }}
+        </p>
+
+        <p>
+            <strong>Test samples:</strong>
+            {{ result.test_samples }}
+        </p>
+
+        <p class="muted">
+            Result source: {{ result.result_source }}
+        </p>
+    </article>
+
+    {% endfor %}
+
+</section>
+
+
+<!-- PHASE 4 CNN STATISTICS -->
+
+<section class="page-heading">
+    <h2>CNN Reproducibility Statistics</h2>
+    <p>Summary statistics across the three previously recorded CNN seeds.</p>
+</section>
+
+<section class="card-grid">
+
+    <article class="feature-card">
+        <h3>Mean CNN Accuracy</h3>
+
+        <p>
+            {{ "%.2f"|format(
+                phase4_experiment.cnn_mean_accuracy * 100
+            ) }}%
+        </p>
+
+        <p>
+            <strong>Sample standard deviation:</strong>
+            {{ "%.2f"|format(
+                phase4_experiment.cnn_accuracy_sample_std * 100
+            ) }} percentage points
+        </p>
+    </article>
+
+    <article class="feature-card">
+        <h3>Mean CNN Macro F1</h3>
+
+        <p>
+            {{ "%.4f"|format(
+                phase4_experiment.cnn_mean_macro_f1
+            ) }}
+        </p>
+
+        <p>
+            <strong>Sample standard deviation:</strong>
+            {{ "%.4f"|format(
+                phase4_experiment.cnn_macro_f1_sample_std
+            ) }}
+        </p>
+    </article>
+
+</section>
+
+
+<!-- PHASE 4 VISUALIZATIONS -->
+
+<section class="page-heading">
+    <h2>Comparative Visualizations</h2>
+    <p>Research plots generated during Phase 4.</p>
+</section>
+
+<article class="feature-card">
+    <h3>Accuracy Comparison</h3>
+
+    <img
+        src="{{ url_for(
+            'static',
+            filename='results/phase4/visualizations/phase4_accuracy_comparison.png'
+        ) }}"
+        alt="Phase 4 synthetic model accuracy comparison"
+        style="width:100%;max-width:850px;height:auto;"
+        loading="lazy"
+    >
+</article>
+
+<article class="feature-card">
+    <h3>CNN Seed Stability</h3>
+
+    <img
+        src="{{ url_for(
+            'static',
+            filename='results/phase4/visualizations/phase4_cnn_seed_stability.png'
+        ) }}"
+        alt="Phase 4 CNN seed stability comparison"
+        style="width:100%;max-width:850px;height:auto;"
+        loading="lazy"
+    >
+</article>
+
+
+<!-- PHASE 4 LIMITATIONS -->
+
+<article class="feature-card">
+    <h2>Phase 4 Research Limitations</h2>
+
+    <ul>
+        {% for limitation in phase4_experiment.limitations %}
+        <li>{{ limitation }}</li>
+        {% endfor %}
+    </ul>
+
+    <p class="status">
+        THESE RESULTS DO NOT REPRESENT VITAMIN DEFICIENCY
+        DIAGNOSTIC PERFORMANCE.
+    </p>
+</article>
+
+{% else %}
+
+<article class="feature-card">
+    <h2>Phase 4 Results Unavailable</h2>
+
+    <p>
+        The Phase 4 comparison summary could not be loaded or
+        did not pass the validation checks.
+    </p>
+
+    <p>
+        Check the Phase 4 JSON file under the static research results folder.
+    </p>
+</article>
+
+{% endif %}
+
+
+<!-- DATABASE EVALUATION RECORDS -->
+
 {% if evaluation %}
+
+<section class="page-heading">
+    <h2>Database Evaluation Records</h2>
+    <p>Separate records from the synthetic technical experiments.</p>
+</section>
 
 <section class="card-grid">
 
     <article class="feature-card">
         <h2>Accuracy</h2>
-        <p>{{ "%.4f"|format(evaluation.accuracy) if evaluation.accuracy is not none else "N/A" }}</p>
+        <p>
+            {{ "%.4f"|format(evaluation.accuracy)
+                if evaluation.accuracy is not none else "N/A" }}
+        </p>
     </article>
 
     <article class="feature-card">
         <h2>Macro Precision</h2>
-        <p>{{ "%.4f"|format(evaluation.precision_macro) if evaluation.precision_macro is not none else "N/A" }}</p>
+        <p>
+            {{ "%.4f"|format(evaluation.precision_macro)
+                if evaluation.precision_macro is not none else "N/A" }}
+        </p>
     </article>
 
     <article class="feature-card">
         <h2>Macro Recall</h2>
-        <p>{{ "%.4f"|format(evaluation.recall_macro) if evaluation.recall_macro is not none else "N/A" }}</p>
+        <p>
+            {{ "%.4f"|format(evaluation.recall_macro)
+                if evaluation.recall_macro is not none else "N/A" }}
+        </p>
     </article>
 
     <article class="feature-card">
         <h2>Macro F1-score</h2>
-        <p>{{ "%.4f"|format(evaluation.f1_macro) if evaluation.f1_macro is not none else "N/A" }}</p>
+        <p>
+            {{ "%.4f"|format(evaluation.f1_macro)
+                if evaluation.f1_macro is not none else "N/A" }}
+        </p>
     </article>
 
 </section>
 
 <article class="feature-card">
-    <h2>Evaluation Details</h2>
+    <h2>Database Evaluation Details</h2>
 
     <p><strong>Model:</strong> {{ evaluation.model_name }}</p>
-    <p><strong>Version:</strong> {{ evaluation.model_version or "Not specified" }}</p>
-    <p><strong>Test samples:</strong> {{ evaluation.test_samples if evaluation.test_samples is not none else "Not recorded" }}</p>
-    <p><strong>Dataset:</strong> {{ evaluation.dataset_version or "Not specified" }}</p>
-    <p><strong>Status:</strong> {{ evaluation.evaluation_status }}</p>
-    <p><strong>Date:</strong> {{ evaluation.created_at.strftime("%d-%m-%Y %H:%M") }}</p>
+
+    <p>
+        <strong>Version:</strong>
+        {{ evaluation.model_version or "Not specified" }}
+    </p>
+
+    <p>
+        <strong>Test samples:</strong>
+        {{ evaluation.test_samples
+            if evaluation.test_samples is not none
+            else "Not recorded" }}
+    </p>
+
+    <p>
+        <strong>Dataset:</strong>
+        {{ evaluation.dataset_version or "Not specified" }}
+    </p>
+
+    <p>
+        <strong>Status:</strong>
+        {{ evaluation.evaluation_status }}
+    </p>
+
+    <p>
+        <strong>Date:</strong>
+        {{ evaluation.created_at.strftime("%d-%m-%Y %H:%M") }}
+    </p>
 
     {% if evaluation.evaluation_notes %}
         <p>{{ evaluation.evaluation_notes }}</p>
     {% endif %}
 </article>
 
-{% else %}
-
-<article class="feature-card">
-
-    <h2>Evaluation Pending</h2>
-
-    <p>
-        No completed model evaluation is currently available.
-    </p>
-
-    <p>
-        Evaluation results will appear here after a model has been trained
-        and tested using an approved, independent dataset.
-    </p>
-
-    <p><strong>Metrics awaiting evaluation:</strong></p>
-
-    <ul>
-        <li>Accuracy</li>
-        <li>Macro precision</li>
-        <li>Macro recall</li>
-        <li>Macro F1-score</li>
-        <li>Confusion matrix</li>
-        <li>Training and validation curves</li>
-    </ul>
-
-    <p class="status">Awaiting validated model evaluation</p>
-
-</article>
-
 {% endif %}
 
-<p class="muted">
-    Research metrics must be calculated from genuine model predictions.
-    No placeholder or estimated performance values are displayed.
-</p>
+
+<!-- GLOBAL RESEARCH DISCLAIMER -->
+
+<section class="feature-card">
+    <h2>Research Disclaimer</h2>
+
+    <p>
+        All Phase 1 and Phase 4 results presented here are based on
+        synthetic geometric images. They do not establish clinical
+        performance or the ability to detect vitamin or nutrient
+        deficiencies in humans.
+    </p>
+
+    <p>
+        No clinically validated prediction model is currently
+        installed in this application. Predictions remain disabled
+        until an appropriately validated model and dataset are available.
+    </p>
+</section>
 
 {% endblock %}

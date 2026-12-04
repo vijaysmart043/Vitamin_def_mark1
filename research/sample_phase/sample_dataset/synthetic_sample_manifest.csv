@@ -1,0 +1,281 @@
+image_path,target_class,partition,synthetic_only
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_001.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_002.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_003.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_004.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_005.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_006.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_007.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_008.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_009.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_010.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_011.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_012.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_013.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_a_deficiency\synthetic_01_014.png,Vitamin A deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_a_deficiency\synthetic_01_015.png,Vitamin A deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_a_deficiency\synthetic_01_016.png,Vitamin A deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_a_deficiency\synthetic_01_017.png,Vitamin A deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\vitamin_a_deficiency\synthetic_01_018.png,Vitamin A deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_a_deficiency\synthetic_01_019.png,Vitamin A deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_a_deficiency\synthetic_01_020.png,Vitamin A deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_001.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_002.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_003.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_004.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_005.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_006.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_007.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_008.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_009.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_010.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_011.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_012.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_013.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b_complex_deficiency\synthetic_02_014.png,Vitamin B complex deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b_complex_deficiency\synthetic_02_015.png,Vitamin B complex deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b_complex_deficiency\synthetic_02_016.png,Vitamin B complex deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b_complex_deficiency\synthetic_02_017.png,Vitamin B complex deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b_complex_deficiency\synthetic_02_018.png,Vitamin B complex deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b_complex_deficiency\synthetic_02_019.png,Vitamin B complex deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b_complex_deficiency\synthetic_02_020.png,Vitamin B complex deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_001.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_002.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_003.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_004.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_005.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_006.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_007.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_008.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_009.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_010.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_011.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_012.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_013.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b12_deficiency\synthetic_03_014.png,Vitamin B12 deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b12_deficiency\synthetic_03_015.png,Vitamin B12 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b12_deficiency\synthetic_03_016.png,Vitamin B12 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b12_deficiency\synthetic_03_017.png,Vitamin B12 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b12_deficiency\synthetic_03_018.png,Vitamin B12 deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b12_deficiency\synthetic_03_019.png,Vitamin B12 deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b12_deficiency\synthetic_03_020.png,Vitamin B12 deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_001.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_002.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_003.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_004.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_005.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_006.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_007.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_008.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_009.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_010.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_011.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_012.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_013.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b2_deficiency\synthetic_04_014.png,Vitamin B2 deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b2_deficiency\synthetic_04_015.png,Vitamin B2 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b2_deficiency\synthetic_04_016.png,Vitamin B2 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b2_deficiency\synthetic_04_017.png,Vitamin B2 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b2_deficiency\synthetic_04_018.png,Vitamin B2 deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b2_deficiency\synthetic_04_019.png,Vitamin B2 deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b2_deficiency\synthetic_04_020.png,Vitamin B2 deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_001.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_002.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_003.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_004.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_005.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_006.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_007.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_008.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_009.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_010.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_011.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_012.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_013.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b3_deficiency\synthetic_05_014.png,Vitamin B3 deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b3_deficiency\synthetic_05_015.png,Vitamin B3 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b3_deficiency\synthetic_05_016.png,Vitamin B3 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b3_deficiency\synthetic_05_017.png,Vitamin B3 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b3_deficiency\synthetic_05_018.png,Vitamin B3 deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b3_deficiency\synthetic_05_019.png,Vitamin B3 deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b3_deficiency\synthetic_05_020.png,Vitamin B3 deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_001.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_002.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_003.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_004.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_005.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_006.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_007.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_008.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_009.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_010.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_011.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_012.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_013.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_b9_deficiency\synthetic_06_014.png,Vitamin B9 deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b9_deficiency\synthetic_06_015.png,Vitamin B9 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b9_deficiency\synthetic_06_016.png,Vitamin B9 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_b9_deficiency\synthetic_06_017.png,Vitamin B9 deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b9_deficiency\synthetic_06_018.png,Vitamin B9 deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b9_deficiency\synthetic_06_019.png,Vitamin B9 deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_b9_deficiency\synthetic_06_020.png,Vitamin B9 deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_001.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_002.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_003.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_004.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_005.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_006.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_007.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_008.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_009.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_010.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_011.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_012.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_013.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_c_deficiency\synthetic_07_014.png,Vitamin C deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_c_deficiency\synthetic_07_015.png,Vitamin C deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_c_deficiency\synthetic_07_016.png,Vitamin C deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_c_deficiency\synthetic_07_017.png,Vitamin C deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\vitamin_c_deficiency\synthetic_07_018.png,Vitamin C deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_c_deficiency\synthetic_07_019.png,Vitamin C deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_c_deficiency\synthetic_07_020.png,Vitamin C deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_001.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_002.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_003.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_004.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_005.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_006.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_007.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_008.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_009.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_010.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_011.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_012.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_013.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_d_deficiency\synthetic_08_014.png,Vitamin D deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_d_deficiency\synthetic_08_015.png,Vitamin D deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_d_deficiency\synthetic_08_016.png,Vitamin D deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_d_deficiency\synthetic_08_017.png,Vitamin D deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\vitamin_d_deficiency\synthetic_08_018.png,Vitamin D deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_d_deficiency\synthetic_08_019.png,Vitamin D deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_d_deficiency\synthetic_08_020.png,Vitamin D deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_001.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_002.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_003.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_004.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_005.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_006.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_007.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_008.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_009.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_010.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_011.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_012.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_013.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_e_deficiency\synthetic_09_014.png,Vitamin E deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_e_deficiency\synthetic_09_015.png,Vitamin E deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_e_deficiency\synthetic_09_016.png,Vitamin E deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_e_deficiency\synthetic_09_017.png,Vitamin E deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\vitamin_e_deficiency\synthetic_09_018.png,Vitamin E deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_e_deficiency\synthetic_09_019.png,Vitamin E deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_e_deficiency\synthetic_09_020.png,Vitamin E deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_001.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_002.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_003.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_004.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_005.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_006.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_007.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_008.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_009.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_010.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_011.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_012.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_013.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\vitamin_k_deficiency\synthetic_10_014.png,Vitamin K deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_k_deficiency\synthetic_10_015.png,Vitamin K deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_k_deficiency\synthetic_10_016.png,Vitamin K deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\vitamin_k_deficiency\synthetic_10_017.png,Vitamin K deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\vitamin_k_deficiency\synthetic_10_018.png,Vitamin K deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_k_deficiency\synthetic_10_019.png,Vitamin K deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\vitamin_k_deficiency\synthetic_10_020.png,Vitamin K deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_001.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_002.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_003.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_004.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_005.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_006.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_007.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_008.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_009.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_010.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_011.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_012.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_013.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\zinc_deficiency\synthetic_11_014.png,Zinc deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\zinc_deficiency\synthetic_11_015.png,Zinc deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\zinc_deficiency\synthetic_11_016.png,Zinc deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\zinc_deficiency\synthetic_11_017.png,Zinc deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\zinc_deficiency\synthetic_11_018.png,Zinc deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\zinc_deficiency\synthetic_11_019.png,Zinc deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\zinc_deficiency\synthetic_11_020.png,Zinc deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_001.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_002.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_003.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_004.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_005.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_006.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_007.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_008.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_009.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_010.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_011.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_012.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_013.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\iron_deficiency\synthetic_12_014.png,Iron deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\iron_deficiency\synthetic_12_015.png,Iron deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\iron_deficiency\synthetic_12_016.png,Iron deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\iron_deficiency\synthetic_12_017.png,Iron deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\iron_deficiency\synthetic_12_018.png,Iron deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\iron_deficiency\synthetic_12_019.png,Iron deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\iron_deficiency\synthetic_12_020.png,Iron deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_001.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_002.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_003.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_004.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_005.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_006.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_007.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_008.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_009.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_010.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_011.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_012.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_013.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\biotin_deficiency\synthetic_13_014.png,Biotin deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\biotin_deficiency\synthetic_13_015.png,Biotin deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\biotin_deficiency\synthetic_13_016.png,Biotin deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\biotin_deficiency\synthetic_13_017.png,Biotin deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\biotin_deficiency\synthetic_13_018.png,Biotin deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\biotin_deficiency\synthetic_13_019.png,Biotin deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\biotin_deficiency\synthetic_13_020.png,Biotin deficiency,test,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_001.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_002.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_003.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_004.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_005.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_006.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_007.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_008.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_009.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_010.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_011.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_012.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_013.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\train\protein_deficiency\synthetic_14_014.png,Protein deficiency,train,TRUE
+research\sample_phase\sample_dataset\validation\protein_deficiency\synthetic_14_015.png,Protein deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\protein_deficiency\synthetic_14_016.png,Protein deficiency,validation,TRUE
+research\sample_phase\sample_dataset\validation\protein_deficiency\synthetic_14_017.png,Protein deficiency,validation,TRUE
+research\sample_phase\sample_dataset\test\protein_deficiency\synthetic_14_018.png,Protein deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\protein_deficiency\synthetic_14_019.png,Protein deficiency,test,TRUE
+research\sample_phase\sample_dataset\test\protein_deficiency\synthetic_14_020.png,Protein deficiency,test,TRUE

@@ -1,0 +1,1001 @@
+
+{% extends "base.html" %}
+
+{% block title %}Dataset Record Review | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<style>
+    .review-page {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding-bottom: 40px;
+    }
+
+    .review-header {
+        margin-bottom: 25px;
+    }
+
+    .review-header .eyebrow {
+        color: #a67c36;
+        font-weight: 700;
+        letter-spacing: 2px;
+        font-size: 12px;
+    }
+
+    .review-card {
+        background: var(--card-bg, #ffffff);
+        border: 1px solid var(--border-color, #e5e5e5);
+        border-radius: 14px;
+        padding: 24px;
+        margin-bottom: 22px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.035);
+        min-width: 0;
+    }
+
+    .review-card h2 {
+        margin-top: 0;
+        margin-bottom: 18px;
+        font-size: 21px;
+    }
+
+    .review-card h3 {
+        margin-top: 24px;
+        margin-bottom: 14px;
+    }
+
+    .review-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .review-field {
+        min-width: 0;
+        padding: 13px;
+        border-radius: 9px;
+        background: var(--background-secondary, #f7f7f7);
+    }
+
+    .review-field small {
+        display: block;
+        color: #777;
+        margin-bottom: 6px;
+        font-size: 12px;
+    }
+
+    .review-field strong,
+    .review-field span {
+        overflow-wrap: anywhere;
+    }
+
+    .review-status {
+        display: inline-block;
+        padding: 5px 11px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 700;
+        background: #eeeeee;
+        color: #444;
+    }
+
+    .status-pending {
+        background: #fff1cf;
+        color: #805600;
+    }
+
+    .status-accepted,
+    .status-approved {
+        background: #dff4e5;
+        color: #176534;
+    }
+
+    .status-rejected {
+        background: #fde2e2;
+        color: #a32222;
+    }
+
+    .status-neutral {
+        background: #e9edf2;
+        color: #435064;
+    }
+
+    .review-image-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        min-height: 180px;
+        padding: 12px;
+        box-sizing: border-box;
+        background: #171717;
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    .review-image-container img {
+        display: block;
+        max-width: 100%;
+        max-height: 520px;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .review-image-caption {
+        color: #777;
+        font-size: 13px;
+        margin-top: 12px;
+    }
+
+    .hash-value {
+        display: block;
+        font-family: monospace;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+        word-break: break-all;
+    }
+
+    .verification-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding: 13px 0;
+        border-bottom: 1px solid var(--border-color, #e5e5e5);
+    }
+
+    .verification-row:last-child {
+        border-bottom: none;
+    }
+
+    .verification-row span {
+        text-align: right;
+        overflow-wrap: anywhere;
+    }
+
+    .review-form label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 7px;
+    }
+
+    .review-form input,
+    .review-form select,
+    .review-form textarea {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 11px;
+        margin-bottom: 17px;
+        border: 1px solid var(--border-color, #cccccc);
+        border-radius: 7px;
+        font: inherit;
+    }
+
+    .review-form textarea {
+        resize: vertical;
+    }
+
+    .review-form button {
+        margin-top: 5px;
+    }
+
+    .review-warning {
+        padding: 14px;
+        background: #fff4dc;
+        color: #79520a;
+        border-left: 4px solid #d69a28;
+        border-radius: 7px;
+        margin: 15px 0;
+    }
+
+    .review-success {
+        padding: 14px;
+        background: #e7f5eb;
+        color: #205d34;
+        border-left: 4px solid #398b51;
+        border-radius: 7px;
+        margin: 15px 0;
+    }
+
+    .review-evidence {
+        padding: 12px;
+        background: var(--background-secondary, #f7f7f7);
+        border-radius: 8px;
+        margin-bottom: 12px;
+        overflow-wrap: anywhere;
+    }
+
+    .review-evidence strong {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .review-evidence pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        font-size: 12px;
+    }
+
+    .review-navigation {
+        margin-top: 25px;
+        margin-bottom: 30px;
+    }
+
+    @media (max-width: 650px) {
+        .review-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .review-card {
+            padding: 17px;
+        }
+
+        .verification-row {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .verification-row span {
+            text-align: left;
+        }
+    }
+</style>
+
+<div class="review-page">
+
+    <!-- PAGE HEADER -->
+
+    <section class="review-header">
+        <p class="eyebrow">ADMINISTRATION / RESEARCH QUALITY CONTROL</p>
+
+        <h1>Dataset Record Review</h1>
+
+        <p>
+            Review source provenance, clinical evidence, image rights,
+            technical integrity and training eligibility.
+        </p>
+    </section>
+
+
+    <!-- RECORD OVERVIEW -->
+
+    <section class="review-card">
+
+        <h2>{{ record.image_id }}</h2>
+
+        <div class="review-grid">
+
+            <div class="review-field">
+                <small>Target Class</small>
+                <strong>{{ record.target_class }}</strong>
+            </div>
+
+            <div class="review-field">
+                <small>Source</small>
+                <strong>{{ record.source_name or "Not recorded" }}</strong>
+            </div>
+
+            <div class="review-field">
+                <small>Patient Group</small>
+                <strong>{{ record.patient_group or "Not recorded" }}</strong>
+            </div>
+
+            <div class="review-field">
+                <small>Image Modality</small>
+                <strong>{{ record.modality or "Not recorded" }}</strong>
+            </div>
+
+            <div class="review-field">
+                <small>Review Status</small>
+                <span class="review-status
+                    {% if record.review_status == 'REJECTED' %}
+                        status-rejected
+                    {% elif record.review_status == 'APPROVED_FOR_TRAINING' %}
+                        status-approved
+                    {% elif record.review_status in ['PENDING', 'PENDING_FINAL_APPROVAL'] %}
+                        status-pending
+                    {% else %}
+                        status-neutral
+                    {% endif %}
+                ">
+                    {{ record.review_status }}
+                </span>
+            </div>
+
+            <div class="review-field">
+                <small>Training Approval</small>
+
+                {% if record.training_approved %}
+                    <span class="review-status status-approved">
+                        APPROVED
+                    </span>
+                {% else %}
+                    <span class="review-status status-pending">
+                        NOT APPROVED
+                    </span>
+                {% endif %}
+            </div>
+
+        </div>
+
+        <div class="review-evidence" style="margin-top: 16px;">
+            <strong>Project-relative image path</strong>
+            {{ record.image_path }}
+        </div>
+
+    </section>
+
+
+    <!-- ORIGINAL RESEARCH EVIDENCE -->
+
+    <section class="review-card">
+
+        <h2>Research Provenance and Original Evidence</h2>
+
+        <p>
+            The following information is retained from the imported
+            research record. Review it against the original source.
+        </p>
+
+        {% for key, value in metadata.items() %}
+
+            {% if key not in ["admin_review", "final_training_review"] %}
+
+                <div class="review-evidence">
+
+                    <strong>
+                        {{ key.replace("_", " ") | title }}
+                    </strong>
+
+                    {% if value is string %}
+                        {{ value or "Not provided" }}
+                    {% else %}
+                        <pre>{{ value | tojson(indent=2) }}</pre>
+                    {% endif %}
+
+                </div>
+
+            {% endif %}
+
+        {% endfor %}
+
+    </section>
+
+
+    <!-- CURRENT ADMINISTRATOR REVIEW STATUS -->
+
+    <section class="review-card">
+
+        <h2>Current Administrator Review Status</h2>
+
+        <p>
+            These values represent the latest saved administrator decisions.
+            They are separate from the original imported provenance above.
+        </p>
+
+        <div class="review-grid">
+
+            <div class="review-field">
+                <small>Clinical Evidence Decision</small>
+                <strong>
+                    {{ review.get("clinical_decision", "PENDING") }}
+                </strong>
+            </div>
+
+            <div class="review-field">
+                <small>Image Rights Decision</small>
+                <strong>
+                    {{ review.get("rights_decision", "PENDING") }}
+                </strong>
+            </div>
+
+            <div class="review-field">
+                <small>Patient Group Reviewed</small>
+                <strong>
+                    {{ "YES" if review.get("patient_group_reviewed") else "NO" }}
+                </strong>
+            </div>
+
+            <div class="review-field">
+                <small>Final Training Approval</small>
+                <strong>
+                    {{ "APPROVED" if record.training_approved else "NOT APPROVED" }}
+                </strong>
+            </div>
+
+        </div>
+
+        <h3>Current Verified Licence</h3>
+
+        <div class="review-evidence">
+            {{ review.get("verified_licence") or "Not provided." }}
+        </div>
+
+        <h3>Current Rights Evidence Reference</h3>
+
+        <div class="review-evidence">
+            {{ review.get("rights_evidence_reference") or "Not provided." }}
+        </div>
+
+        <h3>Clinical Review Rationale</h3>
+
+        <div class="review-evidence">
+            {{ review.get("clinical_notes") or "No rationale recorded." }}
+        </div>
+
+        <h3>Rights Review Rationale</h3>
+
+        <div class="review-evidence">
+            {{ review.get("rights_notes") or "No rationale recorded." }}
+        </div>
+
+    </section>
+
+
+    <!-- RESEARCH IMAGE PREVIEW -->
+
+    <section class="review-card">
+
+        <h2>Research Image Preview</h2>
+
+        {% if checks.file_exists and checks.image_valid %}
+
+            <div class="review-image-container">
+
+                <img
+                    src="{{ url_for(
+                        'dataset.dataset_record_image',
+                        record_id=record.id
+                    ) }}"
+                    alt="Research image {{ record.image_id }}"
+                    loading="lazy"
+                >
+
+            </div>
+
+            <div class="review-grid" style="margin-top: 16px;">
+
+                <div class="review-field">
+                    <small>Image ID</small>
+                    <strong>{{ record.image_id }}</strong>
+                </div>
+
+                <div class="review-field">
+                    <small>Image Source</small>
+                    <strong>{{ record.source_name }}</strong>
+                </div>
+
+                <div class="review-field">
+                    <small>Modality</small>
+                    <strong>{{ record.modality }}</strong>
+                </div>
+
+                <div class="review-field">
+                    <small>Image Validation</small>
+                    <span class="review-status status-approved">
+                        VALID IMAGE
+                    </span>
+                </div>
+
+            </div>
+
+            <p class="review-image-caption">
+                This preview is provided for research evidence inspection.
+                Visual appearance alone does not establish a clinical
+                diagnosis, confirmed label or training eligibility.
+            </p>
+
+        {% else %}
+
+            <div class="review-warning">
+                Image preview unavailable. The file is missing or failed
+                image validation.
+            </div>
+
+        {% endif %}
+
+    </section>
+
+
+    <!-- TECHNICAL VERIFICATION -->
+
+    <section class="review-card">
+
+        <h2>Technical Integrity Verification</h2>
+
+        <div class="verification-row">
+            <strong>File exists</strong>
+
+            <span>
+                {% if checks.file_exists %}
+                    <span class="review-status status-approved">YES</span>
+                {% else %}
+                    <span class="review-status status-rejected">NO</span>
+                {% endif %}
+            </span>
+        </div>
+
+        <div class="verification-row">
+            <strong>Image valid</strong>
+
+            <span>
+                {% if checks.image_valid %}
+                    <span class="review-status status-approved">YES</span>
+                {% else %}
+                    <span class="review-status status-rejected">NO</span>
+                {% endif %}
+            </span>
+        </div>
+
+        <div class="verification-row">
+            <strong>SHA-256 match</strong>
+
+            <span>
+                {% if checks.hash_matches %}
+                    <span class="review-status status-approved">MATCH</span>
+                {% else %}
+                    <span class="review-status status-rejected">NOT VERIFIED</span>
+                {% endif %}
+            </span>
+        </div>
+
+        <div style="margin-top: 18px;">
+
+            <p><strong>Expected SHA-256</strong></p>
+
+            <code class="hash-value">
+                {{ checks.expected_sha256 or "Not provided" }}
+            </code>
+
+            <p style="margin-top: 18px;">
+                <strong>Actual SHA-256</strong>
+            </p>
+
+            <code class="hash-value">
+                {{ checks.actual_sha256 or "Unavailable" }}
+            </code>
+
+        </div>
+
+        <div class="{% if checks.file_exists and checks.image_valid and checks.hash_matches %}review-success{% else %}review-warning{% endif %}">
+            <strong>Verification result</strong>
+            {{ checks.message }}
+        </div>
+
+        <p style="font-size: 13px; color: #777;">
+            Technical integrity verification confirms file availability,
+            image readability and hash consistency. It does not verify
+            clinical accuracy or copyright permissions.
+        </p>
+
+    </section>
+
+
+    <!-- ADMINISTRATOR REVIEW FORM -->
+
+    <section class="review-card">
+
+        <h2>Administrator Evidence Review</h2>
+
+        <p>
+            Record separate decisions for clinical evidence, image rights
+            and patient-group verification.
+        </p>
+
+        <form method="POST" class="review-form">
+
+            <input
+                type="hidden"
+                name="csrf_token"
+                value="{{ csrf_token() }}"
+            >
+
+            <label for="clinical_decision">
+                Clinical Evidence Decision
+            </label>
+
+            <select
+                id="clinical_decision"
+                name="clinical_decision"
+                required
+            >
+
+                {% for choice in ["PENDING", "ACCEPTED", "REJECTED"] %}
+
+                    <option
+                        value="{{ choice }}"
+                        {% if review.get("clinical_decision", "PENDING") == choice %}
+                            selected
+                        {% endif %}
+                    >
+                        {{ choice }}
+                    </option>
+
+                {% endfor %}
+
+            </select>
+
+
+            <label for="clinical_notes">
+                Clinical Review Rationale
+            </label>
+
+            <textarea
+                id="clinical_notes"
+                name="clinical_notes"
+                rows="4"
+                placeholder="Document the clinical evidence, source attribution, label confidence and limitations."
+            >{{ review.get("clinical_notes", "") }}</textarea>
+
+
+            <hr>
+
+            <label for="rights_decision">
+                Rights / Figure Credit Decision
+            </label>
+
+            <select
+                id="rights_decision"
+                name="rights_decision"
+                required
+            >
+
+                {% for choice in ["PENDING", "ACCEPTED", "REJECTED"] %}
+
+                    <option
+                        value="{{ choice }}"
+                        {% if review.get("rights_decision", "PENDING") == choice %}
+                            selected
+                        {% endif %}
+                    >
+                        {{ choice }}
+                    </option>
+
+                {% endfor %}
+
+            </select>
+
+
+            <label for="verified_licence">
+                Verified Licence
+            </label>
+
+            <input
+                type="text"
+                id="verified_licence"
+                name="verified_licence"
+                value="{{ review.get('verified_licence', '') }}"
+                maxlength="1000"
+                placeholder="Enter the verified licence or rights status"
+            >
+
+
+            <label for="rights_evidence_reference">
+                Rights Evidence Reference
+            </label>
+
+            <input
+                type="text"
+                id="rights_evidence_reference"
+                name="rights_evidence_reference"
+                value="{{ review.get('rights_evidence_reference', '') }}"
+                maxlength="500"
+                placeholder="Official source URL or documented permission reference"
+            >
+
+
+            <label for="rights_notes">
+                Rights Review Rationale
+            </label>
+
+            <textarea
+                id="rights_notes"
+                name="rights_notes"
+                rows="4"
+                placeholder="Document copyright, figure credit, reuse permissions and licence evidence."
+            >{{ review.get("rights_notes", "") }}</textarea>
+
+
+            <hr>
+
+            <label for="patient_group_reviewed">
+                Patient Group Review
+            </label>
+
+            <select
+                id="patient_group_reviewed"
+                name="patient_group_reviewed"
+                required
+            >
+
+                <option
+                    value="no"
+                    {% if not review.get("patient_group_reviewed") %}
+                        selected
+                    {% endif %}
+                >
+                    Not reviewed
+                </option>
+
+                <option
+                    value="yes"
+                    {% if review.get("patient_group_reviewed") %}
+                        selected
+                    {% endif %}
+                >
+                    Reviewed
+                </option>
+
+            </select>
+
+            <p style="font-size: 13px; color: #777;">
+                Patient-group review must consider whether images are
+                independent samples or multiple images from the same
+                individual. Marking this field reviewed does not itself
+                establish patient independence.
+            </p>
+
+
+            <button type="submit" class="primary-button">
+                Save Review Decisions
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- SAVED REVIEW HISTORY -->
+
+    <section class="review-card">
+
+        <h2>Saved Administrator Review History</h2>
+
+        <div class="review-grid">
+
+            <div class="review-field">
+                <small>Last Reviewed By</small>
+                <strong>
+                    {{ review.get("reviewed_by", "Not reviewed") }}
+                </strong>
+            </div>
+
+            <div class="review-field">
+                <small>Last Reviewed At</small>
+                <strong>
+                    {{ review.get("reviewed_at", "Not recorded") }}
+                </strong>
+            </div>
+
+            <div class="review-field">
+                <small>Clinical Decision</small>
+                <strong>
+                    {{ review.get("clinical_decision", "PENDING") }}
+                </strong>
+            </div>
+
+            <div class="review-field">
+                <small>Rights Decision</small>
+                <strong>
+                    {{ review.get("rights_decision", "PENDING") }}
+                </strong>
+            </div>
+
+        </div>
+
+        <h3>Clinical Review Rationale</h3>
+
+        <div class="review-evidence">
+            {{ review.get("clinical_notes") or "No rationale recorded." }}
+        </div>
+
+        <h3>Rights Review Rationale</h3>
+
+        <div class="review-evidence">
+            {{ review.get("rights_notes") or "No rationale recorded." }}
+        </div>
+
+        <h3>Rights Documentation</h3>
+
+        <div class="review-evidence">
+            <strong>Verified Licence</strong>
+            {{ review.get("verified_licence") or "Not provided." }}
+        </div>
+
+        <div class="review-evidence">
+            <strong>Rights Evidence Reference</strong>
+            {{ review.get("rights_evidence_reference") or "Not provided." }}
+        </div>
+
+        <div class="review-evidence">
+            <strong>Patient Group Reviewed</strong>
+
+            {% if review.get("patient_group_reviewed") %}
+                Yes
+            {% else %}
+                No
+            {% endif %}
+        </div>
+
+        {% set clinical_note = review.get("clinical_notes", "") %}
+        {% set rights_note = review.get("rights_notes", "") %}
+
+        {% if clinical_note.startswith("TEST-") or rights_note.startswith("TEST-") %}
+
+            <div class="review-warning">
+                <strong>Test data detected in review history.</strong>
+
+                One or more saved review rationales appear to contain
+                test strings. They must be replaced with genuine,
+                evidence-supported review notes before any research
+                approval decision.
+            </div>
+
+        {% endif %}
+
+    </section>
+
+
+    <!-- TRAINING ELIGIBILITY -->
+
+    <section class="review-card">
+
+        <h2>Training Eligibility Assessment</h2>
+
+        {% if record.training_approved %}
+
+            <div class="review-success">
+                <strong>Final training approval recorded.</strong>
+                This record is currently marked approved for training.
+            </div>
+
+        {% elif eligible %}
+
+            <div class="review-success">
+                <strong>Current eligibility checks passed.</strong>
+                A separate final administrator approval is still required.
+            </div>
+
+        {% else %}
+
+            <div class="review-warning">
+                <strong>Not eligible for training at present.</strong>
+                {{ eligibility_message }}
+            </div>
+
+        {% endif %}
+
+        <div class="review-field">
+            <small>Current Eligibility Assessment</small>
+            <strong>{{ eligibility_message }}</strong>
+        </div>
+
+        <div class="review-field" style="margin-top: 12px;">
+            <small>Training Approval State</small>
+
+            {% if record.training_approved %}
+                <span class="review-status status-approved">
+                    APPROVED FOR TRAINING
+                </span>
+            {% else %}
+                <span class="review-status status-pending">
+                    NOT APPROVED
+                </span>
+            {% endif %}
+        </div>
+
+    </section>
+
+
+    <!-- FINAL TRAINING APPROVAL -->
+
+    {% if eligible and not record.training_approved %}
+
+        <section class="review-card">
+
+            <h2>Final Training Approval</h2>
+
+            <p>
+                All current eligibility checks passed. This is a separate
+                decision from the clinical and rights evidence reviews.
+            </p>
+
+            <form
+                method="POST"
+                class="review-form"
+                action="{{ url_for(
+                    'dataset.approve_training_record',
+                    record_id=record.id
+                ) }}"
+            >
+
+                <input
+                    type="hidden"
+                    name="csrf_token"
+                    value="{{ csrf_token() }}"
+                >
+
+                <label for="approval_notes">
+                    Final Approval Rationale
+                </label>
+
+                <textarea
+                    id="approval_notes"
+                    name="approval_notes"
+                    rows="4"
+                    required
+                    placeholder="Explain why this record is suitable for inclusion in the research training dataset."
+                ></textarea>
+
+                <label for="confirmation">
+                    Type APPROVE to confirm
+                </label>
+
+                <input
+                    type="text"
+                    id="confirmation"
+                    name="confirmation"
+                    required
+                    autocomplete="off"
+                >
+
+                <button type="submit" class="primary-button">
+                    Approve for Training
+                </button>
+
+            </form>
+
+        </section>
+
+    {% endif %}
+
+
+    <!-- FINAL APPROVAL HISTORY -->
+
+    {% if metadata.get("final_training_review") %}
+
+        <section class="review-card">
+
+            <h2>Final Training Approval Record</h2>
+
+            <div class="review-grid">
+
+                <div class="review-field">
+                    <small>Approved By</small>
+                    <strong>
+                        {{ metadata["final_training_review"].get("approved_by") }}
+                    </strong>
+                </div>
+
+                <div class="review-field">
+                    <small>Approved At</small>
+                    <strong>
+                        {{ metadata["final_training_review"].get("approved_at") }}
+                    </strong>
+                </div>
+
+            </div>
+
+            <h3>Final Approval Rationale</h3>
+
+            <div class="review-evidence">
+                {{ metadata["final_training_review"].get("approval_notes") }}
+            </div>
+
+        </section>
+
+    {% endif %}
+
+
+    <!-- NAVIGATION -->
+
+    <div class="review-navigation">
+        <a href="{{ url_for('dataset.dataset_management') }}">
+            ← Back to Dataset Management
+        </a>
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,239 @@
+﻿{% extends "base.html" %}
+
+{% block title %}Research Progress | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <p class="eyebrow">M.TECH RESEARCH WORKSPACE</p>
+    <h1>Research Progress</h1>
+    <p>
+        Experimental development, model evaluation and explainable AI
+        for Vitamin Deficiency Detection.
+    </p>
+</section>
+
+<section class="feature-card">
+    <h2>Research Overview</h2>
+    <p>
+        This project is organized into five research phases.
+        Phases 1–4 contain synthetic-data experiments. Phase 5
+        documents real-world dataset investigation and suitability assessment.
+    </p>
+    <p class="status">
+        PHASES 1–4 COMPLETED AS SYNTHETIC EXPERIMENTS
+    </p>
+    <p class="muted">
+        Synthetic experimental results do not demonstrate medical
+        diagnostic performance or clinical validity.
+    </p>
+</section>
+
+<section class="feature-card">
+    <p class="eyebrow">PHASE 1</p>
+    <h2>Technical Feasibility and Pipeline Testing</h2>
+    <p><strong>Objective:</strong> Verify the image-processing,
+       model-training and evaluation pipeline.</p>
+
+    <ul>
+        <li>280 synthetic geometric images.</li>
+        <li>14 provisional classes.</li>
+        <li>196 training, 42 validation and 42 test images.</li>
+        <li>Two training epochs per architecture.</li>
+        <li>Architectures: Custom CNN, MobileNetV2 and EfficientNetB0.</li>
+    </ul>
+
+    <h3>Experimental results</h3>
+    <ul>
+        <li>Custom CNN: 7.14% test accuracy.</li>
+        <li>MobileNetV2: 7.14% test accuracy.</li>
+        <li>EfficientNetB0: 7.14% test accuracy.</li>
+    </ul>
+
+    <p><strong>Interpretation:</strong> All three models completed
+       the technical smoke test. Accuracy was at the 14-class
+       chance level.</p>
+    <p class="status">COMPLETED — SYNTHETIC DATA ONLY</p>
+    <a class="primary-button"
+       href="{{ url_for('evaluation.model_evaluation') }}">
+       View Phase 1 Evaluation
+    </a>
+</section>
+
+<section class="feature-card">
+    <p class="eyebrow">PHASE 2</p>
+    <h2>Model Development and Reproducibility Experiments</h2>
+    <p><strong>Objective:</strong> Investigate CNN training behaviour,
+       model performance and sensitivity to random seeds.</p>
+
+    <h3>Phase 2B — Synthetic dataset development</h3>
+    <ul>
+        <li>1,400 synthetic geometric images.</li>
+        <li>14 provisional classes, 100 images per class.</li>
+        <li>70% training, 15% validation and 15% testing.</li>
+    </ul>
+
+    <h3>Phase 2C — CNN experiment</h3>
+    <p>Recorded test accuracy: <strong>94.29%</strong>.</p>
+    <p>Recorded macro F1-score: <strong>0.9419</strong>.</p>
+
+    <h3>Phase 2D — Reproducibility investigation</h3>
+    <ul>
+        <li>Seed 42: 94.29% accuracy.</li>
+        <li>Seed 123: 13.33% accuracy.</li>
+        <li>Seed 2026: 88.57% accuracy.</li>
+    </ul>
+
+    <h3>Phase 2E — Extended CNN training</h3>
+    <p>Training used a patience value of 20.</p>
+    <p class="muted">Phase 2E was a separate extended-training experiment. Its results are reported independently of the earlier Phase 2D reproducibility investigation.</p>
+    <ul>
+        <li>Seed 42: 96.19% accuracy, macro F1 0.9608.</li>
+        <li>Seed 123: 98.57% accuracy, macro F1 0.9856.</li>
+        <li>Seed 2026: 93.81% accuracy, macro F1 0.9354.</li>
+    </ul>
+
+    <p><strong>Mean CNN accuracy:</strong> 96.19%.</p>
+    <p><strong>Sample standard deviation:</strong> 2.38 percentage points.</p>
+
+    <p><strong>Interpretation:</strong> These experiments demonstrate
+       performance variation on the fixed synthetic dataset.
+       They do not establish generalization to clinical images.</p>
+    <p class="status">COMPLETED — SYNTHETIC DATA ONLY</p>
+
+    <a class="primary-button"
+       href="{{ url_for('evaluation.model_evaluation') }}">
+       View Comparative Results
+    </a>
+</section>
+
+<section class="feature-card">
+    <p class="eyebrow">PHASE 3</p>
+    <h2>Explainable AI — Grad-CAM</h2>
+    <p><strong>Objective:</strong> Visualize image regions that
+       influence CNN predictions.</p>
+
+    <ul>
+        <li>Explainability method: Gradient-weighted Class Activation Mapping.</li>
+        <li>Target convolutional layer: conv2d_2.</li>
+        <li>Feature map dimensions: 32 × 32 × 128.</li>
+        <li>Analyzed correct and incorrect synthetic predictions.</li>
+        <li>Generated heatmaps and Grad-CAM overlays in Google Colab.</li>
+    </ul>
+
+    <h3>Recorded experiment information</h3>
+    <ul>
+        <li>Test samples: 210.</li>
+        <li>Correct predictions: 207.</li>
+        <li>Incorrect predictions: 3.</li>
+        <li>Recorded accuracy: 98.57%.</li>
+        <li>Recorded macro F1-score: approximately 0.9856.</li>
+    </ul>
+
+    <p><strong>Interpretation:</strong> Grad-CAM was used to inspect
+       the behaviour of the synthetic-image classifier. Highlighted
+       regions are not evidence of real deficiency symptoms.</p>
+
+    <p class="status">COMPLETED IN COLAB — SYNTHETIC DATA ONLY</p>
+
+    <p class="muted">
+        The Phase 3 PNG visualizations and report remain in the
+        earlier Colab environment and are not currently installed
+        in this local Flask application.
+    </p>
+</section>
+
+<section class="feature-card">
+    <p class="eyebrow">PHASE 4</p>
+    <h2>Comparative Model Evaluation</h2>
+    <p><strong>Objective:</strong> Compare a traditional machine-learning
+       method with CNN experiments using the same fixed synthetic test set.</p>
+
+    <h3>HOG + RBF-SVM</h3>
+    <ul>
+        <li>Accuracy: 100.00%.</li>
+        <li>Macro F1-score: 1.0000.</li>
+        <li>Test samples: 210.</li>
+        <li>Result reproduced in the current Colab runtime.</li>
+    </ul>
+
+    <h3>CNN seed comparison</h3>
+    <ul>
+        <li>Seed 42: 96.19% accuracy, macro F1 0.9608.</li>
+        <li>Seed 123: 98.57% accuracy, macro F1 0.9856.</li>
+        <li>Seed 2026: 93.81% accuracy, macro F1 0.9354.</li>
+    </ul>
+
+    <p><strong>Mean CNN accuracy:</strong> 96.19%.</p>
+    <p><strong>Accuracy sample standard deviation:</strong> 2.38 percentage points.</p>
+    <p><strong>Mean CNN macro F1:</strong> 0.9606.</p>
+    <p><strong>Macro F1 sample standard deviation:</strong> 0.0251.</p>
+
+    <p><strong>Research limitations:</strong> The test images are
+       synthetic geometric patterns. The CNN metrics were carried
+       forward from previously recorded Phase 2E results rather
+       than freshly evaluated in the Phase 4 runtime. Repeated experiments on the same fixed test partition do not constitute independent external validation.</p>
+
+    <p class="status">COMPLETED — SYNTHETIC DATA ONLY</p>
+
+    <a class="primary-button"
+       href="{{ url_for('evaluation.model_evaluation') }}">
+       Open Full Phase 4 Evaluation
+    </a>
+
+    <h3>Phase 4 Visualizations</h3>
+
+    <figure>
+        <img
+            src="{{ url_for('static', filename='results/phase4/visualizations/phase4_accuracy_comparison.png') }}"
+            alt="Phase 4 synthetic model accuracy comparison"
+            style="width:100%;height:auto;border-radius:12px;">
+        <figcaption>Accuracy comparison on the synthetic test partition.</figcaption>
+    </figure>
+
+    <figure>
+        <img
+            src="{{ url_for('static', filename='results/phase4/visualizations/phase4_cnn_seed_stability.png') }}"
+            alt="Phase 4 CNN seed stability comparison"
+            style="width:100%;height:auto;border-radius:12px;">
+        <figcaption>CNN performance comparison across recorded seeds.</figcaption>
+    </figure>
+</section>
+
+<section class="feature-card">
+    <p class="eyebrow">PHASE 5</p>
+    <h2>Real-World Dataset Investigation and Suitability Assessment</h2>
+    <p><strong>Objective:</strong> Identify a suitable, clinically
+       grounded dataset and establish a scientifically defensible
+       evaluation methodology.</p>
+
+    <ul>
+        <li>Investigate reliable dataset sources and image provenance.</li>
+        <li>Verify licensing and research-use permissions.</li>
+        <li>Examine clinical label quality and class definitions.</li>
+        <li>Assess class balance and image suitability.</li>
+        <li>Investigate patient-level data separation and leakage.</li>
+        <li>Plan model training, evaluation and explainability on suitable data.</li>
+    </ul>
+
+    <p class="status">IN PROGRESS - DATASET AUDIT</p>
+    <p class="muted">Preliminary real-world dataset investigation and source auditing have been conducted. Clinical label verification, patient-independence assessment, licensing review and final training approval remain pending. No real-data model training or clinical validation has been completed.</p>
+</section>
+
+<section class="feature-card">
+    <h2>Overall Scientific Limitations</h2>
+    <ul>
+        <li>Phases 1–4 used synthetic geometric images.</li>
+        <li>Provisional class names do not establish clinical labels.</li>
+        <li>Synthetic accuracy cannot be interpreted as medical accuracy.</li>
+        <li>Grad-CAM visualizations do not establish clinical explanations.</li>
+        <li>No clinical validation has been performed.</li>
+        <li>No clinically validated prediction model is installed.</li>
+    </ul>
+    <p>
+        VitaScan AI is an experimental academic research prototype,
+        not a medical diagnostic service.
+    </p>
+</section>
+
+{% endblock %}

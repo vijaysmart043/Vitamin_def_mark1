@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+
+{% block title %}Vitamin Education | VitaScan AI{% endblock %}
+
+{% block content %}
+<section class="page-heading">
+    <p class="eyebrow">NUTRIENT REFERENCE LIBRARY</p>
+    <h1>Vitamin Education</h1>
+    <p>Explore beginner-friendly information about nutrients, food sources, and health.</p>
+</section>
+
+<section class="notice vitamin-library-disclaimer">
+    <strong>Educational use only</strong>
+    <p>
+        This library provides general education, not diagnosis or treatment advice.
+        Symptoms can have many causes, and information here cannot confirm or rule
+        out a deficiency. Consult a qualified healthcare professional about health
+        concerns and before making decisions about supplements.
+    </p>
+</section>
+
+<section class="feature-card vitamin-library">
+    <div class="vitamin-library-controls">
+        <div class="vitamin-library-control">
+            <label for="nutrient-search">Search nutrients</label>
+            <input id="nutrient-search"
+                   type="search"
+                   placeholder="For example, folate or iron"
+                   autocomplete="off">
+        </div>
+        <div class="vitamin-library-control">
+            <label for="nutrient-category">Filter by category</label>
+            <select id="nutrient-category">
+                <option value="all">All categories</option>
+                {% for category in categories %}
+                <option value="{{ category }}">{{ category }}</option>
+                {% endfor %}
+            </select>
+        </div>
+    </div>
+
+    <p id="nutrient-result-count" class="vitamin-result-count" aria-live="polite">
+        {{ nutrients | length }} nutrients
+    </p>
+
+    <div class="vitamin-library-grid" id="vitamin-library-grid">
+        {% for nutrient in nutrients %}
+        <article class="vitamin-library-card"
+                 data-category="{{ nutrient.category }}">
+            <p class="eyebrow">{{ nutrient.category }}</p>
+            <h2>{{ nutrient.name }}</h2>
+            <dl>
+                <dt>Main functions</dt>
+                <dd>{{ nutrient.functions }}</dd>
+
+                <dt>Common dietary sources</dt>
+                <dd>{{ nutrient.sources }}</dd>
+
+                <dt>Deficiency education</dt>
+                <dd>{{ nutrient.deficiency }}</dd>
+
+                <dt>Related symptoms</dt>
+                <dd>{{ nutrient.symptoms }}</dd>
+
+                <dt>Other possible explanations</dt>
+                <dd>{{ nutrient.alternatives }}</dd>
+            </dl>
+            <a href="{{ nutrient.reference[1] }}"
+               target="_blank"
+               rel="noopener noreferrer">
+                {{ nutrient.reference[0] }}
+            </a>
+        </article>
+        {% endfor %}
+    </div>
+    <p id="nutrient-no-results" class="vitamin-no-results" hidden>
+        No nutrients match your search and category. Try another term or choose all categories.
+    </p>
+</section>
+
+<script>
+(function () {
+    var search = document.getElementById("nutrient-search");
+    var category = document.getElementById("nutrient-category");
+    var cards = Array.prototype.slice.call(
+        document.querySelectorAll(".vitamin-library-card")
+    );
+    var count = document.getElementById("nutrient-result-count");
+    var emptyMessage = document.getElementById("nutrient-no-results");
+
+    function filterNutrients() {
+        var term = search.value.trim().toLocaleLowerCase();
+        var selectedCategory = category.value;
+        var visibleCount = 0;
+
+        cards.forEach(function (card) {
+            var matchesText = card.textContent.toLocaleLowerCase().indexOf(term) !== -1;
+            var matchesCategory =
+                selectedCategory === "all" ||
+                card.getAttribute("data-category") === selectedCategory;
+            var visible = matchesText && matchesCategory;
+            card.hidden = !visible;
+            if (visible) visibleCount += 1;
+        });
+
+        count.textContent =
+            visibleCount + (visibleCount === 1 ? " nutrient" : " nutrients");
+        emptyMessage.hidden = visibleCount !== 0;
+    }
+
+    search.addEventListener("input", filterNutrients);
+    category.addEventListener("change", filterNutrients);
+})();
+</script>
+{% endblock %}

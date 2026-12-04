@@ -1,26 +1,62 @@
-{% extends "base.html" %}
+﻿{% extends "base.html" %}
 
 {% block title %}Home | VitaScan AI{% endblock %}
 
 {% block content %}
+
 <section class="hero">
-    <p class="eyebrow">DEEP LEARNING & EXPLAINABLE AI</p>
-    <h1>Vitamin Deficiency<br><span>Detection System</span></h1>
+    <p class="eyebrow">NUTRITIONAL HEALTH EDUCATION & AI RESEARCH</p>
+    <h1>VitaScan <span>AI</span></h1>
     <p class="hero-text">
-        An academic research application for exploring image-based
-        deficiency classification and explainable AI.
+        An academic research application for exploring nutritional
+        health information, symptom-related educational topics and
+        Deep Learning with Explainable AI.
     </p>
+
     <a class="primary-button" href="{{ url_for('main.dashboard') }}">
         Open Dashboard
     </a>
 </section>
 
+<section class="card-grid">
+
+    <article class="feature-card">
+        <h2>Symptom Exploration</h2>
+        <p>
+            Explore educational information about common symptoms
+            and nutritional factors that may be considered in
+            professional health assessment.
+        </p>
+    </article>
+
+    <article class="feature-card">
+        <h2>AI Research</h2>
+        <p>
+            Review experimental work involving CNN architectures,
+            MobileNetV2, EfficientNet and Grad-CAM.
+        </p>
+    </article>
+
+    <article class="feature-card">
+        <h2>Future Image Analysis</h2>
+        <p>
+            Image-based classification is a planned future enhancement,
+            subject to suitable datasets, validation and research approval.
+        </p>
+        <span class="status">FUTURE ENHANCEMENT</span>
+    </article>
+
+</section>
+
 <section class="notice">
-    <strong>Research disclaimer</strong>
+    <strong>Research and health disclaimer</strong>
     <p>
-        This application is an experimental academic project.
-        Predictions are not medical diagnoses and must not replace
-        clinical assessment or laboratory testing.
+        VitaScan AI is an academic educational and research prototype.
+        Symptoms alone cannot establish a nutritional deficiency.
+        This application does not provide medical diagnoses or treatment
+        recommendations. Consult a qualified healthcare professional
+        for appropriate assessment and testing.
     </p>
 </section>
+
 {% endblock %}

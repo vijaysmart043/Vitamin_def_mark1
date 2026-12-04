@@ -1,0 +1,33 @@
+{
+  "experiment": "SYNTHETIC_TECHNICAL_SMOKE_TEST",
+  "synthetic_images_only": true,
+  "medical_data_used": false,
+  "clinical_validation": false,
+  "epochs": 2,
+  "results": [
+    {
+      "architecture": "custom_cnn",
+      "epochs_completed": 2,
+      "test_loss": 5.403974533081055,
+      "test_accuracy": 0.0714285746216774,
+      "model_file": "research/sample_phase/model_comparison/custom_cnn_synthetic_test.keras",
+      "interpretation": "SYNTHETIC_PIPELINE_TEST_ONLY"
+    },
+    {
+      "architecture": "mobilenet_v2",
+      "epochs_completed": 2,
+      "test_loss": 2.639066457748413,
+      "test_accuracy": 0.0714285746216774,
+      "model_file": "research/sample_phase/model_comparison/mobilenet_v2_synthetic_test.keras",
+      "interpretation": "SYNTHETIC_PIPELINE_TEST_ONLY"
+    },
+    {
+      "architecture": "efficientnet_b0",
+      "epochs_completed": 2,
+      "test_loss": 2.6390671730041504,
+      "test_accuracy": 0.0714285746216774,
+      "model_file": "research/sample_phase/model_comparison/efficientnet_b0_synthetic_test.keras",
+      "interpretation": "SYNTHETIC_PIPELINE_TEST_ONLY"
+    }
+  ]
+}

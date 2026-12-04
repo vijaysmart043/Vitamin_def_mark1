@@ -1,4 +1,4 @@
-{% extends "base.html" %}
+﻿{% extends "base.html" %}
 
 {% block title %}Prediction History | VitaScan AI{% endblock %}
 
@@ -7,7 +7,7 @@
 <section class="page-heading">
     <p class="eyebrow">YOUR RECORDS</p>
     <h1>Prediction History</h1>
-    <p>Review your completed AI prediction results.</p>
+    <p>Review your saved experimental AI research results.</p>
 </section>
 
 {% if predictions %}
@@ -67,4 +67,10 @@
 
 {% endif %}
 
+<p class="muted">
+    Research use only. Saved AI predictions are experimental outputs,
+    not medical diagnoses. Consult a qualified healthcare professional
+    and obtain appropriate laboratory testing.
+</p>
 {% endblock %}
+

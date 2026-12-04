@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+
+{% block title %}Model Evaluation | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <p class="eyebrow">RESEARCH ANALYTICS</p>
+    <h1>Model Evaluation</h1>
+    <p>Performance assessment of trained deep-learning models.</p>
+</section>
+
+{% if evaluation %}
+
+<section class="card-grid">
+
+    <article class="feature-card">
+        <h2>Accuracy</h2>
+        <p>{{ "%.4f"|format(evaluation.accuracy) if evaluation.accuracy is not none else "N/A" }}</p>
+    </article>
+
+    <article class="feature-card">
+        <h2>Macro Precision</h2>
+        <p>{{ "%.4f"|format(evaluation.precision_macro) if evaluation.precision_macro is not none else "N/A" }}</p>
+    </article>
+
+    <article class="feature-card">
+        <h2>Macro Recall</h2>
+        <p>{{ "%.4f"|format(evaluation.recall_macro) if evaluation.recall_macro is not none else "N/A" }}</p>
+    </article>
+
+    <article class="feature-card">
+        <h2>Macro F1-score</h2>
+        <p>{{ "%.4f"|format(evaluation.f1_macro) if evaluation.f1_macro is not none else "N/A" }}</p>
+    </article>
+
+</section>
+
+<article class="feature-card">
+    <h2>Evaluation Details</h2>
+
+    <p><strong>Model:</strong> {{ evaluation.model_name }}</p>
+    <p><strong>Version:</strong> {{ evaluation.model_version or "Not specified" }}</p>
+    <p><strong>Test samples:</strong> {{ evaluation.test_samples if evaluation.test_samples is not none else "Not recorded" }}</p>
+    <p><strong>Dataset:</strong> {{ evaluation.dataset_version or "Not specified" }}</p>
+    <p><strong>Status:</strong> {{ evaluation.evaluation_status }}</p>
+    <p><strong>Date:</strong> {{ evaluation.created_at.strftime("%d-%m-%Y %H:%M") }}</p>
+
+    {% if evaluation.evaluation_notes %}
+        <p>{{ evaluation.evaluation_notes }}</p>
+    {% endif %}
+</article>
+
+{% else %}
+
+<article class="feature-card">
+
+    <h2>Evaluation Pending</h2>
+
+    <p>
+        No completed model evaluation is currently available.
+    </p>
+
+    <p>
+        Evaluation results will appear here after a model has been trained
+        and tested using an approved, independent dataset.
+    </p>
+
+    <p><strong>Metrics awaiting evaluation:</strong></p>
+
+    <ul>
+        <li>Accuracy</li>
+        <li>Macro precision</li>
+        <li>Macro recall</li>
+        <li>Macro F1-score</li>
+        <li>Confusion matrix</li>
+        <li>Training and validation curves</li>
+    </ul>
+
+    <p class="status">Awaiting validated model evaluation</p>
+
+</article>
+
+{% endif %}
+
+<p class="muted">
+    Research metrics must be calculated from genuine model predictions.
+    No placeholder or estimated performance values are displayed.
+</p>
+
+{% endblock %}

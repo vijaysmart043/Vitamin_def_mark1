@@ -1,4 +1,4 @@
-
+﻿
 from functools import wraps
 
 from flask import (
@@ -12,6 +12,7 @@ from flask import (
 )
 
 from app.models import User
+from app.extensions import db
 
 
 def load_logged_in_user():
@@ -20,7 +21,7 @@ def load_logged_in_user():
     if user_id is None:
         g.user = None
     else:
-        g.user = User.query.get(user_id)
+        g.user = db.session.get(User, user_id)
 
         if g.user is None:
             session.clear()
@@ -59,3 +60,4 @@ def admin_required(view):
         return view(*args, **kwargs)
 
     return wrapped_view
+

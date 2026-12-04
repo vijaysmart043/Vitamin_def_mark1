@@ -1,0 +1,64 @@
+﻿{% extends "base.html" %}
+
+{% block title %}Image Upload | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <p class="eyebrow">PLANNED RESEARCH DEVELOPMENT</p>
+    <h1>Image-Based Analysis</h1>
+    <p>
+        Image upload and AI-based deficiency analysis are planned
+        for a future phase of this academic research project.
+    </p>
+</section>
+
+<section class="feature-card">
+    <h2>Future Enhancement</h2>
+    <p>
+        The future system may support image upload, validated image
+        datasets, deep-learning classification and Explainable AI
+        visualizations such as Grad-CAM.
+    </p>
+    <p>
+        These capabilities are not currently available for user analysis.
+        No image-based prediction or medical diagnosis is provided.
+    </p>
+    <span class="status">NOT YET IMPLEMENTED</span>
+</section>
+
+<section class="history-section">
+    <h2>Previously Stored Research Images</h2>
+    <p class="muted">
+        Previously uploaded records are retained. Their presence does
+        not mean they have been approved for training or clinical use.
+    </p>
+
+    {% if uploads %}
+        <div class="upload-grid">
+            {% for item in uploads %}
+                <article class="upload-card">
+                    <a href="{{ url_for('uploads.uploaded_image', upload_id=item.id) }}"
+                       target="_blank" rel="noopener">
+                        <img class="upload-preview"
+                             src="{{ url_for('uploads.uploaded_image', upload_id=item.id) }}"
+                             alt="Previously stored research image">
+                    </a>
+                    <h3>{{ item.original_filename }}</h3>
+                    <p>
+                        {{ item.image_format }} ·
+                        {{ "%.2f"|format(item.file_size / 1024) }} KB
+                    </p>
+                    <span class="status">{{ item.review_status }}</span>
+                    <p class="muted small-note">
+                        {{ item.created_at.strftime("%d %b %Y, %H:%M") }}
+                    </p>
+                </article>
+            {% endfor %}
+        </div>
+    {% else %}
+        <p class="muted">No previously stored research images.</p>
+    {% endif %}
+</section>
+
+{% endblock %}

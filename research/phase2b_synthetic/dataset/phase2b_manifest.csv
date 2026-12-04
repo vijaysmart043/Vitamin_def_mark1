@@ -1,0 +1,1401 @@
+image_path,target_class,motif,partition,synthetic_only,clinical_meaning,seed
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_001.png,Vitamin A deficiency,circle,train,TRUE,NONE,42
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_002.png,Vitamin A deficiency,circle,train,TRUE,NONE,43
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_003.png,Vitamin A deficiency,circle,train,TRUE,NONE,44
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_004.png,Vitamin A deficiency,circle,train,TRUE,NONE,45
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_005.png,Vitamin A deficiency,circle,train,TRUE,NONE,46
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_006.png,Vitamin A deficiency,circle,train,TRUE,NONE,47
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_007.png,Vitamin A deficiency,circle,train,TRUE,NONE,48
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_008.png,Vitamin A deficiency,circle,train,TRUE,NONE,49
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_009.png,Vitamin A deficiency,circle,train,TRUE,NONE,50
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_010.png,Vitamin A deficiency,circle,train,TRUE,NONE,51
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_011.png,Vitamin A deficiency,circle,train,TRUE,NONE,52
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_012.png,Vitamin A deficiency,circle,train,TRUE,NONE,53
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_013.png,Vitamin A deficiency,circle,train,TRUE,NONE,54
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_014.png,Vitamin A deficiency,circle,train,TRUE,NONE,55
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_015.png,Vitamin A deficiency,circle,train,TRUE,NONE,56
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_016.png,Vitamin A deficiency,circle,train,TRUE,NONE,57
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_017.png,Vitamin A deficiency,circle,train,TRUE,NONE,58
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_018.png,Vitamin A deficiency,circle,train,TRUE,NONE,59
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_019.png,Vitamin A deficiency,circle,train,TRUE,NONE,60
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_020.png,Vitamin A deficiency,circle,train,TRUE,NONE,61
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_021.png,Vitamin A deficiency,circle,train,TRUE,NONE,62
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_022.png,Vitamin A deficiency,circle,train,TRUE,NONE,63
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_023.png,Vitamin A deficiency,circle,train,TRUE,NONE,64
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_024.png,Vitamin A deficiency,circle,train,TRUE,NONE,65
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_025.png,Vitamin A deficiency,circle,train,TRUE,NONE,66
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_026.png,Vitamin A deficiency,circle,train,TRUE,NONE,67
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_027.png,Vitamin A deficiency,circle,train,TRUE,NONE,68
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_028.png,Vitamin A deficiency,circle,train,TRUE,NONE,69
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_029.png,Vitamin A deficiency,circle,train,TRUE,NONE,70
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_030.png,Vitamin A deficiency,circle,train,TRUE,NONE,71
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_031.png,Vitamin A deficiency,circle,train,TRUE,NONE,72
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_032.png,Vitamin A deficiency,circle,train,TRUE,NONE,73
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_033.png,Vitamin A deficiency,circle,train,TRUE,NONE,74
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_034.png,Vitamin A deficiency,circle,train,TRUE,NONE,75
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_035.png,Vitamin A deficiency,circle,train,TRUE,NONE,76
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_036.png,Vitamin A deficiency,circle,train,TRUE,NONE,77
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_037.png,Vitamin A deficiency,circle,train,TRUE,NONE,78
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_038.png,Vitamin A deficiency,circle,train,TRUE,NONE,79
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_039.png,Vitamin A deficiency,circle,train,TRUE,NONE,80
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_040.png,Vitamin A deficiency,circle,train,TRUE,NONE,81
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_041.png,Vitamin A deficiency,circle,train,TRUE,NONE,82
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_042.png,Vitamin A deficiency,circle,train,TRUE,NONE,83
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_043.png,Vitamin A deficiency,circle,train,TRUE,NONE,84
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_044.png,Vitamin A deficiency,circle,train,TRUE,NONE,85
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_045.png,Vitamin A deficiency,circle,train,TRUE,NONE,86
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_046.png,Vitamin A deficiency,circle,train,TRUE,NONE,87
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_047.png,Vitamin A deficiency,circle,train,TRUE,NONE,88
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_048.png,Vitamin A deficiency,circle,train,TRUE,NONE,89
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_049.png,Vitamin A deficiency,circle,train,TRUE,NONE,90
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_050.png,Vitamin A deficiency,circle,train,TRUE,NONE,91
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_051.png,Vitamin A deficiency,circle,train,TRUE,NONE,92
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_052.png,Vitamin A deficiency,circle,train,TRUE,NONE,93
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_053.png,Vitamin A deficiency,circle,train,TRUE,NONE,94
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_054.png,Vitamin A deficiency,circle,train,TRUE,NONE,95
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_055.png,Vitamin A deficiency,circle,train,TRUE,NONE,96
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_056.png,Vitamin A deficiency,circle,train,TRUE,NONE,97
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_057.png,Vitamin A deficiency,circle,train,TRUE,NONE,98
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_058.png,Vitamin A deficiency,circle,train,TRUE,NONE,99
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_059.png,Vitamin A deficiency,circle,train,TRUE,NONE,100
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_060.png,Vitamin A deficiency,circle,train,TRUE,NONE,101
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_061.png,Vitamin A deficiency,circle,train,TRUE,NONE,102
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_062.png,Vitamin A deficiency,circle,train,TRUE,NONE,103
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_063.png,Vitamin A deficiency,circle,train,TRUE,NONE,104
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_064.png,Vitamin A deficiency,circle,train,TRUE,NONE,105
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_065.png,Vitamin A deficiency,circle,train,TRUE,NONE,106
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_066.png,Vitamin A deficiency,circle,train,TRUE,NONE,107
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_067.png,Vitamin A deficiency,circle,train,TRUE,NONE,108
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_068.png,Vitamin A deficiency,circle,train,TRUE,NONE,109
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_069.png,Vitamin A deficiency,circle,train,TRUE,NONE,110
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_070.png,Vitamin A deficiency,circle,train,TRUE,NONE,111
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_071.png,Vitamin A deficiency,circle,validation,TRUE,NONE,112
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_072.png,Vitamin A deficiency,circle,validation,TRUE,NONE,113
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_073.png,Vitamin A deficiency,circle,validation,TRUE,NONE,114
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_074.png,Vitamin A deficiency,circle,validation,TRUE,NONE,115
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_075.png,Vitamin A deficiency,circle,validation,TRUE,NONE,116
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_076.png,Vitamin A deficiency,circle,validation,TRUE,NONE,117
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_077.png,Vitamin A deficiency,circle,validation,TRUE,NONE,118
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_078.png,Vitamin A deficiency,circle,validation,TRUE,NONE,119
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_079.png,Vitamin A deficiency,circle,validation,TRUE,NONE,120
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_080.png,Vitamin A deficiency,circle,validation,TRUE,NONE,121
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_081.png,Vitamin A deficiency,circle,validation,TRUE,NONE,122
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_082.png,Vitamin A deficiency,circle,validation,TRUE,NONE,123
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_083.png,Vitamin A deficiency,circle,validation,TRUE,NONE,124
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_084.png,Vitamin A deficiency,circle,validation,TRUE,NONE,125
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_085.png,Vitamin A deficiency,circle,validation,TRUE,NONE,126
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_086.png,Vitamin A deficiency,circle,test,TRUE,NONE,127
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_087.png,Vitamin A deficiency,circle,test,TRUE,NONE,128
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_088.png,Vitamin A deficiency,circle,test,TRUE,NONE,129
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_089.png,Vitamin A deficiency,circle,test,TRUE,NONE,130
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_090.png,Vitamin A deficiency,circle,test,TRUE,NONE,131
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_091.png,Vitamin A deficiency,circle,test,TRUE,NONE,132
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_092.png,Vitamin A deficiency,circle,test,TRUE,NONE,133
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_093.png,Vitamin A deficiency,circle,test,TRUE,NONE,134
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_094.png,Vitamin A deficiency,circle,test,TRUE,NONE,135
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_095.png,Vitamin A deficiency,circle,test,TRUE,NONE,136
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_096.png,Vitamin A deficiency,circle,test,TRUE,NONE,137
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_097.png,Vitamin A deficiency,circle,test,TRUE,NONE,138
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_098.png,Vitamin A deficiency,circle,test,TRUE,NONE,139
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_099.png,Vitamin A deficiency,circle,test,TRUE,NONE,140
+research/phase2b_synthetic/dataset/images/vitamin_a_deficiency/phase2b_01_100.png,Vitamin A deficiency,circle,test,TRUE,NONE,141
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_001.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10042
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_002.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10043
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_003.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10044
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_004.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10045
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_005.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10046
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_006.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10047
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_007.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10048
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_008.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10049
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_009.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10050
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_010.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10051
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_011.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10052
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_012.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10053
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_013.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10054
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_014.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10055
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_015.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10056
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_016.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10057
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_017.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10058
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_018.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10059
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_019.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10060
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_020.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10061
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_021.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10062
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_022.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10063
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_023.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10064
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_024.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10065
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_025.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10066
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_026.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10067
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_027.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10068
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_028.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10069
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_029.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10070
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_030.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10071
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_031.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10072
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_032.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10073
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_033.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10074
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_034.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10075
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_035.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10076
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_036.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10077
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_037.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10078
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_038.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10079
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_039.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10080
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_040.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10081
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_041.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10082
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_042.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10083
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_043.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10084
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_044.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10085
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_045.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10086
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_046.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10087
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_047.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10088
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_048.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10089
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_049.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10090
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_050.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10091
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_051.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10092
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_052.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10093
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_053.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10094
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_054.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10095
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_055.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10096
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_056.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10097
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_057.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10098
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_058.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10099
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_059.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10100
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_060.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10101
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_061.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10102
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_062.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10103
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_063.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10104
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_064.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10105
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_065.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10106
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_066.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10107
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_067.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10108
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_068.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10109
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_069.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10110
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_070.png,Vitamin B complex deficiency,square,train,TRUE,NONE,10111
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_071.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10112
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_072.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10113
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_073.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10114
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_074.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10115
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_075.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10116
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_076.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10117
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_077.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10118
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_078.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10119
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_079.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10120
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_080.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10121
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_081.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10122
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_082.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10123
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_083.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10124
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_084.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10125
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_085.png,Vitamin B complex deficiency,square,validation,TRUE,NONE,10126
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_086.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10127
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_087.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10128
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_088.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10129
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_089.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10130
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_090.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10131
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_091.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10132
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_092.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10133
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_093.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10134
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_094.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10135
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_095.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10136
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_096.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10137
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_097.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10138
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_098.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10139
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_099.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10140
+research/phase2b_synthetic/dataset/images/vitamin_b_complex_deficiency/phase2b_02_100.png,Vitamin B complex deficiency,square,test,TRUE,NONE,10141
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_001.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20042
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_002.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20043
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_003.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20044
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_004.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20045
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_005.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20046
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_006.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20047
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_007.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20048
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_008.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20049
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_009.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20050
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_010.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20051
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_011.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20052
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_012.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20053
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_013.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20054
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_014.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20055
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_015.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20056
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_016.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20057
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_017.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20058
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_018.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20059
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_019.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20060
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_020.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20061
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_021.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20062
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_022.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20063
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_023.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20064
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_024.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20065
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_025.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20066
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_026.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20067
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_027.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20068
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_028.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20069
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_029.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20070
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_030.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20071
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_031.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20072
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_032.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20073
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_033.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20074
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_034.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20075
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_035.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20076
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_036.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20077
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_037.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20078
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_038.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20079
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_039.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20080
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_040.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20081
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_041.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20082
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_042.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20083
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_043.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20084
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_044.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20085
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_045.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20086
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_046.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20087
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_047.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20088
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_048.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20089
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_049.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20090
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_050.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20091
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_051.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20092
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_052.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20093
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_053.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20094
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_054.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20095
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_055.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20096
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_056.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20097
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_057.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20098
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_058.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20099
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_059.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20100
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_060.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20101
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_061.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20102
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_062.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20103
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_063.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20104
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_064.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20105
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_065.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20106
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_066.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20107
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_067.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20108
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_068.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20109
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_069.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20110
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_070.png,Vitamin B12 deficiency,triangle,train,TRUE,NONE,20111
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_071.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20112
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_072.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20113
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_073.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20114
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_074.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20115
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_075.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20116
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_076.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20117
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_077.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20118
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_078.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20119
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_079.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20120
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_080.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20121
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_081.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20122
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_082.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20123
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_083.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20124
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_084.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20125
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_085.png,Vitamin B12 deficiency,triangle,validation,TRUE,NONE,20126
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_086.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20127
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_087.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20128
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_088.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20129
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_089.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20130
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_090.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20131
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_091.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20132
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_092.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20133
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_093.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20134
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_094.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20135
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_095.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20136
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_096.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20137
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_097.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20138
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_098.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20139
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_099.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20140
+research/phase2b_synthetic/dataset/images/vitamin_b12_deficiency/phase2b_03_100.png,Vitamin B12 deficiency,triangle,test,TRUE,NONE,20141
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_001.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30042
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_002.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30043
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_003.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30044
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_004.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30045
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_005.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30046
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_006.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30047
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_007.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30048
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_008.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30049
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_009.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30050
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_010.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30051
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_011.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30052
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_012.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30053
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_013.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30054
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_014.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30055
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_015.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30056
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_016.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30057
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_017.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30058
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_018.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30059
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_019.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30060
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_020.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30061
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_021.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30062
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_022.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30063
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_023.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30064
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_024.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30065
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_025.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30066
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_026.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30067
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_027.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30068
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_028.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30069
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_029.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30070
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_030.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30071
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_031.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30072
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_032.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30073
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_033.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30074
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_034.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30075
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_035.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30076
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_036.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30077
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_037.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30078
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_038.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30079
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_039.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30080
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_040.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30081
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_041.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30082
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_042.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30083
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_043.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30084
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_044.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30085
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_045.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30086
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_046.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30087
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_047.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30088
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_048.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30089
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_049.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30090
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_050.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30091
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_051.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30092
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_052.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30093
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_053.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30094
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_054.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30095
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_055.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30096
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_056.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30097
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_057.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30098
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_058.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30099
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_059.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30100
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_060.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30101
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_061.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30102
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_062.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30103
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_063.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30104
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_064.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30105
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_065.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30106
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_066.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30107
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_067.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30108
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_068.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30109
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_069.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30110
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_070.png,Vitamin B2 deficiency,diamond,train,TRUE,NONE,30111
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_071.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30112
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_072.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30113
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_073.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30114
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_074.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30115
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_075.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30116
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_076.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30117
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_077.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30118
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_078.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30119
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_079.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30120
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_080.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30121
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_081.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30122
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_082.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30123
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_083.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30124
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_084.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30125
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_085.png,Vitamin B2 deficiency,diamond,validation,TRUE,NONE,30126
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_086.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30127
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_087.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30128
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_088.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30129
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_089.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30130
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_090.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30131
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_091.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30132
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_092.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30133
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_093.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30134
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_094.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30135
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_095.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30136
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_096.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30137
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_097.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30138
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_098.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30139
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_099.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30140
+research/phase2b_synthetic/dataset/images/vitamin_b2_deficiency/phase2b_04_100.png,Vitamin B2 deficiency,diamond,test,TRUE,NONE,30141
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_001.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40042
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_002.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40043
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_003.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40044
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_004.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40045
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_005.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40046
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_006.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40047
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_007.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40048
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_008.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40049
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_009.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40050
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_010.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40051
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_011.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40052
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_012.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40053
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_013.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40054
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_014.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40055
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_015.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40056
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_016.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40057
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_017.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40058
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_018.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40059
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_019.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40060
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_020.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40061
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_021.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40062
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_022.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40063
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_023.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40064
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_024.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40065
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_025.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40066
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_026.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40067
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_027.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40068
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_028.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40069
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_029.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40070
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_030.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40071
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_031.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40072
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_032.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40073
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_033.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40074
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_034.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40075
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_035.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40076
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_036.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40077
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_037.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40078
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_038.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40079
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_039.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40080
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_040.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40081
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_041.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40082
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_042.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40083
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_043.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40084
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_044.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40085
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_045.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40086
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_046.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40087
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_047.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40088
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_048.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40089
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_049.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40090
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_050.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40091
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_051.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40092
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_052.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40093
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_053.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40094
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_054.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40095
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_055.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40096
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_056.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40097
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_057.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40098
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_058.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40099
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_059.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40100
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_060.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40101
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_061.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40102
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_062.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40103
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_063.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40104
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_064.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40105
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_065.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40106
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_066.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40107
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_067.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40108
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_068.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40109
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_069.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40110
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_070.png,Vitamin B3 deficiency,pentagon,train,TRUE,NONE,40111
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_071.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40112
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_072.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40113
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_073.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40114
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_074.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40115
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_075.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40116
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_076.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40117
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_077.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40118
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_078.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40119
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_079.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40120
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_080.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40121
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_081.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40122
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_082.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40123
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_083.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40124
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_084.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40125
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_085.png,Vitamin B3 deficiency,pentagon,validation,TRUE,NONE,40126
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_086.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40127
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_087.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40128
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_088.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40129
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_089.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40130
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_090.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40131
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_091.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40132
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_092.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40133
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_093.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40134
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_094.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40135
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_095.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40136
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_096.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40137
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_097.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40138
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_098.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40139
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_099.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40140
+research/phase2b_synthetic/dataset/images/vitamin_b3_deficiency/phase2b_05_100.png,Vitamin B3 deficiency,pentagon,test,TRUE,NONE,40141
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_001.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50042
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_002.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50043
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_003.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50044
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_004.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50045
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_005.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50046
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_006.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50047
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_007.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50048
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_008.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50049
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_009.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50050
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_010.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50051
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_011.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50052
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_012.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50053
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_013.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50054
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_014.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50055
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_015.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50056
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_016.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50057
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_017.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50058
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_018.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50059
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_019.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50060
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_020.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50061
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_021.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50062
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_022.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50063
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_023.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50064
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_024.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50065
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_025.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50066
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_026.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50067
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_027.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50068
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_028.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50069
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_029.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50070
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_030.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50071
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_031.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50072
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_032.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50073
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_033.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50074
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_034.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50075
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_035.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50076
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_036.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50077
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_037.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50078
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_038.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50079
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_039.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50080
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_040.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50081
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_041.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50082
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_042.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50083
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_043.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50084
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_044.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50085
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_045.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50086
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_046.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50087
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_047.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50088
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_048.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50089
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_049.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50090
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_050.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50091
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_051.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50092
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_052.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50093
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_053.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50094
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_054.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50095
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_055.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50096
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_056.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50097
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_057.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50098
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_058.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50099
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_059.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50100
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_060.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50101
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_061.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50102
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_062.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50103
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_063.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50104
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_064.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50105
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_065.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50106
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_066.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50107
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_067.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50108
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_068.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50109
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_069.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50110
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_070.png,Vitamin B9 deficiency,hexagon,train,TRUE,NONE,50111
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_071.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50112
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_072.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50113
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_073.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50114
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_074.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50115
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_075.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50116
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_076.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50117
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_077.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50118
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_078.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50119
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_079.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50120
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_080.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50121
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_081.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50122
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_082.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50123
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_083.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50124
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_084.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50125
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_085.png,Vitamin B9 deficiency,hexagon,validation,TRUE,NONE,50126
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_086.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50127
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_087.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50128
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_088.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50129
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_089.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50130
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_090.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50131
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_091.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50132
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_092.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50133
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_093.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50134
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_094.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50135
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_095.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50136
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_096.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50137
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_097.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50138
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_098.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50139
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_099.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50140
+research/phase2b_synthetic/dataset/images/vitamin_b9_deficiency/phase2b_06_100.png,Vitamin B9 deficiency,hexagon,test,TRUE,NONE,50141
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_001.png,Vitamin C deficiency,star,train,TRUE,NONE,60042
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_002.png,Vitamin C deficiency,star,train,TRUE,NONE,60043
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_003.png,Vitamin C deficiency,star,train,TRUE,NONE,60044
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_004.png,Vitamin C deficiency,star,train,TRUE,NONE,60045
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_005.png,Vitamin C deficiency,star,train,TRUE,NONE,60046
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_006.png,Vitamin C deficiency,star,train,TRUE,NONE,60047
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_007.png,Vitamin C deficiency,star,train,TRUE,NONE,60048
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_008.png,Vitamin C deficiency,star,train,TRUE,NONE,60049
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_009.png,Vitamin C deficiency,star,train,TRUE,NONE,60050
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_010.png,Vitamin C deficiency,star,train,TRUE,NONE,60051
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_011.png,Vitamin C deficiency,star,train,TRUE,NONE,60052
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_012.png,Vitamin C deficiency,star,train,TRUE,NONE,60053
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_013.png,Vitamin C deficiency,star,train,TRUE,NONE,60054
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_014.png,Vitamin C deficiency,star,train,TRUE,NONE,60055
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_015.png,Vitamin C deficiency,star,train,TRUE,NONE,60056
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_016.png,Vitamin C deficiency,star,train,TRUE,NONE,60057
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_017.png,Vitamin C deficiency,star,train,TRUE,NONE,60058
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_018.png,Vitamin C deficiency,star,train,TRUE,NONE,60059
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_019.png,Vitamin C deficiency,star,train,TRUE,NONE,60060
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_020.png,Vitamin C deficiency,star,train,TRUE,NONE,60061
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_021.png,Vitamin C deficiency,star,train,TRUE,NONE,60062
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_022.png,Vitamin C deficiency,star,train,TRUE,NONE,60063
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_023.png,Vitamin C deficiency,star,train,TRUE,NONE,60064
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_024.png,Vitamin C deficiency,star,train,TRUE,NONE,60065
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_025.png,Vitamin C deficiency,star,train,TRUE,NONE,60066
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_026.png,Vitamin C deficiency,star,train,TRUE,NONE,60067
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_027.png,Vitamin C deficiency,star,train,TRUE,NONE,60068
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_028.png,Vitamin C deficiency,star,train,TRUE,NONE,60069
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_029.png,Vitamin C deficiency,star,train,TRUE,NONE,60070
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_030.png,Vitamin C deficiency,star,train,TRUE,NONE,60071
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_031.png,Vitamin C deficiency,star,train,TRUE,NONE,60072
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_032.png,Vitamin C deficiency,star,train,TRUE,NONE,60073
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_033.png,Vitamin C deficiency,star,train,TRUE,NONE,60074
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_034.png,Vitamin C deficiency,star,train,TRUE,NONE,60075
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_035.png,Vitamin C deficiency,star,train,TRUE,NONE,60076
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_036.png,Vitamin C deficiency,star,train,TRUE,NONE,60077
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_037.png,Vitamin C deficiency,star,train,TRUE,NONE,60078
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_038.png,Vitamin C deficiency,star,train,TRUE,NONE,60079
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_039.png,Vitamin C deficiency,star,train,TRUE,NONE,60080
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_040.png,Vitamin C deficiency,star,train,TRUE,NONE,60081
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_041.png,Vitamin C deficiency,star,train,TRUE,NONE,60082
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_042.png,Vitamin C deficiency,star,train,TRUE,NONE,60083
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_043.png,Vitamin C deficiency,star,train,TRUE,NONE,60084
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_044.png,Vitamin C deficiency,star,train,TRUE,NONE,60085
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_045.png,Vitamin C deficiency,star,train,TRUE,NONE,60086
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_046.png,Vitamin C deficiency,star,train,TRUE,NONE,60087
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_047.png,Vitamin C deficiency,star,train,TRUE,NONE,60088
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_048.png,Vitamin C deficiency,star,train,TRUE,NONE,60089
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_049.png,Vitamin C deficiency,star,train,TRUE,NONE,60090
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_050.png,Vitamin C deficiency,star,train,TRUE,NONE,60091
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_051.png,Vitamin C deficiency,star,train,TRUE,NONE,60092
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_052.png,Vitamin C deficiency,star,train,TRUE,NONE,60093
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_053.png,Vitamin C deficiency,star,train,TRUE,NONE,60094
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_054.png,Vitamin C deficiency,star,train,TRUE,NONE,60095
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_055.png,Vitamin C deficiency,star,train,TRUE,NONE,60096
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_056.png,Vitamin C deficiency,star,train,TRUE,NONE,60097
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_057.png,Vitamin C deficiency,star,train,TRUE,NONE,60098
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_058.png,Vitamin C deficiency,star,train,TRUE,NONE,60099
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_059.png,Vitamin C deficiency,star,train,TRUE,NONE,60100
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_060.png,Vitamin C deficiency,star,train,TRUE,NONE,60101
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_061.png,Vitamin C deficiency,star,train,TRUE,NONE,60102
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_062.png,Vitamin C deficiency,star,train,TRUE,NONE,60103
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_063.png,Vitamin C deficiency,star,train,TRUE,NONE,60104
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_064.png,Vitamin C deficiency,star,train,TRUE,NONE,60105
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_065.png,Vitamin C deficiency,star,train,TRUE,NONE,60106
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_066.png,Vitamin C deficiency,star,train,TRUE,NONE,60107
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_067.png,Vitamin C deficiency,star,train,TRUE,NONE,60108
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_068.png,Vitamin C deficiency,star,train,TRUE,NONE,60109
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_069.png,Vitamin C deficiency,star,train,TRUE,NONE,60110
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_070.png,Vitamin C deficiency,star,train,TRUE,NONE,60111
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_071.png,Vitamin C deficiency,star,validation,TRUE,NONE,60112
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_072.png,Vitamin C deficiency,star,validation,TRUE,NONE,60113
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_073.png,Vitamin C deficiency,star,validation,TRUE,NONE,60114
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_074.png,Vitamin C deficiency,star,validation,TRUE,NONE,60115
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_075.png,Vitamin C deficiency,star,validation,TRUE,NONE,60116
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_076.png,Vitamin C deficiency,star,validation,TRUE,NONE,60117
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_077.png,Vitamin C deficiency,star,validation,TRUE,NONE,60118
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_078.png,Vitamin C deficiency,star,validation,TRUE,NONE,60119
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_079.png,Vitamin C deficiency,star,validation,TRUE,NONE,60120
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_080.png,Vitamin C deficiency,star,validation,TRUE,NONE,60121
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_081.png,Vitamin C deficiency,star,validation,TRUE,NONE,60122
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_082.png,Vitamin C deficiency,star,validation,TRUE,NONE,60123
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_083.png,Vitamin C deficiency,star,validation,TRUE,NONE,60124
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_084.png,Vitamin C deficiency,star,validation,TRUE,NONE,60125
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_085.png,Vitamin C deficiency,star,validation,TRUE,NONE,60126
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_086.png,Vitamin C deficiency,star,test,TRUE,NONE,60127
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_087.png,Vitamin C deficiency,star,test,TRUE,NONE,60128
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_088.png,Vitamin C deficiency,star,test,TRUE,NONE,60129
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_089.png,Vitamin C deficiency,star,test,TRUE,NONE,60130
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_090.png,Vitamin C deficiency,star,test,TRUE,NONE,60131
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_091.png,Vitamin C deficiency,star,test,TRUE,NONE,60132
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_092.png,Vitamin C deficiency,star,test,TRUE,NONE,60133
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_093.png,Vitamin C deficiency,star,test,TRUE,NONE,60134
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_094.png,Vitamin C deficiency,star,test,TRUE,NONE,60135
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_095.png,Vitamin C deficiency,star,test,TRUE,NONE,60136
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_096.png,Vitamin C deficiency,star,test,TRUE,NONE,60137
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_097.png,Vitamin C deficiency,star,test,TRUE,NONE,60138
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_098.png,Vitamin C deficiency,star,test,TRUE,NONE,60139
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_099.png,Vitamin C deficiency,star,test,TRUE,NONE,60140
+research/phase2b_synthetic/dataset/images/vitamin_c_deficiency/phase2b_07_100.png,Vitamin C deficiency,star,test,TRUE,NONE,60141
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_001.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70042
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_002.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70043
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_003.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70044
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_004.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70045
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_005.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70046
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_006.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70047
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_007.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70048
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_008.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70049
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_009.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70050
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_010.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70051
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_011.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70052
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_012.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70053
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_013.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70054
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_014.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70055
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_015.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70056
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_016.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70057
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_017.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70058
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_018.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70059
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_019.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70060
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_020.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70061
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_021.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70062
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_022.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70063
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_023.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70064
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_024.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70065
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_025.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70066
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_026.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70067
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_027.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70068
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_028.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70069
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_029.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70070
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_030.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70071
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_031.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70072
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_032.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70073
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_033.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70074
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_034.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70075
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_035.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70076
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_036.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70077
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_037.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70078
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_038.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70079
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_039.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70080
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_040.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70081
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_041.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70082
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_042.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70083
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_043.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70084
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_044.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70085
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_045.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70086
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_046.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70087
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_047.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70088
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_048.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70089
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_049.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70090
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_050.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70091
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_051.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70092
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_052.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70093
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_053.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70094
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_054.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70095
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_055.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70096
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_056.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70097
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_057.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70098
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_058.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70099
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_059.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70100
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_060.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70101
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_061.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70102
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_062.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70103
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_063.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70104
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_064.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70105
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_065.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70106
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_066.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70107
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_067.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70108
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_068.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70109
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_069.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70110
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_070.png,Vitamin D deficiency,diagonal_cross,train,TRUE,NONE,70111
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_071.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70112
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_072.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70113
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_073.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70114
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_074.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70115
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_075.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70116
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_076.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70117
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_077.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70118
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_078.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70119
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_079.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70120
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_080.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70121
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_081.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70122
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_082.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70123
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_083.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70124
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_084.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70125
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_085.png,Vitamin D deficiency,diagonal_cross,validation,TRUE,NONE,70126
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_086.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70127
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_087.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70128
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_088.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70129
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_089.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70130
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_090.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70131
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_091.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70132
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_092.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70133
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_093.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70134
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_094.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70135
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_095.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70136
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_096.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70137
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_097.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70138
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_098.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70139
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_099.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70140
+research/phase2b_synthetic/dataset/images/vitamin_d_deficiency/phase2b_08_100.png,Vitamin D deficiency,diagonal_cross,test,TRUE,NONE,70141
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_001.png,Vitamin E deficiency,ring,train,TRUE,NONE,80042
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_002.png,Vitamin E deficiency,ring,train,TRUE,NONE,80043
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_003.png,Vitamin E deficiency,ring,train,TRUE,NONE,80044
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_004.png,Vitamin E deficiency,ring,train,TRUE,NONE,80045
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_005.png,Vitamin E deficiency,ring,train,TRUE,NONE,80046
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_006.png,Vitamin E deficiency,ring,train,TRUE,NONE,80047
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_007.png,Vitamin E deficiency,ring,train,TRUE,NONE,80048
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_008.png,Vitamin E deficiency,ring,train,TRUE,NONE,80049
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_009.png,Vitamin E deficiency,ring,train,TRUE,NONE,80050
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_010.png,Vitamin E deficiency,ring,train,TRUE,NONE,80051
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_011.png,Vitamin E deficiency,ring,train,TRUE,NONE,80052
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_012.png,Vitamin E deficiency,ring,train,TRUE,NONE,80053
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_013.png,Vitamin E deficiency,ring,train,TRUE,NONE,80054
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_014.png,Vitamin E deficiency,ring,train,TRUE,NONE,80055
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_015.png,Vitamin E deficiency,ring,train,TRUE,NONE,80056
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_016.png,Vitamin E deficiency,ring,train,TRUE,NONE,80057
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_017.png,Vitamin E deficiency,ring,train,TRUE,NONE,80058
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_018.png,Vitamin E deficiency,ring,train,TRUE,NONE,80059
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_019.png,Vitamin E deficiency,ring,train,TRUE,NONE,80060
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_020.png,Vitamin E deficiency,ring,train,TRUE,NONE,80061
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_021.png,Vitamin E deficiency,ring,train,TRUE,NONE,80062
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_022.png,Vitamin E deficiency,ring,train,TRUE,NONE,80063
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_023.png,Vitamin E deficiency,ring,train,TRUE,NONE,80064
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_024.png,Vitamin E deficiency,ring,train,TRUE,NONE,80065
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_025.png,Vitamin E deficiency,ring,train,TRUE,NONE,80066
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_026.png,Vitamin E deficiency,ring,train,TRUE,NONE,80067
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_027.png,Vitamin E deficiency,ring,train,TRUE,NONE,80068
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_028.png,Vitamin E deficiency,ring,train,TRUE,NONE,80069
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_029.png,Vitamin E deficiency,ring,train,TRUE,NONE,80070
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_030.png,Vitamin E deficiency,ring,train,TRUE,NONE,80071
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_031.png,Vitamin E deficiency,ring,train,TRUE,NONE,80072
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_032.png,Vitamin E deficiency,ring,train,TRUE,NONE,80073
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_033.png,Vitamin E deficiency,ring,train,TRUE,NONE,80074
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_034.png,Vitamin E deficiency,ring,train,TRUE,NONE,80075
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_035.png,Vitamin E deficiency,ring,train,TRUE,NONE,80076
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_036.png,Vitamin E deficiency,ring,train,TRUE,NONE,80077
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_037.png,Vitamin E deficiency,ring,train,TRUE,NONE,80078
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_038.png,Vitamin E deficiency,ring,train,TRUE,NONE,80079
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_039.png,Vitamin E deficiency,ring,train,TRUE,NONE,80080
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_040.png,Vitamin E deficiency,ring,train,TRUE,NONE,80081
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_041.png,Vitamin E deficiency,ring,train,TRUE,NONE,80082
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_042.png,Vitamin E deficiency,ring,train,TRUE,NONE,80083
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_043.png,Vitamin E deficiency,ring,train,TRUE,NONE,80084
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_044.png,Vitamin E deficiency,ring,train,TRUE,NONE,80085
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_045.png,Vitamin E deficiency,ring,train,TRUE,NONE,80086
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_046.png,Vitamin E deficiency,ring,train,TRUE,NONE,80087
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_047.png,Vitamin E deficiency,ring,train,TRUE,NONE,80088
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_048.png,Vitamin E deficiency,ring,train,TRUE,NONE,80089
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_049.png,Vitamin E deficiency,ring,train,TRUE,NONE,80090
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_050.png,Vitamin E deficiency,ring,train,TRUE,NONE,80091
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_051.png,Vitamin E deficiency,ring,train,TRUE,NONE,80092
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_052.png,Vitamin E deficiency,ring,train,TRUE,NONE,80093
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_053.png,Vitamin E deficiency,ring,train,TRUE,NONE,80094
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_054.png,Vitamin E deficiency,ring,train,TRUE,NONE,80095
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_055.png,Vitamin E deficiency,ring,train,TRUE,NONE,80096
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_056.png,Vitamin E deficiency,ring,train,TRUE,NONE,80097
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_057.png,Vitamin E deficiency,ring,train,TRUE,NONE,80098
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_058.png,Vitamin E deficiency,ring,train,TRUE,NONE,80099
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_059.png,Vitamin E deficiency,ring,train,TRUE,NONE,80100
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_060.png,Vitamin E deficiency,ring,train,TRUE,NONE,80101
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_061.png,Vitamin E deficiency,ring,train,TRUE,NONE,80102
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_062.png,Vitamin E deficiency,ring,train,TRUE,NONE,80103
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_063.png,Vitamin E deficiency,ring,train,TRUE,NONE,80104
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_064.png,Vitamin E deficiency,ring,train,TRUE,NONE,80105
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_065.png,Vitamin E deficiency,ring,train,TRUE,NONE,80106
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_066.png,Vitamin E deficiency,ring,train,TRUE,NONE,80107
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_067.png,Vitamin E deficiency,ring,train,TRUE,NONE,80108
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_068.png,Vitamin E deficiency,ring,train,TRUE,NONE,80109
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_069.png,Vitamin E deficiency,ring,train,TRUE,NONE,80110
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_070.png,Vitamin E deficiency,ring,train,TRUE,NONE,80111
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_071.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80112
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_072.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80113
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_073.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80114
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_074.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80115
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_075.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80116
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_076.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80117
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_077.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80118
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_078.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80119
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_079.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80120
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_080.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80121
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_081.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80122
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_082.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80123
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_083.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80124
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_084.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80125
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_085.png,Vitamin E deficiency,ring,validation,TRUE,NONE,80126
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_086.png,Vitamin E deficiency,ring,test,TRUE,NONE,80127
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_087.png,Vitamin E deficiency,ring,test,TRUE,NONE,80128
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_088.png,Vitamin E deficiency,ring,test,TRUE,NONE,80129
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_089.png,Vitamin E deficiency,ring,test,TRUE,NONE,80130
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_090.png,Vitamin E deficiency,ring,test,TRUE,NONE,80131
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_091.png,Vitamin E deficiency,ring,test,TRUE,NONE,80132
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_092.png,Vitamin E deficiency,ring,test,TRUE,NONE,80133
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_093.png,Vitamin E deficiency,ring,test,TRUE,NONE,80134
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_094.png,Vitamin E deficiency,ring,test,TRUE,NONE,80135
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_095.png,Vitamin E deficiency,ring,test,TRUE,NONE,80136
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_096.png,Vitamin E deficiency,ring,test,TRUE,NONE,80137
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_097.png,Vitamin E deficiency,ring,test,TRUE,NONE,80138
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_098.png,Vitamin E deficiency,ring,test,TRUE,NONE,80139
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_099.png,Vitamin E deficiency,ring,test,TRUE,NONE,80140
+research/phase2b_synthetic/dataset/images/vitamin_e_deficiency/phase2b_09_100.png,Vitamin E deficiency,ring,test,TRUE,NONE,80141
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_001.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90042
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_002.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90043
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_003.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90044
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_004.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90045
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_005.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90046
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_006.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90047
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_007.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90048
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_008.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90049
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_009.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90050
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_010.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90051
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_011.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90052
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_012.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90053
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_013.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90054
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_014.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90055
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_015.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90056
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_016.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90057
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_017.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90058
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_018.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90059
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_019.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90060
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_020.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90061
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_021.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90062
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_022.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90063
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_023.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90064
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_024.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90065
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_025.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90066
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_026.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90067
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_027.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90068
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_028.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90069
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_029.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90070
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_030.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90071
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_031.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90072
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_032.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90073
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_033.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90074
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_034.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90075
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_035.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90076
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_036.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90077
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_037.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90078
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_038.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90079
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_039.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90080
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_040.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90081
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_041.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90082
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_042.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90083
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_043.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90084
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_044.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90085
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_045.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90086
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_046.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90087
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_047.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90088
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_048.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90089
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_049.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90090
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_050.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90091
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_051.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90092
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_052.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90093
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_053.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90094
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_054.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90095
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_055.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90096
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_056.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90097
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_057.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90098
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_058.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90099
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_059.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90100
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_060.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90101
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_061.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90102
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_062.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90103
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_063.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90104
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_064.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90105
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_065.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90106
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_066.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90107
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_067.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90108
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_068.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90109
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_069.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90110
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_070.png,Vitamin K deficiency,ellipse,train,TRUE,NONE,90111
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_071.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90112
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_072.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90113
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_073.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90114
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_074.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90115
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_075.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90116
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_076.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90117
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_077.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90118
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_078.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90119
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_079.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90120
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_080.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90121
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_081.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90122
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_082.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90123
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_083.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90124
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_084.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90125
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_085.png,Vitamin K deficiency,ellipse,validation,TRUE,NONE,90126
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_086.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90127
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_087.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90128
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_088.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90129
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_089.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90130
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_090.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90131
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_091.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90132
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_092.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90133
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_093.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90134
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_094.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90135
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_095.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90136
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_096.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90137
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_097.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90138
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_098.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90139
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_099.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90140
+research/phase2b_synthetic/dataset/images/vitamin_k_deficiency/phase2b_10_100.png,Vitamin K deficiency,ellipse,test,TRUE,NONE,90141
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_001.png,Zinc deficiency,plus,train,TRUE,NONE,100042
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_002.png,Zinc deficiency,plus,train,TRUE,NONE,100043
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_003.png,Zinc deficiency,plus,train,TRUE,NONE,100044
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_004.png,Zinc deficiency,plus,train,TRUE,NONE,100045
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_005.png,Zinc deficiency,plus,train,TRUE,NONE,100046
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_006.png,Zinc deficiency,plus,train,TRUE,NONE,100047
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_007.png,Zinc deficiency,plus,train,TRUE,NONE,100048
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_008.png,Zinc deficiency,plus,train,TRUE,NONE,100049
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_009.png,Zinc deficiency,plus,train,TRUE,NONE,100050
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_010.png,Zinc deficiency,plus,train,TRUE,NONE,100051
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_011.png,Zinc deficiency,plus,train,TRUE,NONE,100052
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_012.png,Zinc deficiency,plus,train,TRUE,NONE,100053
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_013.png,Zinc deficiency,plus,train,TRUE,NONE,100054
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_014.png,Zinc deficiency,plus,train,TRUE,NONE,100055
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_015.png,Zinc deficiency,plus,train,TRUE,NONE,100056
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_016.png,Zinc deficiency,plus,train,TRUE,NONE,100057
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_017.png,Zinc deficiency,plus,train,TRUE,NONE,100058
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_018.png,Zinc deficiency,plus,train,TRUE,NONE,100059
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_019.png,Zinc deficiency,plus,train,TRUE,NONE,100060
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_020.png,Zinc deficiency,plus,train,TRUE,NONE,100061
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_021.png,Zinc deficiency,plus,train,TRUE,NONE,100062
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_022.png,Zinc deficiency,plus,train,TRUE,NONE,100063
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_023.png,Zinc deficiency,plus,train,TRUE,NONE,100064
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_024.png,Zinc deficiency,plus,train,TRUE,NONE,100065
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_025.png,Zinc deficiency,plus,train,TRUE,NONE,100066
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_026.png,Zinc deficiency,plus,train,TRUE,NONE,100067
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_027.png,Zinc deficiency,plus,train,TRUE,NONE,100068
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_028.png,Zinc deficiency,plus,train,TRUE,NONE,100069
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_029.png,Zinc deficiency,plus,train,TRUE,NONE,100070
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_030.png,Zinc deficiency,plus,train,TRUE,NONE,100071
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_031.png,Zinc deficiency,plus,train,TRUE,NONE,100072
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_032.png,Zinc deficiency,plus,train,TRUE,NONE,100073
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_033.png,Zinc deficiency,plus,train,TRUE,NONE,100074
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_034.png,Zinc deficiency,plus,train,TRUE,NONE,100075
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_035.png,Zinc deficiency,plus,train,TRUE,NONE,100076
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_036.png,Zinc deficiency,plus,train,TRUE,NONE,100077
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_037.png,Zinc deficiency,plus,train,TRUE,NONE,100078
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_038.png,Zinc deficiency,plus,train,TRUE,NONE,100079
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_039.png,Zinc deficiency,plus,train,TRUE,NONE,100080
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_040.png,Zinc deficiency,plus,train,TRUE,NONE,100081
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_041.png,Zinc deficiency,plus,train,TRUE,NONE,100082
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_042.png,Zinc deficiency,plus,train,TRUE,NONE,100083
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_043.png,Zinc deficiency,plus,train,TRUE,NONE,100084
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_044.png,Zinc deficiency,plus,train,TRUE,NONE,100085
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_045.png,Zinc deficiency,plus,train,TRUE,NONE,100086
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_046.png,Zinc deficiency,plus,train,TRUE,NONE,100087
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_047.png,Zinc deficiency,plus,train,TRUE,NONE,100088
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_048.png,Zinc deficiency,plus,train,TRUE,NONE,100089
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_049.png,Zinc deficiency,plus,train,TRUE,NONE,100090
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_050.png,Zinc deficiency,plus,train,TRUE,NONE,100091
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_051.png,Zinc deficiency,plus,train,TRUE,NONE,100092
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_052.png,Zinc deficiency,plus,train,TRUE,NONE,100093
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_053.png,Zinc deficiency,plus,train,TRUE,NONE,100094
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_054.png,Zinc deficiency,plus,train,TRUE,NONE,100095
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_055.png,Zinc deficiency,plus,train,TRUE,NONE,100096
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_056.png,Zinc deficiency,plus,train,TRUE,NONE,100097
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_057.png,Zinc deficiency,plus,train,TRUE,NONE,100098
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_058.png,Zinc deficiency,plus,train,TRUE,NONE,100099
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_059.png,Zinc deficiency,plus,train,TRUE,NONE,100100
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_060.png,Zinc deficiency,plus,train,TRUE,NONE,100101
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_061.png,Zinc deficiency,plus,train,TRUE,NONE,100102
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_062.png,Zinc deficiency,plus,train,TRUE,NONE,100103
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_063.png,Zinc deficiency,plus,train,TRUE,NONE,100104
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_064.png,Zinc deficiency,plus,train,TRUE,NONE,100105
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_065.png,Zinc deficiency,plus,train,TRUE,NONE,100106
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_066.png,Zinc deficiency,plus,train,TRUE,NONE,100107
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_067.png,Zinc deficiency,plus,train,TRUE,NONE,100108
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_068.png,Zinc deficiency,plus,train,TRUE,NONE,100109
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_069.png,Zinc deficiency,plus,train,TRUE,NONE,100110
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_070.png,Zinc deficiency,plus,train,TRUE,NONE,100111
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_071.png,Zinc deficiency,plus,validation,TRUE,NONE,100112
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_072.png,Zinc deficiency,plus,validation,TRUE,NONE,100113
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_073.png,Zinc deficiency,plus,validation,TRUE,NONE,100114
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_074.png,Zinc deficiency,plus,validation,TRUE,NONE,100115
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_075.png,Zinc deficiency,plus,validation,TRUE,NONE,100116
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_076.png,Zinc deficiency,plus,validation,TRUE,NONE,100117
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_077.png,Zinc deficiency,plus,validation,TRUE,NONE,100118
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_078.png,Zinc deficiency,plus,validation,TRUE,NONE,100119
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_079.png,Zinc deficiency,plus,validation,TRUE,NONE,100120
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_080.png,Zinc deficiency,plus,validation,TRUE,NONE,100121
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_081.png,Zinc deficiency,plus,validation,TRUE,NONE,100122
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_082.png,Zinc deficiency,plus,validation,TRUE,NONE,100123
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_083.png,Zinc deficiency,plus,validation,TRUE,NONE,100124
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_084.png,Zinc deficiency,plus,validation,TRUE,NONE,100125
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_085.png,Zinc deficiency,plus,validation,TRUE,NONE,100126
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_086.png,Zinc deficiency,plus,test,TRUE,NONE,100127
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_087.png,Zinc deficiency,plus,test,TRUE,NONE,100128
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_088.png,Zinc deficiency,plus,test,TRUE,NONE,100129
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_089.png,Zinc deficiency,plus,test,TRUE,NONE,100130
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_090.png,Zinc deficiency,plus,test,TRUE,NONE,100131
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_091.png,Zinc deficiency,plus,test,TRUE,NONE,100132
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_092.png,Zinc deficiency,plus,test,TRUE,NONE,100133
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_093.png,Zinc deficiency,plus,test,TRUE,NONE,100134
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_094.png,Zinc deficiency,plus,test,TRUE,NONE,100135
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_095.png,Zinc deficiency,plus,test,TRUE,NONE,100136
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_096.png,Zinc deficiency,plus,test,TRUE,NONE,100137
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_097.png,Zinc deficiency,plus,test,TRUE,NONE,100138
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_098.png,Zinc deficiency,plus,test,TRUE,NONE,100139
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_099.png,Zinc deficiency,plus,test,TRUE,NONE,100140
+research/phase2b_synthetic/dataset/images/zinc_deficiency/phase2b_11_100.png,Zinc deficiency,plus,test,TRUE,NONE,100141
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_001.png,Iron deficiency,chevron,train,TRUE,NONE,110042
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_002.png,Iron deficiency,chevron,train,TRUE,NONE,110043
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_003.png,Iron deficiency,chevron,train,TRUE,NONE,110044
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_004.png,Iron deficiency,chevron,train,TRUE,NONE,110045
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_005.png,Iron deficiency,chevron,train,TRUE,NONE,110046
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_006.png,Iron deficiency,chevron,train,TRUE,NONE,110047
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_007.png,Iron deficiency,chevron,train,TRUE,NONE,110048
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_008.png,Iron deficiency,chevron,train,TRUE,NONE,110049
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_009.png,Iron deficiency,chevron,train,TRUE,NONE,110050
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_010.png,Iron deficiency,chevron,train,TRUE,NONE,110051
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_011.png,Iron deficiency,chevron,train,TRUE,NONE,110052
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_012.png,Iron deficiency,chevron,train,TRUE,NONE,110053
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_013.png,Iron deficiency,chevron,train,TRUE,NONE,110054
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_014.png,Iron deficiency,chevron,train,TRUE,NONE,110055
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_015.png,Iron deficiency,chevron,train,TRUE,NONE,110056
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_016.png,Iron deficiency,chevron,train,TRUE,NONE,110057
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_017.png,Iron deficiency,chevron,train,TRUE,NONE,110058
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_018.png,Iron deficiency,chevron,train,TRUE,NONE,110059
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_019.png,Iron deficiency,chevron,train,TRUE,NONE,110060
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_020.png,Iron deficiency,chevron,train,TRUE,NONE,110061
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_021.png,Iron deficiency,chevron,train,TRUE,NONE,110062
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_022.png,Iron deficiency,chevron,train,TRUE,NONE,110063
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_023.png,Iron deficiency,chevron,train,TRUE,NONE,110064
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_024.png,Iron deficiency,chevron,train,TRUE,NONE,110065
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_025.png,Iron deficiency,chevron,train,TRUE,NONE,110066
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_026.png,Iron deficiency,chevron,train,TRUE,NONE,110067
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_027.png,Iron deficiency,chevron,train,TRUE,NONE,110068
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_028.png,Iron deficiency,chevron,train,TRUE,NONE,110069
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_029.png,Iron deficiency,chevron,train,TRUE,NONE,110070
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_030.png,Iron deficiency,chevron,train,TRUE,NONE,110071
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_031.png,Iron deficiency,chevron,train,TRUE,NONE,110072
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_032.png,Iron deficiency,chevron,train,TRUE,NONE,110073
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_033.png,Iron deficiency,chevron,train,TRUE,NONE,110074
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_034.png,Iron deficiency,chevron,train,TRUE,NONE,110075
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_035.png,Iron deficiency,chevron,train,TRUE,NONE,110076
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_036.png,Iron deficiency,chevron,train,TRUE,NONE,110077
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_037.png,Iron deficiency,chevron,train,TRUE,NONE,110078
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_038.png,Iron deficiency,chevron,train,TRUE,NONE,110079
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_039.png,Iron deficiency,chevron,train,TRUE,NONE,110080
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_040.png,Iron deficiency,chevron,train,TRUE,NONE,110081
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_041.png,Iron deficiency,chevron,train,TRUE,NONE,110082
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_042.png,Iron deficiency,chevron,train,TRUE,NONE,110083
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_043.png,Iron deficiency,chevron,train,TRUE,NONE,110084
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_044.png,Iron deficiency,chevron,train,TRUE,NONE,110085
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_045.png,Iron deficiency,chevron,train,TRUE,NONE,110086
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_046.png,Iron deficiency,chevron,train,TRUE,NONE,110087
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_047.png,Iron deficiency,chevron,train,TRUE,NONE,110088
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_048.png,Iron deficiency,chevron,train,TRUE,NONE,110089
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_049.png,Iron deficiency,chevron,train,TRUE,NONE,110090
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_050.png,Iron deficiency,chevron,train,TRUE,NONE,110091
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_051.png,Iron deficiency,chevron,train,TRUE,NONE,110092
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_052.png,Iron deficiency,chevron,train,TRUE,NONE,110093
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_053.png,Iron deficiency,chevron,train,TRUE,NONE,110094
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_054.png,Iron deficiency,chevron,train,TRUE,NONE,110095
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_055.png,Iron deficiency,chevron,train,TRUE,NONE,110096
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_056.png,Iron deficiency,chevron,train,TRUE,NONE,110097
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_057.png,Iron deficiency,chevron,train,TRUE,NONE,110098
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_058.png,Iron deficiency,chevron,train,TRUE,NONE,110099
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_059.png,Iron deficiency,chevron,train,TRUE,NONE,110100
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_060.png,Iron deficiency,chevron,train,TRUE,NONE,110101
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_061.png,Iron deficiency,chevron,train,TRUE,NONE,110102
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_062.png,Iron deficiency,chevron,train,TRUE,NONE,110103
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_063.png,Iron deficiency,chevron,train,TRUE,NONE,110104
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_064.png,Iron deficiency,chevron,train,TRUE,NONE,110105
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_065.png,Iron deficiency,chevron,train,TRUE,NONE,110106
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_066.png,Iron deficiency,chevron,train,TRUE,NONE,110107
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_067.png,Iron deficiency,chevron,train,TRUE,NONE,110108
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_068.png,Iron deficiency,chevron,train,TRUE,NONE,110109
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_069.png,Iron deficiency,chevron,train,TRUE,NONE,110110
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_070.png,Iron deficiency,chevron,train,TRUE,NONE,110111
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_071.png,Iron deficiency,chevron,validation,TRUE,NONE,110112
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_072.png,Iron deficiency,chevron,validation,TRUE,NONE,110113
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_073.png,Iron deficiency,chevron,validation,TRUE,NONE,110114
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_074.png,Iron deficiency,chevron,validation,TRUE,NONE,110115
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_075.png,Iron deficiency,chevron,validation,TRUE,NONE,110116
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_076.png,Iron deficiency,chevron,validation,TRUE,NONE,110117
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_077.png,Iron deficiency,chevron,validation,TRUE,NONE,110118
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_078.png,Iron deficiency,chevron,validation,TRUE,NONE,110119
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_079.png,Iron deficiency,chevron,validation,TRUE,NONE,110120
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_080.png,Iron deficiency,chevron,validation,TRUE,NONE,110121
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_081.png,Iron deficiency,chevron,validation,TRUE,NONE,110122
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_082.png,Iron deficiency,chevron,validation,TRUE,NONE,110123
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_083.png,Iron deficiency,chevron,validation,TRUE,NONE,110124
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_084.png,Iron deficiency,chevron,validation,TRUE,NONE,110125
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_085.png,Iron deficiency,chevron,validation,TRUE,NONE,110126
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_086.png,Iron deficiency,chevron,test,TRUE,NONE,110127
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_087.png,Iron deficiency,chevron,test,TRUE,NONE,110128
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_088.png,Iron deficiency,chevron,test,TRUE,NONE,110129
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_089.png,Iron deficiency,chevron,test,TRUE,NONE,110130
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_090.png,Iron deficiency,chevron,test,TRUE,NONE,110131
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_091.png,Iron deficiency,chevron,test,TRUE,NONE,110132
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_092.png,Iron deficiency,chevron,test,TRUE,NONE,110133
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_093.png,Iron deficiency,chevron,test,TRUE,NONE,110134
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_094.png,Iron deficiency,chevron,test,TRUE,NONE,110135
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_095.png,Iron deficiency,chevron,test,TRUE,NONE,110136
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_096.png,Iron deficiency,chevron,test,TRUE,NONE,110137
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_097.png,Iron deficiency,chevron,test,TRUE,NONE,110138
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_098.png,Iron deficiency,chevron,test,TRUE,NONE,110139
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_099.png,Iron deficiency,chevron,test,TRUE,NONE,110140
+research/phase2b_synthetic/dataset/images/iron_deficiency/phase2b_12_100.png,Iron deficiency,chevron,test,TRUE,NONE,110141
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_001.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120042
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_002.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120043
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_003.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120044
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_004.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120045
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_005.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120046
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_006.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120047
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_007.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120048
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_008.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120049
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_009.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120050
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_010.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120051
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_011.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120052
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_012.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120053
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_013.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120054
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_014.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120055
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_015.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120056
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_016.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120057
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_017.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120058
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_018.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120059
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_019.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120060
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_020.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120061
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_021.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120062
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_022.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120063
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_023.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120064
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_024.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120065
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_025.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120066
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_026.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120067
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_027.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120068
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_028.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120069
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_029.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120070
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_030.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120071
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_031.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120072
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_032.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120073
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_033.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120074
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_034.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120075
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_035.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120076
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_036.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120077
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_037.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120078
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_038.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120079
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_039.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120080
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_040.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120081
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_041.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120082
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_042.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120083
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_043.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120084
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_044.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120085
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_045.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120086
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_046.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120087
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_047.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120088
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_048.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120089
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_049.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120090
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_050.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120091
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_051.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120092
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_052.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120093
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_053.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120094
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_054.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120095
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_055.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120096
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_056.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120097
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_057.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120098
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_058.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120099
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_059.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120100
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_060.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120101
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_061.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120102
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_062.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120103
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_063.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120104
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_064.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120105
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_065.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120106
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_066.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120107
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_067.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120108
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_068.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120109
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_069.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120110
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_070.png,Biotin deficiency,trapezoid,train,TRUE,NONE,120111
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_071.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120112
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_072.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120113
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_073.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120114
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_074.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120115
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_075.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120116
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_076.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120117
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_077.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120118
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_078.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120119
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_079.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120120
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_080.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120121
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_081.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120122
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_082.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120123
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_083.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120124
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_084.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120125
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_085.png,Biotin deficiency,trapezoid,validation,TRUE,NONE,120126
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_086.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120127
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_087.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120128
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_088.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120129
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_089.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120130
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_090.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120131
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_091.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120132
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_092.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120133
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_093.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120134
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_094.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120135
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_095.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120136
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_096.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120137
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_097.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120138
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_098.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120139
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_099.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120140
+research/phase2b_synthetic/dataset/images/biotin_deficiency/phase2b_13_100.png,Biotin deficiency,trapezoid,test,TRUE,NONE,120141
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_001.png,Protein deficiency,octagon,train,TRUE,NONE,130042
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_002.png,Protein deficiency,octagon,train,TRUE,NONE,130043
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_003.png,Protein deficiency,octagon,train,TRUE,NONE,130044
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_004.png,Protein deficiency,octagon,train,TRUE,NONE,130045
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_005.png,Protein deficiency,octagon,train,TRUE,NONE,130046
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_006.png,Protein deficiency,octagon,train,TRUE,NONE,130047
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_007.png,Protein deficiency,octagon,train,TRUE,NONE,130048
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_008.png,Protein deficiency,octagon,train,TRUE,NONE,130049
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_009.png,Protein deficiency,octagon,train,TRUE,NONE,130050
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_010.png,Protein deficiency,octagon,train,TRUE,NONE,130051
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_011.png,Protein deficiency,octagon,train,TRUE,NONE,130052
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_012.png,Protein deficiency,octagon,train,TRUE,NONE,130053
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_013.png,Protein deficiency,octagon,train,TRUE,NONE,130054
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_014.png,Protein deficiency,octagon,train,TRUE,NONE,130055
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_015.png,Protein deficiency,octagon,train,TRUE,NONE,130056
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_016.png,Protein deficiency,octagon,train,TRUE,NONE,130057
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_017.png,Protein deficiency,octagon,train,TRUE,NONE,130058
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_018.png,Protein deficiency,octagon,train,TRUE,NONE,130059
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_019.png,Protein deficiency,octagon,train,TRUE,NONE,130060
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_020.png,Protein deficiency,octagon,train,TRUE,NONE,130061
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_021.png,Protein deficiency,octagon,train,TRUE,NONE,130062
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_022.png,Protein deficiency,octagon,train,TRUE,NONE,130063
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_023.png,Protein deficiency,octagon,train,TRUE,NONE,130064
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_024.png,Protein deficiency,octagon,train,TRUE,NONE,130065
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_025.png,Protein deficiency,octagon,train,TRUE,NONE,130066
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_026.png,Protein deficiency,octagon,train,TRUE,NONE,130067
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_027.png,Protein deficiency,octagon,train,TRUE,NONE,130068
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_028.png,Protein deficiency,octagon,train,TRUE,NONE,130069
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_029.png,Protein deficiency,octagon,train,TRUE,NONE,130070
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_030.png,Protein deficiency,octagon,train,TRUE,NONE,130071
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_031.png,Protein deficiency,octagon,train,TRUE,NONE,130072
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_032.png,Protein deficiency,octagon,train,TRUE,NONE,130073
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_033.png,Protein deficiency,octagon,train,TRUE,NONE,130074
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_034.png,Protein deficiency,octagon,train,TRUE,NONE,130075
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_035.png,Protein deficiency,octagon,train,TRUE,NONE,130076
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_036.png,Protein deficiency,octagon,train,TRUE,NONE,130077
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_037.png,Protein deficiency,octagon,train,TRUE,NONE,130078
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_038.png,Protein deficiency,octagon,train,TRUE,NONE,130079
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_039.png,Protein deficiency,octagon,train,TRUE,NONE,130080
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_040.png,Protein deficiency,octagon,train,TRUE,NONE,130081
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_041.png,Protein deficiency,octagon,train,TRUE,NONE,130082
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_042.png,Protein deficiency,octagon,train,TRUE,NONE,130083
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_043.png,Protein deficiency,octagon,train,TRUE,NONE,130084
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_044.png,Protein deficiency,octagon,train,TRUE,NONE,130085
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_045.png,Protein deficiency,octagon,train,TRUE,NONE,130086
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_046.png,Protein deficiency,octagon,train,TRUE,NONE,130087
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_047.png,Protein deficiency,octagon,train,TRUE,NONE,130088
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_048.png,Protein deficiency,octagon,train,TRUE,NONE,130089
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_049.png,Protein deficiency,octagon,train,TRUE,NONE,130090
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_050.png,Protein deficiency,octagon,train,TRUE,NONE,130091
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_051.png,Protein deficiency,octagon,train,TRUE,NONE,130092
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_052.png,Protein deficiency,octagon,train,TRUE,NONE,130093
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_053.png,Protein deficiency,octagon,train,TRUE,NONE,130094
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_054.png,Protein deficiency,octagon,train,TRUE,NONE,130095
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_055.png,Protein deficiency,octagon,train,TRUE,NONE,130096
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_056.png,Protein deficiency,octagon,train,TRUE,NONE,130097
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_057.png,Protein deficiency,octagon,train,TRUE,NONE,130098
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_058.png,Protein deficiency,octagon,train,TRUE,NONE,130099
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_059.png,Protein deficiency,octagon,train,TRUE,NONE,130100
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_060.png,Protein deficiency,octagon,train,TRUE,NONE,130101
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_061.png,Protein deficiency,octagon,train,TRUE,NONE,130102
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_062.png,Protein deficiency,octagon,train,TRUE,NONE,130103
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_063.png,Protein deficiency,octagon,train,TRUE,NONE,130104
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_064.png,Protein deficiency,octagon,train,TRUE,NONE,130105
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_065.png,Protein deficiency,octagon,train,TRUE,NONE,130106
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_066.png,Protein deficiency,octagon,train,TRUE,NONE,130107
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_067.png,Protein deficiency,octagon,train,TRUE,NONE,130108
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_068.png,Protein deficiency,octagon,train,TRUE,NONE,130109
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_069.png,Protein deficiency,octagon,train,TRUE,NONE,130110
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_070.png,Protein deficiency,octagon,train,TRUE,NONE,130111
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_071.png,Protein deficiency,octagon,validation,TRUE,NONE,130112
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_072.png,Protein deficiency,octagon,validation,TRUE,NONE,130113
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_073.png,Protein deficiency,octagon,validation,TRUE,NONE,130114
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_074.png,Protein deficiency,octagon,validation,TRUE,NONE,130115
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_075.png,Protein deficiency,octagon,validation,TRUE,NONE,130116
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_076.png,Protein deficiency,octagon,validation,TRUE,NONE,130117
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_077.png,Protein deficiency,octagon,validation,TRUE,NONE,130118
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_078.png,Protein deficiency,octagon,validation,TRUE,NONE,130119
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_079.png,Protein deficiency,octagon,validation,TRUE,NONE,130120
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_080.png,Protein deficiency,octagon,validation,TRUE,NONE,130121
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_081.png,Protein deficiency,octagon,validation,TRUE,NONE,130122
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_082.png,Protein deficiency,octagon,validation,TRUE,NONE,130123
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_083.png,Protein deficiency,octagon,validation,TRUE,NONE,130124
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_084.png,Protein deficiency,octagon,validation,TRUE,NONE,130125
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_085.png,Protein deficiency,octagon,validation,TRUE,NONE,130126
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_086.png,Protein deficiency,octagon,test,TRUE,NONE,130127
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_087.png,Protein deficiency,octagon,test,TRUE,NONE,130128
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_088.png,Protein deficiency,octagon,test,TRUE,NONE,130129
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_089.png,Protein deficiency,octagon,test,TRUE,NONE,130130
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_090.png,Protein deficiency,octagon,test,TRUE,NONE,130131
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_091.png,Protein deficiency,octagon,test,TRUE,NONE,130132
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_092.png,Protein deficiency,octagon,test,TRUE,NONE,130133
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_093.png,Protein deficiency,octagon,test,TRUE,NONE,130134
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_094.png,Protein deficiency,octagon,test,TRUE,NONE,130135
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_095.png,Protein deficiency,octagon,test,TRUE,NONE,130136
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_096.png,Protein deficiency,octagon,test,TRUE,NONE,130137
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_097.png,Protein deficiency,octagon,test,TRUE,NONE,130138
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_098.png,Protein deficiency,octagon,test,TRUE,NONE,130139
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_099.png,Protein deficiency,octagon,test,TRUE,NONE,130140
+research/phase2b_synthetic/dataset/images/protein_deficiency/phase2b_14_100.png,Protein deficiency,octagon,test,TRUE,NONE,130141
