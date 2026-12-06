@@ -272,11 +272,55 @@
         </section>
     {% endfor %}
 {% else %}
-    <section class="feature-card">
-        <p>No reference assets have been registered.</p>
+    <section class="feature-card reference-empty-state">
+        <p class="eyebrow">REFERENCE EVIDENCE WORKFLOW</p>
+        <h2>No reference assets have been registered yet</h2>
         <p>
-            Imports remain dry-run by default; records enter this queue only
-            after an explicit import manifest and operator action.
+            The evidence-document controls are attached to individual reference
+            assets. They appear here after an asset has been registered through
+            the approved, explicit reference-import workflow.
+        </p>
+        <div class="notice" role="note">
+            <strong>Why there are no upload buttons yet</strong>
+            <p>
+                An evidence document must be linked to a specific asset and one
+                evidence domain. Because this queue is empty, there is no asset
+                to attach a document to. This page will show the upload,
+                preview, download, replace, and delete controls on each asset
+                card when an asset is registered.
+            </p>
+        </div>
+        <h3>Four evidence documents required per asset</h3>
+        <div class="feature-grid">
+            <article class="feature-card">
+                <h3>1. Licence</h3>
+                <p>Document the source licence and its permitted scope.</p>
+            </article>
+            <article class="feature-card">
+                <h3>2. Rights</h3>
+                <p>Provide evidence of permission or other applicable usage rights.</p>
+            </article>
+            <article class="feature-card">
+                <h3>3. Provenance</h3>
+                <p>Record where the image came from and how its origin was established.</p>
+            </article>
+            <article class="feature-card">
+                <h3>4. Body area</h3>
+                <p>Provide image-specific support for Skin, Eyes, Tongue, Lips, or Nails.</p>
+            </article>
+        </div>
+        <h3>What happens after an asset is registered?</h3>
+        <ol>
+            <li>Open the asset card in this review queue.</li>
+            <li>Attach the supporting file separately for each evidence domain.</li>
+            <li>Inspect each document and record an explicit decision with a rationale.</li>
+            <li>Complete the separate reference-only review. Uploading files never verifies evidence automatically.</li>
+        </ol>
+        <p>
+            <strong>Import safeguard:</strong> imports remain dry-run by default.
+            Do not import unreviewed source material just to make upload controls
+            appear. Register an asset only after its source and rights have been
+            independently assessed and the explicit import process is appropriate.
         </p>
     </section>
 {% endif %}
