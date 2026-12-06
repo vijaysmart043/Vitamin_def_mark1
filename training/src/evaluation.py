@@ -83,19 +83,25 @@ def measure_inference_time(model, sample_batch, warmup_runs=3, runs=10):
     if runs < 1 or warmup_runs < 0:
         raise ValueError("Invalid timing configuration.")
 
+    def synchronize(output):
+        if isinstance(output, dict):
+            for value in output.values():
+                synchronize(value)
+        elif isinstance(output, (tuple, list)):
+            for value in output:
+                synchronize(value)
+        elif hasattr(output, "numpy"):
+            output.numpy()
+
     for _ in range(warmup_runs):
-        model(sample_batch, training=False)
+        synchronize(model(sample_batch, training=False))
 
     timings = []
 
     for _ in range(runs):
         start = time.perf_counter()
-        model(sample_batch, training=False)
-
-        # Synchronize TensorFlow execution when available.
-        if hasattr(model, "predict"):
-            pass
-
+        output = model(sample_batch, training=False)
+        synchronize(output)
         timings.append(time.perf_counter() - start)
 
     average = float(np.mean(timings))

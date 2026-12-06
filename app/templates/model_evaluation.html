@@ -305,13 +305,154 @@
 {% endif %}
 
 
+<!-- AUTHORIZED NON-SYNTHETIC RESEARCH EVALUATIONS -->
+
+<section class="page-heading">
+    <p class="eyebrow">AUTHORIZED RESEARCH EVALUATIONS</p>
+    <h2>Non-synthetic model evaluation reports</h2>
+    <p>
+        Reports appear here only when their training authorization,
+        class mapping, preprocessing version, and evaluation metadata
+        pass validation.
+    </p>
+    <p>
+        Displaying a report does not mean the model is ready or approved
+        for inference. Model readiness is checked separately.
+    </p>
+</section>
+
+{% if research_evaluations %}
+    {% for result in research_evaluations %}
+        <section class="feature-card research-evaluation-card">
+            <h3>{{ result.model_name }} — {{ result.model_version }}</h3>
+            <p>
+                <strong>Research status:</strong>
+                Authorized evaluation report; not clinically validated.
+                Display does not imply inference readiness.
+            </p>
+            <p><strong>Architecture:</strong> {{ result.architecture }}</p>
+            <p>
+                <strong>Model SHA-256:</strong>
+                <code>{{ result.model_sha256 }}</code>
+            </p>
+            <p>
+                <strong>Preprocessing:</strong>
+                {{ result.preprocessing_version }}
+            </p>
+            <p>
+                <strong>Dataset manifest SHA-256:</strong>
+                <code>{{ result.dataset_manifest_sha256 }}</code>
+            </p>
+            <p><strong>Dataset manifest:</strong> {{ result.dataset_version }}</p>
+            <p>
+                <strong>Split identity SHA-256:</strong>
+                <code>{{ result.split_identity }}</code>
+            </p>
+            <p><strong>Evaluation test samples:</strong> {{ result.test_samples }}</p>
+            <p><strong>Training seed:</strong> {{ result.training_seed }}</p>
+            <p>
+                <strong>Training configuration:</strong>
+                batch size {{ result.training_config.batch_size }},
+                requested epochs {{ result.training_config.epochs_requested }}
+            </p>
+
+            <div class="card-grid research-metric-grid">
+                <article class="feature-card">
+                    <h4>Accuracy</h4>
+                    <p>{{ "%.4f"|format(result.metrics.accuracy) }}</p>
+                </article>
+                <article class="feature-card">
+                    <h4>Macro precision</h4>
+                    <p>{{ "%.4f"|format(result.metrics.precision_macro) }}</p>
+                </article>
+                <article class="feature-card">
+                    <h4>Macro recall</h4>
+                    <p>{{ "%.4f"|format(result.metrics.recall_macro) }}</p>
+                </article>
+                <article class="feature-card">
+                    <h4>Macro F1-score</h4>
+                    <p>{{ "%.4f"|format(result.metrics.f1_macro) }}</p>
+                </article>
+            </div>
+
+            <details>
+                <summary>Per-class evaluation metrics</summary>
+                <div class="evaluation-table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col">Class</th>
+                                <th scope="col">Precision</th>
+                                <th scope="col">Recall</th>
+                                <th scope="col">F1-score</th>
+                                <th scope="col">Support</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for label in result.class_labels %}
+                                <tr>
+                                    <th scope="row">{{ label }}</th>
+                                    <td>{{ "%.4f"|format(result.per_class_metrics[label].precision) }}</td>
+                                    <td>{{ "%.4f"|format(result.per_class_metrics[label].recall) }}</td>
+                                    <td>{{ "%.4f"|format(result.per_class_metrics[label]["f1-score"]) }}</td>
+                                    <td>{{ result.per_class_metrics[label].support }}</td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+
+            <details>
+                <summary>Confusion matrix (rows: actual; columns: predicted)</summary>
+                <div class="evaluation-table-wrap">
+                    <table class="evaluation-confusion-matrix">
+                        <thead>
+                            <tr>
+                                <th scope="col">Actual \ Predicted</th>
+                                {% for label in result.class_labels %}
+                                    <th scope="col">{{ label }}</th>
+                                {% endfor %}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for row_index in range(result.class_labels|length) %}
+                                <tr>
+                                    <th scope="row">{{ result.class_labels[row_index] }}</th>
+                                    {% for column_index in range(result.class_labels|length) %}
+                                        <td>{{ result.confusion_matrix[row_index][column_index] }}</td>
+                                    {% endfor %}
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+        </section>
+    {% endfor %}
+{% else %}
+    <article class="feature-card">
+        <h3>No authorized non-synthetic evaluation reports are available</h3>
+        <p>
+            This does not indicate zero performance. No eligible,
+            completed report is currently available to display.
+            Synthetic reports below remain separate and are not evidence
+            of real-world medical performance.
+        </p>
+    </article>
+{% endif %}
+
+
 <!-- DATABASE EVALUATION RECORDS -->
 
 {% if evaluation %}
 
 <section class="page-heading">
-    <h2>Database Evaluation Records</h2>
-    <p>Separate records from the synthetic technical experiments.</p>
+    <h2>Legacy database evaluation record</h2>
+    <p>
+        This pre-existing record is shown separately. Its source type and
+        provenance are not inferred from the stored metric values.
+    </p>
 </section>
 
 <section class="card-grid">
@@ -404,8 +545,8 @@
 
     <p>
         No clinically validated prediction model is currently
-        installed in this application. Predictions remain disabled
-        until an appropriately validated model and dataset are available.
+        approved for this application. Any research model output remains
+        experimental and is not a diagnosis.
     </p>
 </section>
 

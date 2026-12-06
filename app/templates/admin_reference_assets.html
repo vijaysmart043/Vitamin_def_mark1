@@ -1,0 +1,293 @@
+{% extends "base.html" %}
+
+{% block title %}Reference Library Review | VitaScan AI{% endblock %}
+
+{% block content %}
+<section class="page-heading">
+    <p class="eyebrow">ADMIN-ONLY RESEARCH GOVERNANCE</p>
+    <h1>Reference Library Review</h1>
+    <p>
+        Review rights evidence, image integrity, and explicit body-area
+        metadata. This workflow never grants training approval or establishes
+        clinical validity.
+    </p>
+</section>
+
+{% if assets %}
+    {% for asset in assets %}
+        <section class="feature-card">
+            <h2>Reference asset {{ asset.id }}</h2>
+            <dl class="analysis-status-list">
+                <div>
+                    <dt>Reference search status</dt>
+                    <dd>{{ asset.reference_search_status }}</dd>
+                </div>
+                <div>
+                    <dt>Source</dt>
+                    <dd>{{ asset.source_name or "Not recorded" }}</dd>
+                </div>
+                <div>
+                    <dt>Source identifier</dt>
+                    <dd>{{ asset.source_identifier or "Not recorded" }}</dd>
+                </div>
+                <div>
+                    <dt>Source URL</dt>
+                    <dd>{{ asset.source_url or "Not recorded" }}</dd>
+                </div>
+                <div>
+                    <dt>Original source path</dt>
+                    <dd><code>{{ asset.original_source_path or "Not recorded" }}</code></dd>
+                </div>
+                <div>
+                    <dt>Unverified source label</dt>
+                    <dd>{{ asset.source_label_unverified or "Not recorded" }}</dd>
+                </div>
+                <div>
+                    <dt>SHA-256</dt>
+                    <dd><code>{{ asset.sha256 }}</code></dd>
+                </div>
+                <div>
+                    <dt>Filename extension / detected format</dt>
+                    <dd>{{ asset.filename_extension or "Unknown" }} / {{ asset.detected_format or "Unknown" }}</dd>
+                </div>
+                <div>
+                    <dt>Current body area</dt>
+                    <dd>{{ body_area_labels.get(asset.body_area, "Not assigned") }}</dd>
+                </div>
+                <div>
+                    <dt>Licence / rights evidence</dt>
+                    <dd>{{ asset.licence or "Not recorded" }} / {{ asset.rights_evidence_reference or "Not recorded" }}</dd>
+                </div>
+                <div>
+                    <dt>Exclusion reason</dt>
+                    <dd>{{ asset.exclusion_reason or "None recorded" }}</dd>
+                </div>
+            </dl>
+            <p>
+                <strong>Import provenance:</strong>
+                <code>{{ asset.provenance_json or "Not recorded" }}</code>
+            </p>
+
+            <h3>Evidence verification history</h3>
+            <ul>
+                {% for evidence_type in evidence_types %}
+                    {% set evidence_review = evidence_reviews_by_asset.get(asset.id, {}).get(evidence_type) %}
+                    <li>
+                        <strong>{{ evidence_labels[evidence_type] }}:</strong>
+                        {% if evidence_review %}
+                            {{ evidence_review.decision }} ·
+                            {{ evidence_review.reviewer.username }} ·
+                            {{ evidence_review.reviewed_at }} ·
+                            {{ evidence_review.rationale }}
+                        {% else %}
+                            No verified review recorded.
+                        {% endif %}
+                    </li>
+                {% endfor %}
+            </ul>
+
+            <h3>Evidence documents</h3>
+            {% for evidence_type in evidence_types %}
+                {% set documents = evidence_documents_by_asset.get(asset.id, {}).get(evidence_type, []) %}
+                <section class="reference-evidence-documents">
+                    <h4>{{ evidence_labels[evidence_type] }}</h4>
+                    {% if documents %}
+                        <ul>
+                            {% for document in documents %}
+                                <li>
+                                    {% if document.is_active %}
+                                        <a
+                                            href="{{ url_for('reference_library.download_reference_evidence_document', asset_id=asset.id, document_id=document.id) }}"
+                                        >
+                                            Download {{ document.original_filename }}
+                                        </a>
+                                        ·
+                                        <a
+                                            href="{{ url_for('reference_library.download_reference_evidence_document', asset_id=asset.id, document_id=document.id, preview=1) }}"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+                                            Preview
+                                        </a>
+                                        · {{ document.detected_content_type }}
+                                        · {{ document.file_size }} bytes
+                                        · SHA-256 <code>{{ document.sha256 }}</code>
+                                        · uploaded by {{ document.uploader.username }}
+                                        at {{ document.uploaded_at }}
+                                        <form
+                                            method="POST"
+                                            action="{{ url_for('reference_library.delete_reference_evidence_document', asset_id=asset.id, document_id=document.id) }}"
+                                        >
+                                            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                            <button type="submit" class="secondary-button">
+                                                Delete evidence document
+                                            </button>
+                                        </form>
+                                    {% else %}
+                                        {{ document.original_filename }} · {{ document.deactivation_reason }}
+                                        · SHA-256 <code>{{ document.sha256 }}</code>
+                                    {% endif %}
+                                </li>
+                            {% endfor %}
+                        </ul>
+                    {% else %}
+                        <p>No evidence document attached.</p>
+                    {% endif %}
+                    <form
+                        method="POST"
+                        enctype="multipart/form-data"
+                        action="{{ url_for('reference_library.upload_reference_evidence_document', asset_id=asset.id, evidence_type=evidence_type) }}"
+                    >
+                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                        <label for="evidence-document-{{ asset.id }}-{{ evidence_type }}">
+                            Upload or replace {{ evidence_labels[evidence_type]|lower }} evidence
+                        </label>
+                        <input
+                            id="evidence-document-{{ asset.id }}-{{ evidence_type }}"
+                            type="file"
+                            name="evidence_document"
+                            accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png"
+                            required
+                        >
+                        <button type="submit" class="secondary-button">
+                            Attach document
+                        </button>
+                    </form>
+                </section>
+            {% endfor %}
+
+            {% if asset.stored_image_path %}
+                <div class="analysis-image-panel">
+                    <img
+                        src="{{ url_for('reference_library.reference_asset_admin_image', asset_id=asset.id) }}"
+                        alt="Private reference asset under administrative review"
+                        loading="lazy"
+                    >
+                </div>
+            {% endif %}
+
+            <form
+                method="POST"
+                action="{{ url_for('reference_library.review_reference_asset', asset_id=asset.id) }}"
+                class="reference-review-form"
+            >
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                <div class="form-group">
+                    <label for="decision-{{ asset.id }}">Review decision</label>
+                    <select id="decision-{{ asset.id }}" name="decision" required>
+                        <option value="PENDING_REFERENCE_REVIEW">Pending review</option>
+                        <option value="REFERENCE_ELIGIBLE">Eligible for visual search</option>
+                        <option value="REFERENCE_REJECTED">Rejected</option>
+                        <option value="REFERENCE_EXCLUDED">Excluded</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="body-area-{{ asset.id }}">Explicit body area</label>
+                    <select id="body-area-{{ asset.id }}" name="body_area" required>
+                        <option value="">Select a body area</option>
+                        {% for area, label in body_area_labels.items() %}
+                            <option
+                                value="{{ area }}"
+                                {% if asset.body_area == area %}selected{% endif %}
+                            >
+                                {{ label }}
+                            </option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="licence-{{ asset.id }}">Reviewed licence</label>
+                    <input
+                        id="licence-{{ asset.id }}"
+                        name="licence"
+                        maxlength="150"
+                        value="{{ asset.licence or '' }}"
+                    >
+                </div>
+                <div class="form-group">
+                    <label for="rights-{{ asset.id }}">Rights evidence reference</label>
+                    <input
+                        id="rights-{{ asset.id }}"
+                        name="rights_evidence_reference"
+                        maxlength="500"
+                        value="{{ asset.rights_evidence_reference or '' }}"
+                    >
+                </div>
+                {% for evidence_type in evidence_types %}
+                    {% set field_names = evidence_form_fields[evidence_type] %}
+                    <fieldset class="form-group">
+                        <legend>{{ evidence_labels[evidence_type] }} review</legend>
+                        <label for="{{ field_names[0] }}-{{ asset.id }}">Decision</label>
+                        <select
+                            id="{{ field_names[0] }}-{{ asset.id }}"
+                            name="{{ field_names[0] }}"
+                        >
+                            <option value="{{ evidence_unreviewed }}">Not reviewed</option>
+                            <option value="VERIFIED">Verified by this admin</option>
+                            <option value="REJECTED">Rejected</option>
+                        </select>
+                        <label for="{{ field_names[1] }}-{{ asset.id }}">Decision rationale</label>
+                        <textarea
+                            id="{{ field_names[1] }}-{{ asset.id }}"
+                            name="{{ field_names[1] }}"
+                            maxlength="1000"
+                        ></textarea>
+                    </fieldset>
+                {% endfor %}
+                <div class="form-group">
+                    <label for="reason-{{ asset.id }}">Review reason</label>
+                    <textarea id="reason-{{ asset.id }}" name="reason" maxlength="1000" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="reference_only_confirmation"
+                            value="yes"
+                        >
+                        I confirm this is a visual reference only; it is not
+                        clinically validated and cannot be used for training.
+                        This checkbox does not verify licence, rights,
+                        provenance, or body-area evidence.
+                    </label>
+                </div>
+                <button type="submit" class="primary-button">Save review</button>
+            </form>
+
+            <h3>Review history</h3>
+            {% set history = reviews_by_asset.get(asset.id, []) %}
+            {% if history %}
+                <ul>
+                    {% for review in history %}
+                        <li>
+                            {{ review.reviewed_at }} ·
+                            {{ review.previous_status }} → {{ review.new_status }} ·
+                            {{ review.reason }}
+                        </li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <p>No review actions recorded.</p>
+            {% endif %}
+        </section>
+    {% endfor %}
+{% else %}
+    <section class="feature-card">
+        <p>No reference assets have been registered.</p>
+        <p>
+            Imports remain dry-run by default; records enter this queue only
+            after an explicit import manifest and operator action.
+        </p>
+    </section>
+{% endif %}
+
+<section class="notice">
+    <strong>Research-only safeguard</strong>
+    <p>
+        Eligibility permits visual similarity search only. Folder labels remain
+        unverified source labels; similarity does not establish a diagnosis or
+        shared deficiency. Training approval remains a separate, unavailable
+        governance process.
+    </p>
+</section>
+{% endblock %}

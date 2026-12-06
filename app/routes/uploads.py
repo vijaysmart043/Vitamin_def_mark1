@@ -3,16 +3,23 @@ import warnings
 from pathlib import Path
 
 from flask import (
-    Blueprint, current_app, render_template, request,
-    redirect, url_for, flash, g, send_from_directory
+    Blueprint,
+    current_app,
+    render_template,
+    request,
+    redirect,
+    url_for,
+    flash,
+    g,
+    send_from_directory,
 )
 from PIL import Image, UnidentifiedImageError
-
 from sqlalchemy.exc import SQLAlchemyError
 
 from app.extensions import db
 from app.models import UploadRecord
 from app.auth_helpers import login_required
+from app.services.body_areas import BODY_AREA_LABELS
 
 uploads_bp = Blueprint("uploads", __name__)
 
@@ -21,15 +28,44 @@ MAX_FILE_BYTES = 10 * 1024 * 1024
 MAX_IMAGE_PIXELS = 20_000_000
 
 
+def _upload_redirect(destination="upload", upload_id=None):
+    """Redirect only to one of the application's known upload destinations."""
+    if destination == "prediction":
+        if upload_id is not None:
+            return redirect(
+                url_for("predictions.prediction", upload_id=upload_id)
+            )
+        return redirect(url_for("predictions.prediction"))
+    if destination == "analysis" and upload_id is not None:
+        return redirect(
+            url_for(
+                "image_analysis.analysis_page",
+                upload_id=upload_id,
+            )
+        )
+
+    return redirect(url_for("uploads.upload"))
+
+
 @uploads_bp.route("/upload", methods=["GET", "POST"])
 @login_required
 def upload():
     if request.method == "POST":
+        # Accept only this fixed destination flag; never accept an arbitrary URL.
+        destination = request.form.get("return_to", "")
+        if destination not in {"prediction", "analysis"}:
+            destination = "upload"
+        body_area = request.form.get("body_area", "").strip()
+
+        if body_area and body_area not in BODY_AREA_LABELS:
+            flash("Please select a valid body area.", "danger")
+            return _upload_redirect(destination)
+
         image_file = request.files.get("image")
 
         if image_file is None or not image_file.filename:
             flash("Please select an image file.", "danger")
-            return redirect(url_for("uploads.upload"))
+            return _upload_redirect(destination)
 
         image_file.stream.seek(0, 2)
         file_size = image_file.stream.tell()
@@ -37,15 +73,18 @@ def upload():
 
         if file_size == 0:
             flash("The selected file is empty.", "danger")
-            return redirect(url_for("uploads.upload"))
+            return _upload_redirect(destination)
 
         if file_size > MAX_FILE_BYTES:
             flash("Image must be 10 MB or smaller.", "danger")
-            return redirect(url_for("uploads.upload"))
+            return _upload_redirect(destination)
 
         try:
             with warnings.catch_warnings():
-                warnings.simplefilter("error", Image.DecompressionBombWarning)
+                warnings.simplefilter(
+                    "error",
+                    Image.DecompressionBombWarning
+                )
 
                 image = Image.open(image_file.stream)
                 detected_format = image.format
@@ -65,18 +104,24 @@ def upload():
                 image.load()
 
             if detected_format not in ALLOWED_FORMATS:
-                flash("Only genuine JPEG and PNG images are accepted.", "danger")
-                return redirect(url_for("uploads.upload"))
+                flash(
+                    "Only genuine JPEG and PNG images are accepted.",
+                    "danger"
+                )
+                return _upload_redirect(destination)
 
         except (
             UnidentifiedImageError,
             OSError,
             ValueError,
             Image.DecompressionBombError,
-            Image.DecompressionBombWarning
+            Image.DecompressionBombWarning,
         ):
-            flash("The file is not a valid or supported image.", "danger")
-            return redirect(url_for("uploads.upload"))
+            flash(
+                "The file is not a valid or supported image.",
+                "danger"
+            )
+            return _upload_redirect(destination)
 
         extension = ALLOWED_FORMATS[detected_format]
         stored_filename = f"{uuid.uuid4().hex}.{extension}"
@@ -92,7 +137,8 @@ def upload():
             stored_filename=stored_filename,
             file_size=file_size,
             image_format=detected_format,
-            review_status="PENDING_REVIEW"
+            review_status="PENDING_REVIEW",
+            body_area=body_area or None,
         )
 
         try:
@@ -109,11 +155,18 @@ def upload():
                 destination.unlink()
 
             current_app.logger.exception("Image upload failed.")
-            flash("The image could not be saved. Please try again.", "danger")
-            return redirect(url_for("uploads.upload"))
+            flash(
+                "The image could not be saved. Please try again.",
+                "danger"
+            )
+            return _upload_redirect(destination)
 
-        flash("Image uploaded successfully. It is pending review.", "success")
-        return redirect(url_for("uploads.upload"))
+        flash(
+            "Image uploaded successfully. It is pending review.",
+            "success"
+        )
+
+        return _upload_redirect(destination, upload_id=record.id)
 
     upload_records = (
         UploadRecord.query
@@ -122,7 +175,11 @@ def upload():
         .all()
     )
 
-    return render_template("upload.html", uploads=upload_records)
+    return render_template(
+        "upload.html",
+        uploads=upload_records,
+        body_area_labels=BODY_AREA_LABELS,
+    )
 
 
 @uploads_bp.get("/uploads/<int:upload_id>/image")
@@ -147,19 +204,26 @@ def delete_upload(upload_id):
         user_id=g.user.id
     ).first_or_404()
 
-    upload_folder = Path(current_app.config["UPLOAD_FOLDER"]).resolve()
+    upload_folder = Path(
+        current_app.config["UPLOAD_FOLDER"]
+    ).resolve()
 
     # Use only the stored basename, never a user-supplied path.
     stored_filename = Path(record.stored_filename).name
     image_path = (upload_folder / stored_filename).resolve()
 
     if image_path.parent != upload_folder:
-        current_app.logger.error("Unsafe upload path detected for record %s", upload_id)
+        current_app.logger.error(
+            "Unsafe upload path detected for record %s",
+            upload_id
+        )
         flash("The upload could not be deleted.", "danger")
         return redirect(url_for("uploads.upload"))
 
     # Temporarily move the file so it can be restored if the DB commit fails.
-    quarantine_path = upload_folder / f".deleting-{uuid.uuid4().hex}"
+    quarantine_path = (
+        upload_folder / f".deleting-{uuid.uuid4().hex}"
+    )
 
     file_was_moved = False
 
@@ -183,8 +247,14 @@ def delete_upload(upload_id):
                     upload_id
                 )
 
-        current_app.logger.exception("Upload deletion failed: %s", upload_id)
-        flash("The upload could not be deleted. Please try again.", "danger")
+        current_app.logger.exception(
+            "Upload deletion failed: %s",
+            upload_id
+        )
+        flash(
+            "The upload could not be deleted. Please try again.",
+            "danger"
+        )
         return redirect(url_for("uploads.upload"))
 
     # Database deletion succeeded. Now permanently remove the quarantined file.

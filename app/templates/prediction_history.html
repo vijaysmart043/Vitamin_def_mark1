@@ -21,12 +21,16 @@
         <h2>{{ prediction.predicted_class or "Unavailable" }}</h2>
 
         <p>
-            <strong>Confidence:</strong>
-            {% if prediction.confidence is not none %}
-                {{ "%.2f"|format(prediction.confidence * 100) }}%
+            <strong>Raw model output score:</strong>
+            {% if prediction.confidence is not none
+                  and 0 <= prediction.confidence <= 1 %}
+                {{ "%.6f"|format(prediction.confidence) }}
             {% else %}
                 Not recorded
             {% endif %}
+        </p>
+        <p class="muted small-note">
+            Not a medical probability, diagnosis, or severity score.
         </p>
 
         <p>
@@ -43,6 +47,60 @@
             <strong>Date:</strong>
             {{ prediction.created_at.strftime("%d-%m-%Y %H:%M") }}
         </p>
+
+        {% if prediction.research_artifact %}
+        {% if prediction.research_artifact.body_area %}
+            <p>
+                <strong>Body area:</strong>
+                {{ prediction.research_artifact.body_area | title }}
+            </p>
+        {% endif %}
+            <p>
+                <strong>Architecture:</strong>
+                {{ prediction.research_artifact.architecture }}
+            </p>
+            <p>
+                <strong>Preprocessing:</strong>
+                {{ prediction.research_artifact.preprocessing_version }}
+            </p>
+            <p>
+                <strong>Training seed:</strong>
+                {{ prediction.research_artifact.training_seed }}
+            </p>
+            <p>
+                <strong>Model SHA-256:</strong>
+                <code>{{ prediction.research_artifact.model_sha256 }}</code>
+            </p>
+            {% if prediction.research_artifact.upload_id %}
+                <a href="{{ url_for(
+                    'uploads.uploaded_image',
+                    upload_id=prediction.research_artifact.upload_id
+                ) }}">
+                    <img
+                        class="upload-preview"
+                        src="{{ url_for(
+                            'uploads.uploaded_image',
+                            upload_id=prediction.research_artifact.upload_id
+                        ) }}"
+                        alt="Source image for this research prediction"
+                        loading="lazy"
+                    >
+                    View source upload
+                </a>
+            {% endif %}
+            {% if prediction.research_artifact.gradcam_status == "AVAILABLE" %}
+                <p>
+                    <a href="{{ url_for(
+                        'predictions.prediction_gradcam',
+                        artifact_id=prediction.research_artifact.id
+                    ) }}">
+                        View Grad-CAM visualization
+                    </a>
+                </p>
+            {% else %}
+                <p class="muted">Grad-CAM was not available for this result.</p>
+            {% endif %}
+        {% endif %}
 
     </article>
 

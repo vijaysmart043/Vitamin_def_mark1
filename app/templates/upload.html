@@ -20,22 +20,48 @@
           action="{{ url_for('uploads.upload') }}"
           enctype="multipart/form-data">
 
-        {% if csrf_token is defined %}
-            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
-        {% endif %}
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input type="hidden" name="return_to" value="analysis">
 
         <div class="form-group">
+            <label for="body-area">Body area</label>
+            <select
+                id="body-area"
+                name="body_area"
+                class="body-area-select"
+                required
+            >
+                <option value="">Select a body area</option>
+                {% for area, label in body_area_labels.items() %}
+                    <option value="{{ area }}">{{ label }}</option>
+                {% endfor %}
+            </select>
+
             <label for="image">Select an image</label>
             <input
                 type="file"
                 id="image"
                 name="image"
-                accept=".jpg,.jpeg,.png,image/jpeg,image/png"
+                class="upload-file-input"
+                accept="image/jpeg,image/png,.jpg,.jpeg,.png"
+                aria-describedby="image-selection-help image-selection-status"
                 required
             >
-            <p class="muted small-note">
+            <p id="image-selection-help" class="muted small-note">
                 Accepted formats: JPEG and PNG. Maximum file size: 10 MB.
             </p>
+            <p id="image-selection-status" class="upload-selection-status" role="status" aria-live="polite">
+                No image selected.
+            </p>
+        </div>
+
+        <div class="prediction-preview-panel">
+            <img
+                id="upload-image-preview"
+                class="prediction-image-preview"
+                alt="Preview of the selected research image"
+                hidden
+            >
         </div>
 
         <button type="submit" class="btn btn-primary">
@@ -49,12 +75,19 @@
     <p>
         Uploaded images are stored for research purposes and remain
         pending review. Uploading an image does not approve it for
-        model training or clinical use.
+        model training or clinical use. An uploaded image may be selected
+        for experimental inference only if a verified research model is
+        available and the upload belongs to your account.
     </p>
     <p>
-        VitaScan AI currently does not provide image-based deficiency
-        predictions or medical diagnoses. Any future model requires
-        appropriate dataset approval and independent validation.
+        A model output is not a diagnosis. Dataset approval and independent
+        research evaluation are required before inference can be enabled.
+    </p>
+    <p>
+        After upload, choose a body area on the Image Prediction page.
+        No body-area compatibility is currently validated, so those requests
+        will remain unavailable until an approved model contract declares
+        supported modalities.
     </p>
 </section>
 
@@ -81,9 +114,21 @@
 
                     <h3>{{ item.original_filename }}</h3>
 
+                    <a
+                        class="primary-button"
+                        href="{{ url_for('image_analysis.analysis_page', upload_id=item.id) }}"
+                    >
+                        Analyze research image
+                    </a>
+
                     <p>
                         {{ item.image_format }} ·
                         {{ "%.2f"|format(item.file_size / 1024) }} KB
+                    </p>
+
+                    <p>
+                        Body area:
+                        {{ item.body_area|title if item.body_area else "Not selected" }}
                     </p>
 
                     <span class="status">{{ item.review_status }}</span>
@@ -112,5 +157,57 @@
         <p class="muted">No previously stored research images.</p>
     {% endif %}
 </section>
+
+    <script>
+        (function () {
+            var input = document.getElementById("image");
+            var preview = document.getElementById("upload-image-preview");
+            var status = document.getElementById("image-selection-status");
+            if (!input || !status) return;
+
+            var currentUrl = null;
+            var supportedExtension = /\.(jpe?g|png)$/i;
+
+            input.addEventListener("change", function () {
+                if (currentUrl && window.URL && URL.revokeObjectURL) {
+                    URL.revokeObjectURL(currentUrl);
+                }
+                currentUrl = null;
+
+                var file = input.files && input.files[0];
+                if (!file) {
+                    input.setCustomValidity("");
+                    status.textContent = "No image selected.";
+                    if (preview) {
+                        preview.removeAttribute("src");
+                        preview.hidden = true;
+                    }
+                    return;
+                }
+
+                var supportedType = !file.type ||
+                    file.type === "image/jpeg" ||
+                    file.type === "image/png";
+                if (!supportedExtension.test(file.name) || !supportedType) {
+                    input.setCustomValidity("Choose a JPEG or PNG image.");
+                    status.textContent =
+                        file.name + " is not a supported image. Choose a JPEG or PNG.";
+                    if (preview) {
+                        preview.removeAttribute("src");
+                        preview.hidden = true;
+                    }
+                    return;
+                }
+
+                input.setCustomValidity("");
+                status.textContent = "Selected: " + file.name;
+                if (preview && window.URL && URL.createObjectURL) {
+                    currentUrl = URL.createObjectURL(file);
+                    preview.src = currentUrl;
+                    preview.hidden = false;
+                }
+            });
+        })();
+    </script>
 
 {% endblock %}

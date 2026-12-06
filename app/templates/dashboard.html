@@ -25,12 +25,29 @@
     </article>
 
     <article class="feature-card">
-        <h2>Image Upload and AI Analysis</h2>
+        <h2>Research Image Prediction</h2>
         <p>
-            Image-based deficiency analysis is planned as a future
-            research enhancement. It is not currently available.
+            Review model readiness and, only when all authorization and
+            evaluation gates pass, submit one of your own uploaded images
+            for an experimental research output.
         </p>
-        <span class="status">FUTURE ENHANCEMENT</span>
+        <a class="primary-button"
+           href="{{ url_for('predictions.prediction') }}">
+            Open Image Prediction
+        </a>
+    </article>
+
+    <article class="feature-card">
+        <h2>Multi-Body-Area Image Analysis</h2>
+        <p>
+            Select one of your uploaded images to explore visual similarity
+            against eligible local dataset reference images. Supported body
+            areas are Skin, Eyes, Tongue, Lips and Nails.
+        </p>
+        <a class="primary-button"
+           href="{{ url_for('uploads.upload') }}">
+            Choose an Uploaded Image
+        </a>
     </article>
 
     <article class="feature-card">
@@ -121,8 +138,9 @@
         Their metrics do not represent clinical diagnostic performance.
     </p>
     <p>
-        Image-based AI prediction is reserved for future work,
-        subject to suitable clinical data, validation and research approval.
+        The application has a guarded research-prediction workflow.
+        Actual inference remains unavailable until an authorized,
+        evaluated model passes the readiness checks.
     </p>
 </section>
 

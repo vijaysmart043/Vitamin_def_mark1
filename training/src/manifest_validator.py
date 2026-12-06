@@ -2,10 +2,18 @@
 
 from pathlib import Path
 import hashlib
+from io import BytesIO
 import pandas as pd
+
+try:
+    from .dataset_identity import compute_split_identity, sha256_bytes
+except ImportError:
+    from dataset_identity import compute_split_identity, sha256_bytes
 
 
 REQUIRED_COLUMNS = {
+    "source_family",
+    "source_record_id",
     "image_path",
     "target_class",
     "patient_group_id",
@@ -14,21 +22,28 @@ REQUIRED_COLUMNS = {
     "sha256",
     "licence_clearance",
     "training_approval",
-    "final_target_approved"
+    "final_target_approved",
+    "synthetic_only",
 }
 
 VALID_PARTITIONS = {"train", "validation", "test"}
 
 
-def validate_manifest(manifest_path, class_names):
+def validate_manifest(manifest_path, class_names, approved_identity=None):
     path = Path(manifest_path)
 
     if not path.is_file():
-        raise FileNotFoundError(
-            f"Approved manifest not found: {path}"
-        )
+        raise FileNotFoundError("Approved split manifest is missing.")
 
-    df = pd.read_csv(path, dtype=str).fillna("")
+    manifest_bytes = path.read_bytes()
+    if not manifest_bytes:
+        raise ValueError("Training manifest is empty.")
+    manifest_sha256 = sha256_bytes(manifest_bytes)
+    df = pd.read_csv(
+        BytesIO(manifest_bytes),
+        dtype=str,
+        keep_default_na=False,
+    )
 
     missing = REQUIRED_COLUMNS - set(df.columns)
     if missing:
@@ -39,9 +54,13 @@ def validate_manifest(manifest_path, class_names):
     if df.empty:
         raise ValueError("Training manifest is empty.")
 
-    if df[list(REQUIRED_COLUMNS)].eq("").any().any():
+    if df[list(REQUIRED_COLUMNS)].apply(
+        lambda column: column.str.strip().eq("")
+    ).any().any():
         raise ValueError("Manifest contains empty required fields.")
 
+    if df.duplicated(["source_family", "source_record_id"]).any():
+        raise ValueError("Duplicate approval records detected.")
     if not set(df["partition"]).issubset(VALID_PARTITIONS):
         raise ValueError("Invalid partition value.")
 
@@ -57,6 +76,28 @@ def validate_manifest(manifest_path, class_names):
             raise ValueError(
                 f"Not all records have {column}=true."
             )
+
+    if not df["synthetic_only"].str.lower().eq("false").all():
+        raise ValueError(
+            "The authorized image manifest must exclude synthetic data."
+        )
+
+    dataset_version = path.name
+    split_identity = compute_split_identity(
+        df.to_dict(orient="records"),
+        dataset_version,
+    )
+    if approved_identity is not None and any(
+        approved_identity.get(key) != value
+        for key, value in (
+            ("dataset_version", dataset_version),
+            ("dataset_manifest_sha256", manifest_sha256),
+            ("split_identity", split_identity),
+        )
+    ):
+        raise ValueError(
+            "Training manifest does not match its approved identity."
+        )
 
     if df.duplicated(["image_path"]).any():
         raise ValueError("Duplicate image paths detected.")

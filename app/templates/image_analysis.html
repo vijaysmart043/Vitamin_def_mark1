@@ -1,0 +1,250 @@
+{% extends "base.html" %}
+
+{% block title %}Research Image Analysis | VitaScan AI{% endblock %}
+
+{% block content %}
+<section class="page-heading">
+    <p class="eyebrow">RESEARCH-ONLY IMAGE REVIEW</p>
+    <h1>Multi-Body-Area Image Analysis</h1>
+    <p>
+        Select the visible body area, review eligible local visual matches,
+        and download a research report.
+    </p>
+</section>
+
+<section class="feature-card">
+    <h2>Upload {{ upload.id }} · {{ upload.original_filename }}</h2>
+
+    <form method="POST"
+          action="{{ url_for('image_analysis.analysis_page', upload_id=upload.id) }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <div class="form-group">
+            <label for="analysis-body-area">Body area</label>
+            <select
+                id="analysis-body-area"
+                name="body_area"
+                class="body-area-select"
+                required
+            >
+                <option value="">Select a body area</option>
+                {% for area, label in body_area_labels.items() %}
+                    <option
+                        value="{{ area }}"
+                        {% if upload.body_area == area %}selected{% endif %}
+                    >
+                        {{ label }}
+                    </option>
+                {% endfor %}
+            </select>
+        </div>
+        <button type="submit" class="primary-button">
+            Search references and analyze
+        </button>
+    </form>
+
+    {% if analysis_result %}
+        <div class="analysis-image-panel">
+            <img
+                src="{{ url_for('uploads.uploaded_image', upload_id=upload.id) }}"
+                alt="Your uploaded {{ analysis_result.body_area_label|lower }} research image"
+            >
+        </div>
+
+        <dl class="analysis-status-list">
+            <div>
+                <dt>Upload identifier</dt>
+                <dd>{{ analysis_result.upload_id }}</dd>
+            </div>
+            <div>
+                <dt>Selected body area</dt>
+                <dd>{{ analysis_result.body_area_label }}</dd>
+            </div>
+            <div>
+                <dt>Image validation</dt>
+                <dd>{{ analysis_result.image_validation_status }}</dd>
+            </div>
+            <div>
+                <dt>Validation detail</dt>
+                <dd>{{ analysis_result.image_validation_message }}</dd>
+            </div>
+            <div>
+                <dt>Model availability</dt>
+                <dd>{{ analysis_result.model_availability_status }}</dd>
+            </div>
+            <div>
+                <dt>Model status detail</dt>
+                <dd>{{ analysis_result.model_availability_message }}</dd>
+            </div>
+        </dl>
+
+        {% if analysis_result.model_identity %}
+            <dl class="analysis-status-list">
+                <div>
+                    <dt>Model</dt>
+                    <dd>{{ analysis_result.model_identity.model_name }} · {{ analysis_result.model_identity.model_version }}</dd>
+                </div>
+                <div>
+                    <dt>Architecture</dt>
+                    <dd>{{ analysis_result.model_identity.architecture }}</dd>
+                </div>
+                <div>
+                    <dt>Model SHA-256</dt>
+                    <dd><code>{{ analysis_result.model_identity.model_sha256 }}</code></dd>
+                </div>
+                <div>
+                    <dt>Preprocessing version</dt>
+                    <dd>{{ analysis_result.model_identity.preprocessing_version }}</dd>
+                </div>
+            </dl>
+        {% endif %}
+
+        <section class="analysis-match-section">
+            <h2>Exact image matches</h2>
+            {% if analysis_result.dataset_matches.exact_matches %}
+                <div class="analysis-reference-grid">
+                    {% for match in analysis_result.dataset_matches.exact_matches %}
+                        <article class="analysis-reference-card">
+                            <img
+                                {% if match.reference_kind == "REFERENCE_ASSET" %}
+                                src="{{ url_for('image_analysis.reference_asset_image', upload_id=upload.id, asset_id=match.asset_id) }}"
+                                {% else %}
+                                src="{{ url_for('image_analysis.dataset_reference_image', upload_id=upload.id, record_id=match.record_id) }}"
+                                {% endif %}
+                                alt="Exact local research image match"
+                                loading="lazy"
+                            >
+                            <h3>Exact match</h3>
+                            <p><strong>Source identifier:</strong> {{ match.source_identifier }}</p>
+                            <p><strong>Source:</strong> {{ match.source_name }}</p>
+                            {% if match.source_url %}
+                                <p><strong>Source URL:</strong> {{ match.source_url }}</p>
+                            {% endif %}
+                            {% if match.source_label_unverified %}
+                                <p><strong>Unverified source label:</strong> {{ match.source_label_unverified }}</p>
+                            {% endif %}
+                            {% if match.image_format %}
+                                <p><strong>Detected image format:</strong> {{ match.image_format }}</p>
+                            {% endif %}
+                            {% if match.filename_extension %}
+                                <p><strong>Filename extension:</strong> {{ match.filename_extension }}</p>
+                            {% endif %}
+                            <p><strong>Licence:</strong> {{ match.licence }}</p>
+                            <p><strong>Review status:</strong> {{ match.verification_status }}</p>
+                            {% if match.training_approval_status is none %}
+                                <p>Reference-only; not approved or enabled for training.</p>
+                            {% else %}
+                                <p><strong>Training approval:</strong> {{ match.training_approval_status }}</p>
+                            {% endif %}
+                        </article>
+                    {% endfor %}
+                </div>
+            {% else %}
+                <p>No eligible exact image matches were found.</p>
+            {% endif %}
+        </section>
+
+        <section class="analysis-match-section">
+            <h2>Visually similar references</h2>
+            <p class="muted">
+                Similarity is a visual comparison only and does not establish
+                a shared deficiency, diagnosis, or clinical meaning.
+                {% if analysis_result.dataset_matches.similarity_threshold is not none %}
+                    Threshold: {{ "%.1f"|format(analysis_result.dataset_matches.similarity_threshold * 100) }}%.
+                {% endif %}
+            </p>
+            {% if analysis_result.dataset_matches.similar_matches %}
+                <div class="analysis-reference-grid">
+                    {% for match in analysis_result.dataset_matches.similar_matches %}
+                        <article class="analysis-reference-card">
+                            <img
+                                {% if match.reference_kind == "REFERENCE_ASSET" %}
+                                src="{{ url_for('image_analysis.reference_asset_image', upload_id=upload.id, asset_id=match.asset_id) }}"
+                                {% else %}
+                                src="{{ url_for('image_analysis.dataset_reference_image', upload_id=upload.id, record_id=match.record_id) }}"
+                                {% endif %}
+                                alt="Visually similar local research image"
+                                loading="lazy"
+                            >
+                            <h3>Visually similar</h3>
+                            <p><strong>Similarity:</strong> {{ "%.1f"|format(match.perceptual_similarity * 100) }}%</p>
+                            <p><strong>Source identifier:</strong> {{ match.source_identifier }}</p>
+                            <p><strong>Source:</strong> {{ match.source_name }}</p>
+                            {% if match.source_url %}
+                                <p><strong>Source URL:</strong> {{ match.source_url }}</p>
+                            {% endif %}
+                            {% if match.source_label_unverified %}
+                                <p><strong>Unverified source label:</strong> {{ match.source_label_unverified }}</p>
+                            {% endif %}
+                            {% if match.image_format %}
+                                <p><strong>Detected image format:</strong> {{ match.image_format }}</p>
+                            {% endif %}
+                            {% if match.filename_extension %}
+                                <p><strong>Filename extension:</strong> {{ match.filename_extension }}</p>
+                            {% endif %}
+                            <p><strong>Licence:</strong> {{ match.licence }}</p>
+                            <p><strong>Review status:</strong> {{ match.verification_status }}</p>
+                            {% if match.training_approval_status is none %}
+                                <p>Reference-only; not approved or enabled for training.</p>
+                            {% else %}
+                                <p><strong>Training approval:</strong> {{ match.training_approval_status }}</p>
+                            {% endif %}
+                        </article>
+                    {% endfor %}
+                </div>
+            {% else %}
+                <p>No eligible visually similar references were found.</p>
+            {% endif %}
+        </section>
+
+        {% if analysis_result.prediction %}
+            <section class="analysis-match-section">
+                <h2>Experimental model output</h2>
+                <p>{{ analysis_result.prediction.predicted_class }}</p>
+                <p>
+                    Raw model output score:
+                    {{ "%.6f"|format(analysis_result.prediction.model_output_score) }}
+                </p>
+            </section>
+        {% else %}
+            <p class="flash warning">
+                No experimental prediction was generated. A compatible,
+                approved and validated model pipeline is not available.
+            </p>
+        {% endif %}
+
+        {% if analysis_result.gradcam %}
+            <section class="analysis-match-section">
+                <h2>Grad-CAM</h2>
+                <img
+                    class="analysis-gradcam"
+                    src="{{ analysis_result.gradcam }}"
+                    alt="Grad-CAM explanation for the experimental model output"
+                >
+            </section>
+        {% else %}
+            <p class="muted">
+                Explainability: {{ analysis_result.explainability_status }}.
+                No Grad-CAM is fabricated when a compatible model is unavailable.
+            </p>
+        {% endif %}
+
+        <a
+            class="primary-button"
+            href="{{ url_for('image_analysis.download_report', upload_id=upload.id) }}"
+        >
+            Download research report (PDF)
+        </a>
+    {% endif %}
+</section>
+
+<section class="notice">
+    <strong>Research limitation</strong>
+    <p>{{ "VitaScan AI is an academic research and educational prototype. Its image analysis is experimental and is not a medical diagnosis. Visual similarity does not establish vitamin deficiency. Clinical confirmation requires appropriate professional evaluation and investigations." }}</p>
+    <p>
+        Some deficiencies cannot be identified from photographs and may
+        require blood tests, medical history, or other clinical investigations.
+        No body area or deficiency is considered validated unless an approved
+        model contract and compatible pipeline explicitly support it.
+    </p>
+</section>
+{% endblock %}

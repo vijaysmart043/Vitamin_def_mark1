@@ -47,11 +47,16 @@
 
                 <a href="{{ url_for('main.dashboard') }}">Dashboard</a>
                 <a href="{{ url_for('main.symptom_exploration') }}">Symptom Exploration</a>
+                <a href="{{ url_for('predictions.prediction') }}">Image Prediction</a>
+                <a href="{{ url_for('history.prediction_history') }}">Prediction History</a>
                 <a href="{{ url_for('main.research_progress') }}">Research Progress</a>
 
                 {% if current_user.role == "admin" %}
                     <a href="{{ url_for('dataset.dataset_management') }}">
                         Dataset Admin
+                    </a>
+                    <a href="{{ url_for('reference_library.manage_reference_assets') }}">
+                        Reference Library Review
                     </a>
                 {% endif %}
 

@@ -1,8 +1,8 @@
 ﻿"""Patient-group-aware TensorFlow input pipeline."""
 
 import tensorflow as tf
-import pandas as pd
-from pathlib import Path
+
+from app.services.image_preprocessing import preprocess_image_bytes
 
 
 def build_datasets(manifest, class_names, config):
@@ -19,19 +19,16 @@ def build_datasets(manifest, class_names, config):
 
     def load_image(path, label):
         image_bytes = tf.io.read_file(path)
-
-        image = tf.io.decode_image(
-            image_bytes,
-            channels=3,
-            expand_animations=False
+        image = tf.numpy_function(
+            lambda content: preprocess_image_bytes(
+                content,
+                height=height,
+                width=width,
+            ),
+            [image_bytes],
+            tf.float32,
         )
-
-        image.set_shape([None, None, 3])
-
-        image = tf.image.resize(
-            image,
-            [height, width]
-        )
+        image.set_shape([height, width, 3])
 
         return image, label
 

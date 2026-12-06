@@ -1,0 +1,505 @@
+{% extends "base.html" %}
+
+{% block title %}Research Image Prediction | VitaScan AI{% endblock %}
+
+{% block content %}
+
+<section class="page-heading">
+    <p class="eyebrow">RESEARCH-ONLY IMAGE CLASSIFICATION</p>
+    <h1>Image Prediction</h1>
+    <p>
+        Upload a new research image or select an image already stored
+        in your account. This page does not provide a medical diagnosis.
+    </p>
+</section>
+
+<section class="feature-card prediction-availability" aria-live="polite">
+    <h2>Model availability</h2>
+
+    {% if prediction_available %}
+        <p class="status">RESEARCH MODEL AVAILABLE</p>
+        <p>{{ model_status.model_name }} · {{ model_status.model_version }}</p>
+        <p>
+            Architecture: {{ model_status.architecture }}.
+            Preprocessing: {{ model_status.preprocessing_version }}.
+        </p>
+    {% else %}
+        <p class="status">INFERENCE UNAVAILABLE</p>
+        <p>{{ model_status.message }}</p>
+        <p>
+            No result will be displayed until a trained model, completed
+            evaluation, approved class mapping, and valid manifest pass
+            the existing readiness checks.
+        </p>
+    {% endif %}
+
+    <p>
+        Only body areas explicitly declared by a verified model contract are
+        eligible. No validated body-area support is currently declared.
+    </p>
+</section>
+
+<!-- Direct image upload -->
+<section class="feature-card">
+    <h2>Upload a New Research Image</h2>
+
+    <p>
+        Select a JPEG or PNG image directly from your computer.
+        The image will be stored in your research account and marked
+        as pending review.
+    </p>
+
+    <form
+        id="prediction-direct-upload-form"
+        method="POST"
+        action="{{ url_for('uploads.upload') }}"
+        enctype="multipart/form-data"
+    >
+        <input
+            type="hidden"
+            name="csrf_token"
+            value="{{ csrf_token() }}"
+        >
+
+        <input
+            type="hidden"
+            name="return_to"
+            value="prediction"
+        >
+
+        <div class="form-group">
+            <label for="prediction-direct-image">
+                Choose a research image
+            </label>
+
+            <input
+                type="file"
+                id="prediction-direct-image"
+                name="image"
+                accept="image/jpeg,image/png,.jpg,.jpeg,.png"
+                required
+            >
+
+            <p class="muted small-note">
+                Accepted formats: JPEG and PNG. Maximum file size: 10 MB.
+            </p>
+        </div>
+
+        <div class="prediction-preview-panel">
+            <img
+                id="prediction-direct-preview"
+                class="prediction-image-preview"
+                alt="Preview of the newly selected research image"
+                hidden
+            >
+        </div>
+
+        <p
+            id="prediction-direct-filename"
+            class="muted small-note"
+            aria-live="polite"
+        >
+            No image selected.
+        </p>
+
+        <button
+            type="submit"
+            id="prediction-direct-upload-submit"
+            class="primary-button"
+        >
+            Upload Research Image
+        </button>
+
+        <p
+            id="prediction-direct-upload-loading"
+            class="muted small-note"
+            aria-live="polite"
+            hidden
+        >
+            Uploading your research image…
+        </p>
+    </form>
+</section>
+
+<!-- Select an existing image -->
+<section class="feature-card">
+    <h2>Choose one of your uploaded images</h2>
+
+    {% if uploads %}
+        <form
+            id="prediction-form"
+            method="POST"
+            action="{{ url_for('predictions.prediction') }}"
+        >
+            <input
+                type="hidden"
+                name="csrf_token"
+                value="{{ csrf_token() }}"
+            >
+
+            <div class="form-group">
+                <label for="prediction-upload">
+                    Uploaded research image
+                </label>
+
+                <select
+                    id="prediction-upload"
+                    name="upload_id"
+                    required
+                    {% if not prediction_available %}disabled{% endif %}
+                >
+                    <option value="">Select an image</option>
+
+                    {% for upload in uploads %}
+                        <option
+                            value="{{ upload.id }}"
+                            data-image-url="{{ url_for('uploads.uploaded_image', upload_id=upload.id) }}"
+                            {% if selected_upload and selected_upload.id == upload.id %}selected{% endif %}
+                        >
+                            {{ upload.original_filename }} ·
+                            {{ upload.image_format }} ·
+                            {{ upload.created_at.strftime("%d %b %Y, %H:%M") }}
+                        </option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="prediction-body-area">
+                    Visible body area
+                </label>
+
+                <select
+                    id="prediction-body-area"
+                    name="body_area"
+                    required
+                >
+                    <option value="">Select a body area</option>
+
+                    {% for area, label in body_area_labels.items() %}
+                        <option
+                            value="{{ area }}"
+                            {% if selected_body_area == area %}selected{% endif %}
+                        >
+                            {{ label }}{% if area not in supported_body_areas %} — not validated for this model{% endif %}
+                        </option>
+                    {% endfor %}
+                </select>
+
+                <p class="muted small-note">
+                    The selected area is checked against verified model
+                    modality metadata. Unsupported areas are rejected.
+                </p>
+            </div>
+
+            <div class="prediction-preview-panel">
+                <img
+                    id="prediction-upload-preview"
+                    class="prediction-image-preview"
+                    {% if selected_upload %}
+                        src="{{ url_for('uploads.uploaded_image', upload_id=selected_upload.id) }}"
+                    {% endif %}
+                    alt="{% if selected_upload %}Selected uploaded research image{% else %}Selected image preview{% endif %}"
+                    {% if not selected_upload %}hidden{% endif %}
+                >
+            </div>
+
+            <button
+                id="prediction-submit"
+                type="submit"
+                class="primary-button"
+                {% if not prediction_available %}disabled{% endif %}
+            >
+                Run Research Prediction
+            </button>
+
+            <p
+                id="prediction-loading"
+                class="muted small-note"
+                aria-live="polite"
+                hidden
+            >
+                Checking model readiness and image compatibility…
+            </p>
+        </form>
+    {% else %}
+        <p>No uploaded images are available in your account yet.</p>
+        <p>
+            Upload an image using the form above. It will appear here
+            after a successful upload.
+        </p>
+    {% endif %}
+</section>
+
+{% if prediction_result %}
+<section class="prediction-result-panel" aria-live="polite">
+    <p class="eyebrow">EXPERIMENTAL MODEL OUTPUT</p>
+
+    <h2>{{ prediction_result.predicted_class }}</h2>
+
+    <p class="prediction-score">
+        <strong>Raw model output score:</strong>
+        {{ "%.6f"|format(prediction_result.model_output_score) }}
+    </p>
+
+    <p class="muted">
+        This is the model's uncalibrated output score, not a medical
+        probability, diagnostic confidence, or measure of deficiency severity.
+    </p>
+
+    <p>
+        <a href="{{ url_for('main.vitamin_education') }}">
+            Explore the Vitamin Education Library
+        </a>
+    </p>
+
+    <dl class="prediction-provenance">
+        {% if selected_upload %}
+        <div>
+            <dt>Source image</dt>
+            <dd>{{ selected_upload.original_filename }}</dd>
+        </div>
+
+        <div>
+            <dt>Image format</dt>
+            <dd>{{ selected_upload.image_format }}</dd>
+        </div>
+
+        <div>
+            <dt>File size</dt>
+            <dd>{{ selected_upload.file_size }} bytes</dd>
+        </div>
+
+        <div>
+            <dt>Uploaded</dt>
+            <dd>{{ selected_upload.created_at.strftime("%d %b %Y, %H:%M") }}</dd>
+        </div>
+        {% endif %}
+
+        <div>
+            <dt>Selected body area</dt>
+            <dd>{{ prediction_result.body_area }}</dd>
+        </div>
+
+        <div>
+            <dt>Model</dt>
+            <dd>
+                {{ prediction_result.model_name }} ·
+                {{ prediction_result.model_version }}
+            </dd>
+        </div>
+
+        <div>
+            <dt>Architecture</dt>
+            <dd>{{ prediction_result.architecture }}</dd>
+        </div>
+
+        <div>
+            <dt>Model SHA-256</dt>
+            <dd><code>{{ prediction_result.model_sha256 }}</code></dd>
+        </div>
+
+        <div>
+            <dt>Preprocessing</dt>
+            <dd>{{ prediction_result.preprocessing_version }}</dd>
+        </div>
+
+        <div>
+            <dt>Training seed</dt>
+            <dd>{{ prediction_result.training_seed }}</dd>
+        </div>
+    </dl>
+
+    {% if prediction_result.gradcam_available %}
+        <div class="prediction-gradcam">
+            <h3>Grad-CAM visualization</h3>
+
+            <img
+                src="{{ prediction_result.gradcam_url }}"
+                alt="Grad-CAM overlay for the selected image and predicted class"
+                loading="lazy"
+            >
+
+            <p class="muted">
+                Grad-CAM highlights image regions that influenced this
+                model output. It does not show a medical cause or establish
+                a nutrient deficiency.
+            </p>
+        </div>
+    {% else %}
+        <p class="flash warning">
+            A Grad-CAM image could not be generated for this result.
+            The saved prediction remains an experimental model output.
+        </p>
+    {% endif %}
+
+    <details class="prediction-score-details">
+        <summary>View all class output scores</summary>
+
+        <p class="muted">
+            These are raw model outputs for the configured mutually exclusive
+            classes. They are not calibrated medical probabilities.
+        </p>
+
+        <ul>
+            {% for label, score in prediction_result.class_scores %}
+                <li>
+                    <strong>{{ label }}:</strong>
+                    {{ "%.6f"|format(score) }}
+                </li>
+            {% endfor %}
+        </ul>
+    </details>
+</section>
+{% endif %}
+
+<section class="notice">
+    <strong>Research and medical limitation</strong>
+
+    <p>
+        This experimental classifier is not a diagnostic system. Visible
+        image features cannot by themselves establish a nutrient deficiency.
+        The model output score is not a clinical probability, and Grad-CAM
+        is not evidence of medical causation.
+    </p>
+
+    <p>
+        Predictions are enabled only when the existing authorization,
+        class-label, artifact-integrity, preprocessing, and evaluation
+        readiness checks pass.
+    </p>
+</section>
+
+<script>
+(function () {
+    // Direct upload preview
+    var directInput = document.getElementById(
+        "prediction-direct-image"
+    );
+
+    var directPreview = document.getElementById(
+        "prediction-direct-preview"
+    );
+
+    var directFilename = document.getElementById(
+        "prediction-direct-filename"
+    );
+
+    var directForm = document.getElementById(
+        "prediction-direct-upload-form"
+    );
+
+    var directSubmit = document.getElementById(
+        "prediction-direct-upload-submit"
+    );
+
+    var directLoading = document.getElementById(
+        "prediction-direct-upload-loading"
+    );
+
+    if (directInput && directPreview && directFilename) {
+        directInput.addEventListener("change", function () {
+            var file = directInput.files && directInput.files[0];
+
+            if (!file) {
+                directPreview.removeAttribute("src");
+                directPreview.hidden = true;
+                directFilename.textContent = "No image selected.";
+                return;
+            }
+
+            var allowedTypes = ["image/jpeg", "image/png"];
+
+            if (allowedTypes.indexOf(file.type) === -1) {
+                directInput.value = "";
+                directPreview.removeAttribute("src");
+                directPreview.hidden = true;
+                directFilename.textContent =
+                    "Please choose a JPEG or PNG image.";
+                return;
+            }
+
+            if (file.size > 10 * 1024 * 1024) {
+                directInput.value = "";
+                directPreview.removeAttribute("src");
+                directPreview.hidden = true;
+                directFilename.textContent =
+                    "The selected image exceeds the 10 MB limit.";
+                return;
+            }
+
+            if (directPreview.dataset.objectUrl) {
+                URL.revokeObjectURL(directPreview.dataset.objectUrl);
+            }
+
+            var objectUrl = URL.createObjectURL(file);
+
+            directPreview.dataset.objectUrl = objectUrl;
+            directPreview.src = objectUrl;
+            directPreview.alt = "Preview of " + file.name;
+            directPreview.hidden = false;
+
+            directFilename.textContent =
+                file.name + " · " +
+                (file.size / 1024 / 1024).toFixed(2) + " MB";
+        });
+    }
+
+    if (directForm && directSubmit && directLoading) {
+        directForm.addEventListener("submit", function () {
+            directSubmit.disabled = true;
+            directSubmit.textContent = "Uploading image…";
+            directLoading.hidden = false;
+        });
+    }
+
+    // Existing uploaded-image preview
+    var select = document.getElementById("prediction-upload");
+
+    var preview = document.getElementById(
+        "prediction-upload-preview"
+    );
+
+    var predictionForm = document.getElementById("prediction-form");
+
+    var predictionSubmit = document.getElementById(
+        "prediction-submit"
+    );
+
+    var predictionLoading = document.getElementById(
+        "prediction-loading"
+    );
+
+    if (select && preview) {
+        function updatePreview() {
+            var option = select.options[select.selectedIndex];
+
+            var imageUrl = option
+                ? option.getAttribute("data-image-url")
+                : "";
+
+            if (imageUrl) {
+                preview.src = imageUrl;
+                preview.alt = "Selected uploaded research image";
+                preview.hidden = false;
+            } else {
+                preview.removeAttribute("src");
+                preview.hidden = true;
+            }
+        }
+
+        select.addEventListener("change", updatePreview);
+        updatePreview();
+    }
+
+    if (predictionForm && predictionSubmit && predictionLoading) {
+        predictionForm.addEventListener("submit", function () {
+            predictionSubmit.disabled = true;
+            predictionSubmit.textContent = "Checking image…";
+            predictionLoading.hidden = false;
+        });
+    }
+})();
+</script>
+
+{% endblock %}
